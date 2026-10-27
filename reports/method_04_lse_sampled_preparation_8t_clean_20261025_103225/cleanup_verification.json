@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "old_reports_removed": true,
+    "only_current_method04_reports": true,
+    "only_required_source_and_new_grid": true,
+    "source_unchanged": true,
+    "config_unchanged": true,
+    "old_python_checks_not_skipped": true,
+    "documentation_links_valid": true,
+    "new_worker_running": true
+  },
+  "broken_links": [],
+  "whole_trajectory_started": false,
+  "old_costs_carried_forward": false
+}

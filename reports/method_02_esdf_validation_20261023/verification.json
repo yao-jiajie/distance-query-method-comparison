@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "scope": "small-sample validation, not formal full-dataset performance evaluation",
+  "states": 32,
+  "worker_budget": 8,
+  "workers_with_completed_batches": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7
+  ],
+  "small_sample_batch_size": 4,
+  "formal_batch_size": 4096,
+  "query_rounds": 1,
+  "field_cache_reused": true,
+  "source_hashes_match": true,
+  "results_rows_and_sha256_verified": true,
+  "pinned_shua_numerical_sources_unmodified": true,
+  "native_analytic_cases": 15,
+  "python_field_tests_passed": 3,
+  "environment_label_mismatches": 0,
+  "unknown": 0
+}

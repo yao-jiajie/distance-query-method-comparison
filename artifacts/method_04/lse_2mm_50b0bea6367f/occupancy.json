@@ -1,0 +1,29 @@
+{
+  "bounds_lower": [
+    -512,
+    -1730,
+    -505
+  ],
+  "bounds_upper_exclusive": [
+    566,
+    634,
+    737
+  ],
+  "classification": "Same center-in-convex OR finite triangle distance <= sqrt(3)*h/2+roundoff; adaptive homogeneous blocks, exact boundary-center tests",
+  "complete": true,
+  "compressed_occupied_regions": 493510,
+  "format": "occupied regions: little-endian int64 [lower3,upper_exclusive3,mask_index_or_minus1,count]; masks:8 uint64, lexicographic XYZ, low bit first",
+  "ideal_outward_bound_m": 0.0034641116151377543,
+  "mesh_to_occupancy_seconds": 63.027818105,
+  "mixed_tiles": 288708,
+  "occupancy_cache_reused": true,
+  "occupancy_reload_seconds": 1.307658523,
+  "occupancy_structural_check_seconds": 0.232103996,
+  "occupied_count": 512588262,
+  "partition_nodes": 1203611,
+  "resolution_m": 0.002,
+  "resolved_fine_cells": 3165102864,
+  "roundoff_m": 1e-08,
+  "sampled_candidates": 136408579,
+  "storage_bytes": 50061952
+}

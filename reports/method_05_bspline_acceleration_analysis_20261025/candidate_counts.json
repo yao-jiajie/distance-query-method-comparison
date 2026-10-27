@@ -1,0 +1,553 @@
+{
+  "axis_difference_envelope_m": 0.002000000001,
+  "diagnostic_roundoff_m": 1e-08,
+  "passed": true,
+  "rows": [
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 3,
+      "minimum_lower_slack_m": 0.001138283690351398,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 0
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 4,
+      "minimum_lower_slack_m": 0.0011394409157350904,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 65
+    },
+    {
+      "axis_one_real_seed_candidates": 3,
+      "cheap_upper_candidates": 3,
+      "minimum_lower_slack_m": 0.0011008676698307934,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 130
+    },
+    {
+      "axis_one_real_seed_candidates": 3,
+      "cheap_upper_candidates": 6,
+      "minimum_lower_slack_m": 0.0011159225001719786,
+      "one_real_seed_candidates": 3,
+      "oracle_upper_candidates": 3,
+      "sampled_row": 195
+    },
+    {
+      "axis_one_real_seed_candidates": 4,
+      "cheap_upper_candidates": 10,
+      "minimum_lower_slack_m": 0.0010931381475257351,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 260
+    },
+    {
+      "axis_one_real_seed_candidates": 4,
+      "cheap_upper_candidates": 5,
+      "minimum_lower_slack_m": 0.0010735865366488517,
+      "one_real_seed_candidates": 4,
+      "oracle_upper_candidates": 4,
+      "sampled_row": 325
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 7,
+      "minimum_lower_slack_m": 0.001132166679679747,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 390
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 3,
+      "minimum_lower_slack_m": 0.0011753500857845933,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 455
+    },
+    {
+      "axis_one_real_seed_candidates": 6,
+      "cheap_upper_candidates": 10,
+      "minimum_lower_slack_m": 0.0011276442886045401,
+      "one_real_seed_candidates": 5,
+      "oracle_upper_candidates": 5,
+      "sampled_row": 520
+    },
+    {
+      "axis_one_real_seed_candidates": 14,
+      "cheap_upper_candidates": 15,
+      "minimum_lower_slack_m": 0.0010591518385164866,
+      "one_real_seed_candidates": 12,
+      "oracle_upper_candidates": 11,
+      "sampled_row": 585
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 2,
+      "minimum_lower_slack_m": 0.0011908133965364553,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 650
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 3,
+      "minimum_lower_slack_m": 0.0010892173269567984,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 715
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 2,
+      "minimum_lower_slack_m": 0.001099625655588285,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 780
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 2,
+      "minimum_lower_slack_m": 0.0011314640202144677,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 845
+    },
+    {
+      "axis_one_real_seed_candidates": 7,
+      "cheap_upper_candidates": 9,
+      "minimum_lower_slack_m": 0.0011486273317073692,
+      "one_real_seed_candidates": 7,
+      "oracle_upper_candidates": 4,
+      "sampled_row": 910
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 2,
+      "minimum_lower_slack_m": 0.001117112730665365,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 975
+    },
+    {
+      "axis_one_real_seed_candidates": 13,
+      "cheap_upper_candidates": 14,
+      "minimum_lower_slack_m": 0.0011617201592915571,
+      "one_real_seed_candidates": 10,
+      "oracle_upper_candidates": 10,
+      "sampled_row": 1040
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 1,
+      "minimum_lower_slack_m": 0.0011105418335606854,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 1105
+    },
+    {
+      "axis_one_real_seed_candidates": 4,
+      "cheap_upper_candidates": 4,
+      "minimum_lower_slack_m": 0.001203270156038494,
+      "one_real_seed_candidates": 3,
+      "oracle_upper_candidates": 3,
+      "sampled_row": 1170
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 2,
+      "minimum_lower_slack_m": 0.001068751393488887,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 1235
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 2,
+      "minimum_lower_slack_m": 0.0011893851910330655,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 1300
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 1,
+      "minimum_lower_slack_m": 0.0011467490589087692,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 1365
+    },
+    {
+      "axis_one_real_seed_candidates": 5,
+      "cheap_upper_candidates": 6,
+      "minimum_lower_slack_m": 0.001199524277102959,
+      "one_real_seed_candidates": 5,
+      "oracle_upper_candidates": 4,
+      "sampled_row": 1430
+    },
+    {
+      "axis_one_real_seed_candidates": 7,
+      "cheap_upper_candidates": 9,
+      "minimum_lower_slack_m": 0.0010309886272639734,
+      "one_real_seed_candidates": 6,
+      "oracle_upper_candidates": 6,
+      "sampled_row": 1495
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 5,
+      "minimum_lower_slack_m": 0.0011737555596804117,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 1560
+    },
+    {
+      "axis_one_real_seed_candidates": 3,
+      "cheap_upper_candidates": 4,
+      "minimum_lower_slack_m": 0.0011556381342642252,
+      "one_real_seed_candidates": 3,
+      "oracle_upper_candidates": 3,
+      "sampled_row": 1625
+    },
+    {
+      "axis_one_real_seed_candidates": 14,
+      "cheap_upper_candidates": 19,
+      "minimum_lower_slack_m": 0.0011394681318457611,
+      "one_real_seed_candidates": 16,
+      "oracle_upper_candidates": 12,
+      "sampled_row": 1690
+    },
+    {
+      "axis_one_real_seed_candidates": 11,
+      "cheap_upper_candidates": 11,
+      "minimum_lower_slack_m": 0.001145241439152539,
+      "one_real_seed_candidates": 10,
+      "oracle_upper_candidates": 8,
+      "sampled_row": 1755
+    },
+    {
+      "axis_one_real_seed_candidates": 12,
+      "cheap_upper_candidates": 16,
+      "minimum_lower_slack_m": 0.0012010052674872873,
+      "one_real_seed_candidates": 12,
+      "oracle_upper_candidates": 10,
+      "sampled_row": 1820
+    },
+    {
+      "axis_one_real_seed_candidates": 10,
+      "cheap_upper_candidates": 14,
+      "minimum_lower_slack_m": 0.0011314171641185755,
+      "one_real_seed_candidates": 10,
+      "oracle_upper_candidates": 9,
+      "sampled_row": 1885
+    },
+    {
+      "axis_one_real_seed_candidates": 5,
+      "cheap_upper_candidates": 14,
+      "minimum_lower_slack_m": 0.0011593481031758612,
+      "one_real_seed_candidates": 5,
+      "oracle_upper_candidates": 5,
+      "sampled_row": 1950
+    },
+    {
+      "axis_one_real_seed_candidates": 5,
+      "cheap_upper_candidates": 14,
+      "minimum_lower_slack_m": 0.0011578214170589463,
+      "one_real_seed_candidates": 5,
+      "oracle_upper_candidates": 5,
+      "sampled_row": 2015
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 4,
+      "minimum_lower_slack_m": 0.0011086554778214075,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 2080
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 5,
+      "minimum_lower_slack_m": 0.0011123951410539068,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 2145
+    },
+    {
+      "axis_one_real_seed_candidates": 5,
+      "cheap_upper_candidates": 6,
+      "minimum_lower_slack_m": 0.0011217713182249955,
+      "one_real_seed_candidates": 4,
+      "oracle_upper_candidates": 4,
+      "sampled_row": 2210
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 4,
+      "minimum_lower_slack_m": 0.0011041493097608268,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 2275
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 3,
+      "minimum_lower_slack_m": 0.0010621836569605636,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 2340
+    },
+    {
+      "axis_one_real_seed_candidates": 3,
+      "cheap_upper_candidates": 4,
+      "minimum_lower_slack_m": 0.0011395730059887421,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 2405
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 1,
+      "minimum_lower_slack_m": 0.001126519135825843,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 2470
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 1,
+      "minimum_lower_slack_m": 0.0010756306052065456,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 2535
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 3,
+      "minimum_lower_slack_m": 0.00108721181830021,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 2600
+    },
+    {
+      "axis_one_real_seed_candidates": 3,
+      "cheap_upper_candidates": 5,
+      "minimum_lower_slack_m": 0.0011247277622586371,
+      "one_real_seed_candidates": 3,
+      "oracle_upper_candidates": 3,
+      "sampled_row": 2665
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 2,
+      "minimum_lower_slack_m": 0.001147454052057989,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 2730
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 3,
+      "minimum_lower_slack_m": 0.0011613071883453119,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 2795
+    },
+    {
+      "axis_one_real_seed_candidates": 4,
+      "cheap_upper_candidates": 7,
+      "minimum_lower_slack_m": 0.0010773220523197513,
+      "one_real_seed_candidates": 4,
+      "oracle_upper_candidates": 4,
+      "sampled_row": 2860
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 3,
+      "minimum_lower_slack_m": 0.0010854048819499973,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 2925
+    },
+    {
+      "axis_one_real_seed_candidates": 3,
+      "cheap_upper_candidates": 4,
+      "minimum_lower_slack_m": 0.0010453099178043268,
+      "one_real_seed_candidates": 3,
+      "oracle_upper_candidates": 3,
+      "sampled_row": 2990
+    },
+    {
+      "axis_one_real_seed_candidates": 3,
+      "cheap_upper_candidates": 6,
+      "minimum_lower_slack_m": 0.00119384270966999,
+      "one_real_seed_candidates": 3,
+      "oracle_upper_candidates": 3,
+      "sampled_row": 3055
+    },
+    {
+      "axis_one_real_seed_candidates": 28,
+      "cheap_upper_candidates": 34,
+      "minimum_lower_slack_m": 0.0009984894132347433,
+      "one_real_seed_candidates": 28,
+      "oracle_upper_candidates": 26,
+      "sampled_row": 3120
+    },
+    {
+      "axis_one_real_seed_candidates": 13,
+      "cheap_upper_candidates": 20,
+      "minimum_lower_slack_m": 0.0010844557856119486,
+      "one_real_seed_candidates": 13,
+      "oracle_upper_candidates": 13,
+      "sampled_row": 3185
+    },
+    {
+      "axis_one_real_seed_candidates": 3,
+      "cheap_upper_candidates": 4,
+      "minimum_lower_slack_m": 0.0011831190908116462,
+      "one_real_seed_candidates": 3,
+      "oracle_upper_candidates": 3,
+      "sampled_row": 3250
+    },
+    {
+      "axis_one_real_seed_candidates": 2,
+      "cheap_upper_candidates": 5,
+      "minimum_lower_slack_m": 0.0010764212322443567,
+      "one_real_seed_candidates": 2,
+      "oracle_upper_candidates": 2,
+      "sampled_row": 3315
+    },
+    {
+      "axis_one_real_seed_candidates": 5,
+      "cheap_upper_candidates": 6,
+      "minimum_lower_slack_m": 0.0009189536645363705,
+      "one_real_seed_candidates": 5,
+      "oracle_upper_candidates": 5,
+      "sampled_row": 3380
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 6,
+      "minimum_lower_slack_m": 0.0011355885125966803,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 3445
+    },
+    {
+      "axis_one_real_seed_candidates": 7,
+      "cheap_upper_candidates": 12,
+      "minimum_lower_slack_m": 0.0011191391409951235,
+      "one_real_seed_candidates": 7,
+      "oracle_upper_candidates": 6,
+      "sampled_row": 3510
+    },
+    {
+      "axis_one_real_seed_candidates": 7,
+      "cheap_upper_candidates": 11,
+      "minimum_lower_slack_m": 0.0010892354673499305,
+      "one_real_seed_candidates": 6,
+      "oracle_upper_candidates": 6,
+      "sampled_row": 3575
+    },
+    {
+      "axis_one_real_seed_candidates": 7,
+      "cheap_upper_candidates": 10,
+      "minimum_lower_slack_m": 0.0011244369104155827,
+      "one_real_seed_candidates": 7,
+      "oracle_upper_candidates": 7,
+      "sampled_row": 3640
+    },
+    {
+      "axis_one_real_seed_candidates": 13,
+      "cheap_upper_candidates": 16,
+      "minimum_lower_slack_m": 0.0011379302172259964,
+      "one_real_seed_candidates": 11,
+      "oracle_upper_candidates": 10,
+      "sampled_row": 3705
+    },
+    {
+      "axis_one_real_seed_candidates": 7,
+      "cheap_upper_candidates": 11,
+      "minimum_lower_slack_m": 0.0011163169499968095,
+      "one_real_seed_candidates": 7,
+      "oracle_upper_candidates": 7,
+      "sampled_row": 3770
+    },
+    {
+      "axis_one_real_seed_candidates": 5,
+      "cheap_upper_candidates": 9,
+      "minimum_lower_slack_m": 0.0011423218911203736,
+      "one_real_seed_candidates": 5,
+      "oracle_upper_candidates": 5,
+      "sampled_row": 3835
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 2,
+      "minimum_lower_slack_m": 0.0011867091065450863,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 3900
+    },
+    {
+      "axis_one_real_seed_candidates": 3,
+      "cheap_upper_candidates": 5,
+      "minimum_lower_slack_m": 0.0011649320632818594,
+      "one_real_seed_candidates": 3,
+      "oracle_upper_candidates": 3,
+      "sampled_row": 3965
+    },
+    {
+      "axis_one_real_seed_candidates": 1,
+      "cheap_upper_candidates": 2,
+      "minimum_lower_slack_m": 0.0011496795850839125,
+      "one_real_seed_candidates": 1,
+      "oracle_upper_candidates": 1,
+      "sampled_row": 4030
+    },
+    {
+      "axis_one_real_seed_candidates": 3,
+      "cheap_upper_candidates": 6,
+      "minimum_lower_slack_m": 0.001076888372119278,
+      "one_real_seed_candidates": 3,
+      "oracle_upper_candidates": 3,
+      "sampled_row": 4095
+    }
+  ],
+  "scope": "Read-only candidate-count diagnostic using 64 evenly selected states from the saved 4096-state trial. No performance measurement, production pruning, field modification or mesh/FCL error acceptance. Floating-point bound certification remains required before production.",
+  "sphere_queries_checked": 66368,
+  "states": 64,
+  "statistics": {
+    "axis_one_real_seed_candidates": {
+      "maximum": 28,
+      "mean": 4.59375,
+      "median": 3.0,
+      "minimum": 1,
+      "p95": 13
+    },
+    "cheap_upper_candidates": {
+      "maximum": 34,
+      "mean": 6.90625,
+      "median": 5.0,
+      "minimum": 1,
+      "p95": 16
+    },
+    "one_real_seed_candidates": {
+      "maximum": 28,
+      "mean": 4.34375,
+      "median": 3.0,
+      "minimum": 1,
+      "p95": 12
+    },
+    "oracle_upper_candidates": {
+      "maximum": 26,
+      "mean": 4.0625,
+      "median": 3.0,
+      "minimum": 1,
+      "p95": 11
+    }
+  },
+  "threads": 8
+}

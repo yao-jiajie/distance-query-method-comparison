@@ -1,0 +1,297 @@
+{
+  "cases": [
+    {
+      "name": "inline_binary64_neighbors_match_libm_bits_including_zero_subnormal_and_nan",
+      "passed": true
+    },
+    {
+      "name": "neighbor_boundary_fallback_preserves_libm_exception_flags",
+      "passed": true
+    },
+    {
+      "name": "mixed_mask_and_solid_source_counts",
+      "passed": true
+    },
+    {
+      "name": "upstream_constant_corrections_preserved_bitwise",
+      "passed": true
+    },
+    {
+      "name": "all_controls_match_exhaustive_integer_nearest_source",
+      "passed": true
+    },
+    {
+      "name": "all_controls_match_original_distance_bspline",
+      "passed": true
+    },
+    {
+      "name": "bounded_halo_tiles_equal_one_global_transform",
+      "passed": true
+    },
+    {
+      "name": "compact_squared_distances_no_source_owner_payload",
+      "passed": true
+    },
+    {
+      "name": "halo_memory_limit_rejected_before_file_creation",
+      "passed": true
+    },
+    {
+      "name": "existing_output_is_not_overwritten",
+      "passed": true
+    },
+    {
+      "name": "invalid_spacing_and_cap_rejected",
+      "passed": true
+    },
+    {
+      "name": "source_record_count_is_checked",
+      "passed": true
+    },
+    {
+      "name": "mask_bits_outside_partial_tile_are_rejected",
+      "passed": true
+    },
+    {
+      "name": "point_values_match_upstream_including_faces_negative_coordinates_and_cap",
+      "passed": true
+    },
+    {
+      "name": "raw_spatial_gradients_match_upstream",
+      "passed": true
+    },
+    {
+      "name": "analytic_gradients_match_finite_differences",
+      "passed": true
+    },
+    {
+      "name": "read_only_mapping_and_owned_control_values_match",
+      "passed": true
+    },
+    {
+      "name": "value_only_simd_and_scalar_remainder_match",
+      "passed": true
+    },
+    {
+      "name": "same_cell_support_reused_without_field_copy",
+      "passed": true
+    },
+    {
+      "name": "cell_crossing_refreshes_changed_stencil",
+      "passed": true
+    },
+    {
+      "name": "mismatched_prepared_point_is_rejected",
+      "passed": true
+    },
+    {
+      "name": "nonfinite_preparation_invalidates_partial_cache",
+      "passed": true
+    },
+    {
+      "name": "cache_recovers_after_rejected_input",
+      "passed": true
+    },
+    {
+      "name": "foreign_field_cannot_use_prepared_cache",
+      "passed": true
+    },
+    {
+      "name": "outside_published_controls_is_not_treated_as_cap",
+      "passed": true
+    },
+    {
+      "name": "proved_cap_support_returns_constant_and_zero_gradient",
+      "passed": true
+    },
+    {
+      "name": "legacy_65536_slot_limit_rejects_1037_spheres",
+      "passed": true
+    },
+    {
+      "name": "global_minimum_radius_and_lowest_id_ties_match_exhaustive_upstream",
+      "passed": true
+    },
+    {
+      "name": "only_active_sphere_gradient_is_evaluated",
+      "passed": true
+    },
+    {
+      "name": "pruning_requires_this_fields_complete_coefficient_scan",
+      "passed": true
+    },
+    {
+      "name": "fast_coarse_also_requires_actual_coefficient_scan",
+      "passed": true
+    },
+    {
+      "name": "actual_neighbor_differences_enclosed_by_outward_scan",
+      "passed": true
+    },
+    {
+      "name": "pruned_global_value_id_and_gradient_match_original_bitwise",
+      "passed": true
+    },
+    {
+      "name": "all_spheres_bounded_only_winner_differentiated",
+      "passed": true
+    },
+    {
+      "name": "precomputed_scalar_and_simd_coarse_match_original_minimum_bitwise",
+      "passed": true
+    },
+    {
+      "name": "four_lane_and_scalar_bounds_match_bits_and_enclose_old_protected_bounds",
+      "passed": true
+    },
+    {
+      "name": "unchanged_field_and_radii_reuse_precomputed_offsets",
+      "passed": true
+    },
+    {
+      "name": "in_place_radius_change_rebuilds_protected_offsets",
+      "passed": true
+    },
+    {
+      "name": "same_radius_vector_address_cannot_reuse_stale_offsets",
+      "passed": true
+    },
+    {
+      "name": "packed_candidate_simd_reduces_supports_and_preserves_bits",
+      "passed": true
+    },
+    {
+      "name": "arbitrary_state_jumps_radii_ties_and_scalar_tail_match_exhaustive_bitwise",
+      "passed": true
+    },
+    {
+      "name": "every_random_sphere_lower_bound_encloses_original_computed_value",
+      "passed": true
+    },
+    {
+      "name": "fast_coarse_arbitrary_jumps_changed_radii_and_candidate_simd_match_bits",
+      "passed": true
+    },
+    {
+      "name": "merged_rounding_envelope_dominates_all_random_old_lower_bounds",
+      "passed": true
+    },
+    {
+      "name": "rough_controls_use_measured_bound_instead_of_assuming_unit_lipschitz",
+      "passed": true
+    },
+    {
+      "name": "fast_offsets_preserve_arbitrary_rough_control_field_not_only_unit_lipschitz_fields",
+      "passed": true
+    },
+    {
+      "name": "strict_pruning_keeps_equal_values_and_lowest_id",
+      "passed": true
+    },
+    {
+      "name": "fast_coarse_retains_equal_and_duplicate_id_candidates",
+      "passed": true
+    },
+    {
+      "name": "fp64_coarse_preserves_negative_half_cell_boundaries_zero_and_all_tail_sizes",
+      "passed": true
+    },
+    {
+      "name": "every_simd_lane_and_scalar_tail_reject_domain_and_nonfinite_input_before_loads",
+      "passed": true
+    },
+    {
+      "name": "cached_offsets_cannot_hide_nonfinite_radius_mutation",
+      "passed": true
+    },
+    {
+      "name": "offset_overflow_falls_back_to_original_protected_filter",
+      "passed": true
+    },
+    {
+      "name": "offset_cache_rebuilds_for_new_field_identity_and_array_shape",
+      "passed": true
+    },
+    {
+      "name": "out_of_domain_sphere_cannot_be_hidden_by_pruning",
+      "passed": true
+    },
+    {
+      "name": "nonfinite_sphere_cannot_be_hidden_by_pruning",
+      "passed": true
+    },
+    {
+      "name": "certificate_scan_rejects_corruption_even_outside_query_supports",
+      "passed": true
+    },
+    {
+      "name": "prepared_bound_cannot_be_reused_for_another_field",
+      "passed": true
+    },
+    {
+      "name": "private_query_workspace_can_switch_between_certified_fields",
+      "passed": true
+    },
+    {
+      "name": "changed_rounding_mode_cannot_invalidate_pruning_guard_silently",
+      "passed": true
+    },
+    {
+      "name": "eight_workers_share_one_immutable_field_with_private_stencils",
+      "passed": true
+    },
+    {
+      "name": "eight_workers_share_field_with_private_fast_coarse_offsets",
+      "passed": true
+    },
+    {
+      "name": "empty_halo_proof_skips_edt",
+      "passed": true
+    },
+    {
+      "name": "empty_scene_has_original_far_value",
+      "passed": true
+    },
+    {
+      "name": "pruned_all_cap_value_zero_gradient_radius_ties_match_bitwise",
+      "passed": true
+    },
+    {
+      "name": "fast_coarse_preserves_far_cap_zero_gradient_and_unknown_support_flag",
+      "passed": true
+    },
+    {
+      "name": "solid_halo_skips_edt_and_preserves_constant_controls",
+      "passed": true
+    },
+    {
+      "name": "homogeneous_occupied_interior_gradient_matches_zero_with_roundoff",
+      "passed": true
+    },
+    {
+      "name": "uint32_range_is_selected_and_workspace_guard_applies",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "Software formulas, occupancy, resource bounds and concurrent queries only; no FCL error acceptance",
+  "process_supervisor": {
+    "wall_seconds": 0.109540609002579,
+    "peak_sampled_rss_bytes": 4063232,
+    "limit_bytes": 3221225472,
+    "rss_scope": "Owned process-group RSS sum, including optional JIT compiler children; shared pages may be counted in multiple processes"
+  },
+  "whole_dataset_evaluation": false,
+  "error_validation_performed": false,
+  "runner_elapsed_seconds": 0.1101872550061671,
+  "implementation_source_sha256": {
+    "methods/method_05_bspline/native/build.cpp": "3ffffdb370af853505ecefb632c0bdc31ac82479d4cafcbf32a05e73f0c8aeca",
+    "methods/method_05_bspline/native/states.cpp": "40afa5e1377f60baefc380f83a366d3ce510b40cec3d44d21afe41e88606387d",
+    "methods/method_05_bspline/native/coarse_rounding.h": "988cdbef7186aefef0f7f37e18573cb57f57f39e82c5aa580a0fb8505d1f87c1",
+    "methods/method_05_bspline/native/main.cpp": "64c58f5572399731e49c75cf8e9744dfb63d5b0e49c04bf3d2f4ba9dbe15c6fd",
+    "methods/method_05_bspline/native/bspline.h": "92ed1ceab6e374f2aa4bb95eba1bdd80cc1ce8c34b9b01df02cbc7da720907c3",
+    "methods/method_05_bspline/native/query.cpp": "66eec5f02e4467f024fe5935ae1f536871818813ba08f4ca952fa02347bb8138",
+    "methods/method_05_bspline/native/profile.cpp": "902fd631100197066adf98e5fe92dae19bd949d25f542d5fd2f2bb11f2210413",
+    "methods/method_05_bspline/native/tests.cpp": "007c6b074155d7a40d699011fde392934128861403f2a383aa1cc7f36c3e9bce"
+  }
+}

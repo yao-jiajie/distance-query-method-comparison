@@ -1,0 +1,6 @@
+{
+  "points": 1664,
+  "max_abs_error_m": 9.725560032603716e-14,
+  "reference": "Per-convex unsigned triangle distance and generalized winding-number sign",
+  "scope": "Deterministic random, interior and surface-offset points; not every control"
+}

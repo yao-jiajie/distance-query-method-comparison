@@ -1,0 +1,591 @@
+{
+  "amortized_seconds_per_state": 3.19681875e-05,
+  "backend": "Pinned SHUA native CPU core, Linux GCC AVX2/FMA; full 1064 spheres; separate environment/self channels",
+  "batch_size": 4,
+  "complete": true,
+  "environment_field_checks": 33184,
+  "environment_margin_m": 0.012,
+  "environment_witness_scope": "sphere ID plus map ID 0; b=-1; point_b and normal EstimatedFromField, not exact convex-piece ownership",
+  "field": {
+    "algorithm_validation": {
+      "max_abs_error_m": 1.7959507880860315e-08,
+      "probes": 1664,
+      "reference": "min of per-convex libigl unsigned triangle distance with winding-number sign",
+      "scope": "seeded points, per-piece interior and surface +/-1um probes; not all field nodes",
+      "sign_disagreements_beyond_1e_8": 0
+    },
+    "axis_order": "z,y,x; x contiguous",
+    "builder_policy": "bounded process pool for unsigned field, serial convex interiors; BLAS/OpenMP environment budget 1 per worker; libigl wheel internal threads not asserted",
+    "builder_workers": 8,
+    "complete": true,
+    "data_file": "field.float32.bin",
+    "data_sha256": "e147a68db5774cdcf210217dd1f66d8517c018ad8e846cc98dac3389acc33ae1",
+    "dims_xyz": [
+      573,
+      737,
+      472
+    ],
+    "dtype": "float32",
+    "field_bytes": 797304288,
+    "field_cache_key": "d11acb8609fc3b3323f8f3ec88f2f3567bd1136463035d90231a8374212bd2ec",
+    "field_definition": "min of signed Euclidean distance to each runtime fixed convex; not exact signed distance to union in overlaps",
+    "field_hash_seconds": 2.1376427780051017,
+    "field_output_flush_seconds": 1.2327227679998032,
+    "field_sampling_seconds": 928.3386204039998,
+    "field_sign_seconds": 19.519881872998667,
+    "field_total_elapsed_seconds": 952.8576648900016,
+    "field_validation_seconds": 1.082796701000916,
+    "geometry_parts": 288,
+    "grid_points": 199326072,
+    "interpolation": "SHUA FP32 trilinear; no truncation",
+    "libigl": "2.6.3",
+    "map_geometry_preparation_seconds": 0.27786600299805286,
+    "max_m": 0.4990035891532898,
+    "min_m": -0.08419181406497955,
+    "numpy": "2.2.6",
+    "origin_m": [
+      -0.17600000835955143,
+      -1.026000048732385,
+      0.024000000208616257
+    ],
+    "outside_policy": "Unknown, never safe/infinite-clearance fallback",
+    "requested_resolution_m": 0.002,
+    "resolution_m": 0.0020000000949949026,
+    "source_geometry_sha256": "0827f491dd8bf5783c0703154f941807614fd18b697f3ed0107bcf249e4548e6",
+    "source_model_sha256": "276c5b26aa77cfb2725e454ecc538b3e8340fa599898de015564cf63258a95be",
+    "source_preflight_sha256": "bef47c651b9bd607f8d111f29fcc30f907d1d2613ae131cb61c136bea2aa5181"
+  },
+  "input_binary_read_seconds": 3.1248e-05,
+  "invalid_environment_witnesses": 0,
+  "invalid_self_witnesses": 0,
+  "method_id": "method_02_esdf",
+  "nearest_filter": true,
+  "numeric_scope": "FP64 calibrated native FK; FP32 sphere centers, radii and query kernels; safety uses baseline >= threshold convention",
+  "output_write_seconds": 0.000479359,
+  "peak_process_rss_bytes": 829423616,
+  "preparation": {
+    "center_max_m": [
+      0.9592246413230896,
+      0.43612927198410034,
+      0.9575663208961487
+    ],
+    "center_min_m": [
+      -0.16652275621891022,
+      -1.0171332359313965,
+      0.03323148190975189
+    ],
+    "complete": true,
+    "dims_xyz": [
+      573,
+      737,
+      472
+    ],
+    "domain_scan_seconds": 1.699600335,
+    "field_bytes": 797304288,
+    "field_cache_key": "d11acb8609fc3b3323f8f3ec88f2f3567bd1136463035d90231a8374212bd2ec",
+    "fk_max_matrix_difference": 4.440892098500626e-16,
+    "grid_points": 199326072,
+    "model_export_and_validation_seconds": 1.592214814,
+    "origin_m": [
+      -0.17600000835955143,
+      -1.026000048732385,
+      0.024000000208616257
+    ],
+    "query_spheres_per_state": 1037,
+    "requested_resolution_m": 0.002,
+    "resolution_m": 0.0020000000949949026,
+    "source_state_count": 963979,
+    "sphere_center_max_coordinate_difference_m": 2.980170055177922e-08,
+    "threads": 8,
+    "within_int32_gather": true
+  },
+  "profile_worker_seconds_sum": {
+    "environment_field_and_witness": 0.002264272,
+    "joint_fk_and_centers": 0.000289608,
+    "self_distance_and_witness": 0.0008243860000000003
+  },
+  "query_rounds": [
+    {
+      "round": 1,
+      "wall_seconds": 0.001022982
+    }
+  ],
+  "query_wall_seconds": 0.001022982,
+  "safe": 27,
+  "scene_initialization_seconds": 3.703991836,
+  "self_margin_m": 0.001,
+  "self_sphere_checks": 109640,
+  "states": 32,
+  "states_per_second": 31281.09781012765,
+  "threads": 8,
+  "timing_note": "One eight-worker traversal includes dispatch, FK, center transforms, both geometry channels, winning-point reconstruction and result-buffer writes. Build, preparation, context setup, warmup, verification and output separate. Worker sums are not wall time. Progress logging included.",
+  "unknown": 0,
+  "unsafe": 5,
+  "warmup_seconds": 0.001014812,
+  "validation": {
+    "cases": [
+      {
+        "environment_error_m": 6.886193258004436e-06,
+        "environment_esdf_m": 0.09984679520130157,
+        "environment_fcl_m": 0.09983990900804357,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.8737077341068886e-09,
+        "self_fcl_m": 0.028673445794844665,
+        "self_shua_m": 0.0286734476685524,
+        "state_index": 0
+      },
+      {
+        "environment_error_m": 5.596367595755991e-06,
+        "environment_esdf_m": 0.08070646971464157,
+        "environment_fcl_m": 0.08070087334704582,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.538308060447524e-08,
+        "self_fcl_m": 0.028937867393211487,
+        "self_shua_m": 0.028937852010130882,
+        "state_index": 1
+      },
+      {
+        "environment_error_m": 1.8088977829511244e-08,
+        "environment_esdf_m": 0.10856103152036667,
+        "environment_fcl_m": 0.1085610496093445,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 2.6736917749237143e-09,
+        "self_fcl_m": 0.02052221714598563,
+        "self_shua_m": 0.020522214472293854,
+        "state_index": 2
+      },
+      {
+        "environment_error_m": 2.1752512988498784e-06,
+        "environment_esdf_m": 0.10971105843782425,
+        "environment_fcl_m": 0.1097088831865254,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.4917130516933774e-09,
+        "self_fcl_m": 0.027833969892668252,
+        "self_shua_m": 0.0278339684009552,
+        "state_index": 3
+      },
+      {
+        "environment_error_m": 1.8024726610825492e-06,
+        "environment_esdf_m": 0.027242155745625496,
+        "environment_fcl_m": 0.027240353272964413,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 3.0180998662060476e-08,
+        "self_fcl_m": 0.02844541930276952,
+        "self_shua_m": 0.02844538912177086,
+        "state_index": 4
+      },
+      {
+        "environment_error_m": 1.4827207018321131e-05,
+        "environment_esdf_m": 0.046915724873542786,
+        "environment_fcl_m": 0.046900897666524465,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 6.773942094751018e-09,
+        "self_fcl_m": 0.028626574880010504,
+        "self_shua_m": 0.0286265816539526,
+        "state_index": 5
+      },
+      {
+        "environment_error_m": 7.991416049121097e-06,
+        "environment_esdf_m": 0.02970583736896515,
+        "environment_fcl_m": 0.029697845952916028,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 6.629665476320934e-09,
+        "self_fcl_m": 0.02880353376404466,
+        "self_shua_m": 0.028803540393710136,
+        "state_index": 6
+      },
+      {
+        "environment_error_m": 1.574764476042212e-07,
+        "environment_esdf_m": 0.1090441420674324,
+        "environment_fcl_m": 0.1090439845909848,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 4.9891743791885546e-09,
+        "self_fcl_m": 0.028064139786097037,
+        "self_shua_m": 0.028064144775271416,
+        "state_index": 7
+      },
+      {
+        "environment_error_m": 2.5897366265889565e-05,
+        "environment_esdf_m": 0.06445616483688354,
+        "environment_fcl_m": 0.06448206220314943,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.2737977311827464e-08,
+        "self_fcl_m": 0.02752652608109732,
+        "self_shua_m": 0.02752653881907463,
+        "state_index": 8
+      },
+      {
+        "environment_error_m": 3.996531009388404e-06,
+        "environment_esdf_m": 0.03992966562509537,
+        "environment_fcl_m": 0.03992566909408598,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.541470414506696e-08,
+        "self_fcl_m": 0.027440764523495496,
+        "self_shua_m": 0.02744074910879135,
+        "state_index": 9
+      },
+      {
+        "environment_error_m": 3.5757931928243752e-06,
+        "environment_esdf_m": -0.010679111815989017,
+        "environment_fcl_m": -0.010682687609181842,
+        "esdf_safe": false,
+        "fcl_safe": false,
+        "self_error_m": 4.701044362814821e-09,
+        "self_fcl_m": 0.012553969353709418,
+        "self_shua_m": 0.01255397405475378,
+        "state_index": 10
+      },
+      {
+        "environment_error_m": 1.1449301325575784e-05,
+        "environment_esdf_m": 0.015834568068385124,
+        "environment_fcl_m": 0.01582311876705955,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.749413275700662e-08,
+        "self_fcl_m": 0.0033158857522699835,
+        "self_shua_m": 0.0033159032464027405,
+        "state_index": 11
+      },
+      {
+        "environment_error_m": 4.416991571366824e-06,
+        "environment_esdf_m": 0.0621819905936718,
+        "environment_fcl_m": 0.06217757360210043,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 8.98297475987464e-09,
+        "self_fcl_m": 0.02752931821588827,
+        "self_shua_m": 0.02752932719886303,
+        "state_index": 12
+      },
+      {
+        "environment_error_m": 4.2308349837427706e-08,
+        "environment_esdf_m": 0.012676222249865532,
+        "environment_fcl_m": 0.01267626455821537,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.974710909374844e-08,
+        "self_fcl_m": 0.028460831570715585,
+        "self_shua_m": 0.02846081182360649,
+        "state_index": 13
+      },
+      {
+        "environment_error_m": 1.2505397385292535e-05,
+        "environment_esdf_m": 0.007556157186627388,
+        "environment_fcl_m": 0.0075436517892420955,
+        "esdf_safe": false,
+        "fcl_safe": false,
+        "self_error_m": 9.109184510858181e-09,
+        "self_fcl_m": 0.028601315076544516,
+        "self_shua_m": 0.028601324185729027,
+        "state_index": 14
+      },
+      {
+        "environment_error_m": 3.5304480422437834e-08,
+        "environment_esdf_m": 0.10903679579496384,
+        "environment_fcl_m": 0.10903676049048341,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 2.5438734972682564e-08,
+        "self_fcl_m": 0.028060692069461858,
+        "self_shua_m": 0.02806071750819683,
+        "state_index": 15
+      },
+      {
+        "environment_error_m": 2.9712682318439043e-06,
+        "environment_esdf_m": 0.1081673875451088,
+        "environment_fcl_m": 0.10816441627687695,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 2.3032905395459213e-08,
+        "self_fcl_m": 0.028131581161735718,
+        "self_shua_m": 0.028131604194641113,
+        "state_index": 16
+      },
+      {
+        "environment_error_m": 4.53395051305816e-06,
+        "environment_esdf_m": 0.06597040593624115,
+        "environment_fcl_m": 0.06596587198572809,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 5.843369347419136e-09,
+        "self_fcl_m": 0.028259843332441466,
+        "self_shua_m": 0.028259849175810814,
+        "state_index": 17
+      },
+      {
+        "environment_error_m": 2.536249771853405e-06,
+        "environment_esdf_m": 0.10990072041749954,
+        "environment_fcl_m": 0.10989818416772769,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.1288050577595854e-08,
+        "self_fcl_m": 0.027341531701806948,
+        "self_shua_m": 0.02734152041375637,
+        "state_index": 18
+      },
+      {
+        "environment_error_m": 1.238289648111679e-07,
+        "environment_esdf_m": 0.035503044724464417,
+        "environment_fcl_m": 0.035502920895499605,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.026132687501069e-08,
+        "self_fcl_m": 0.027759435569852744,
+        "self_shua_m": 0.02775944583117962,
+        "state_index": 19
+      },
+      {
+        "environment_error_m": 6.220273283952249e-08,
+        "environment_esdf_m": 0.10878991335630417,
+        "environment_fcl_m": 0.10878997555903701,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.7314075805019424e-08,
+        "self_fcl_m": 0.028729864015101768,
+        "self_shua_m": 0.028729846701025963,
+        "state_index": 20
+      },
+      {
+        "environment_error_m": 6.334980292406478e-06,
+        "environment_esdf_m": 0.05224550515413284,
+        "environment_fcl_m": 0.05223917017384044,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.6716401089744704e-08,
+        "self_fcl_m": 0.0263473186167879,
+        "self_shua_m": 0.02634730190038681,
+        "state_index": 21
+      },
+      {
+        "environment_error_m": 4.560527265287662e-06,
+        "environment_esdf_m": 0.060884274542331696,
+        "environment_fcl_m": 0.06087971401506641,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.6953950986164923e-09,
+        "self_fcl_m": 0.02775225026571809,
+        "self_shua_m": 0.02775224857032299,
+        "state_index": 22
+      },
+      {
+        "environment_error_m": 2.9197205667075288e-08,
+        "environment_esdf_m": 0.10903816670179367,
+        "environment_fcl_m": 0.109038137504588,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 8.415211250056842e-09,
+        "self_fcl_m": 0.02805959895647664,
+        "self_shua_m": 0.02805960737168789,
+        "state_index": 23
+      },
+      {
+        "environment_error_m": 9.33437351857691e-08,
+        "environment_esdf_m": 0.02909698151051998,
+        "environment_fcl_m": 0.029097074854255167,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.739762464994521e-08,
+        "self_fcl_m": 0.028646201529127755,
+        "self_shua_m": 0.028646184131503105,
+        "state_index": 24
+      },
+      {
+        "environment_error_m": 1.8284073245399685e-05,
+        "environment_esdf_m": 0.011998068541288376,
+        "environment_fcl_m": 0.011979784468042976,
+        "esdf_safe": false,
+        "fcl_safe": false,
+        "self_error_m": 2.0959058100178396e-09,
+        "self_fcl_m": 0.027162963291200132,
+        "self_shua_m": 0.027162965387105942,
+        "state_index": 25
+      },
+      {
+        "environment_error_m": 7.2783070901687175e-06,
+        "environment_esdf_m": 0.028455087915062904,
+        "environment_fcl_m": 0.028447809607972736,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 2.522804264104561e-09,
+        "self_fcl_m": 0.02872730112526608,
+        "self_shua_m": 0.028727298602461815,
+        "state_index": 26
+      },
+      {
+        "environment_error_m": 5.4273542486604764e-08,
+        "environment_esdf_m": 0.014488372951745987,
+        "environment_fcl_m": 0.014488427225288474,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 2.850469089238361e-08,
+        "self_fcl_m": 0.028409232751765483,
+        "self_shua_m": 0.028409261256456375,
+        "state_index": 27
+      },
+      {
+        "environment_error_m": 3.1117334264030294e-06,
+        "environment_esdf_m": 0.10858816653490067,
+        "environment_fcl_m": 0.10858505480147426,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.3222993332229205e-08,
+        "self_fcl_m": 0.02881440166205259,
+        "self_shua_m": 0.028814388439059258,
+        "state_index": 28
+      },
+      {
+        "environment_error_m": 1.6880018753669557e-05,
+        "environment_esdf_m": 0.0013208221644163132,
+        "environment_fcl_m": 0.0013039421456626436,
+        "esdf_safe": false,
+        "fcl_safe": false,
+        "self_error_m": 3.814758779696614e-09,
+        "self_fcl_m": 0.028050707563696382,
+        "self_shua_m": 0.028050711378455162,
+        "state_index": 29
+      },
+      {
+        "environment_error_m": 7.767060220846209e-06,
+        "environment_esdf_m": -0.009549425914883614,
+        "environment_fcl_m": -0.00955719297510446,
+        "esdf_safe": false,
+        "fcl_safe": false,
+        "self_error_m": 1.0046410502118075e-08,
+        "self_fcl_m": 0.012514018255519808,
+        "self_shua_m": 0.012514008209109306,
+        "state_index": 30
+      },
+      {
+        "environment_error_m": 1.6984683938181533e-06,
+        "environment_esdf_m": 0.10895054787397385,
+        "environment_fcl_m": 0.10894884940558003,
+        "esdf_safe": true,
+        "fcl_safe": true,
+        "self_error_m": 1.894191321155647e-08,
+        "self_fcl_m": 0.02801671033843938,
+        "self_shua_m": 0.028016729280352592,
+        "state_index": 31
+      }
+    ],
+    "environment_margin_m": 0.012,
+    "environment_max_abs_error_m": 2.5897366265889565e-05,
+    "environment_mean_abs_error_m": 5.552904696028477e-06,
+    "environment_rmse_m": 8.326840674057309e-06,
+    "false_safe_in_sample": 0,
+    "label_mismatches": 0,
+    "passed": true,
+    "scope": "Independent FCL for selected states only; approximation error and label mismatches reported, not a continuous collision guarantee",
+    "self_margin_m": 0.001,
+    "self_max_abs_error_m": 3.0180998662060476e-08,
+    "states_checked": 32,
+    "thresholds_relaxed": false,
+    "verification_seconds": 1.594178544
+  },
+  "comparison_to_method01b": {
+    "compared_states": 32,
+    "environment_max_abs_error_m": 2.5897366265889565e-05,
+    "environment_mean_abs_error_m": 5.552904696028477e-06,
+    "environment_rmse_m": 8.326840674057309e-06,
+    "self_max_abs_error_m": 3.0180998662060476e-08,
+    "label_mismatches": 0,
+    "false_safe": 0,
+    "false_unsafe": 0,
+    "unknown": 0,
+    "thresholds_relaxed": false,
+    "distance_strata_by_fcl_sign": {
+      "environment": {
+        "separated": {
+          "states": 30,
+          "max_abs_error_m": 2.5897366265889565e-05,
+          "mean_abs_error_m": 5.545003228641356e-06,
+          "rmse_m": 8.45704301775395e-06
+        },
+        "penetrating": {
+          "states": 2,
+          "max_abs_error_m": 7.767060220846209e-06,
+          "mean_abs_error_m": 5.671426706835292e-06,
+          "rmse_m": 6.046218712224224e-06
+        }
+      },
+      "self": {
+        "separated": {
+          "states": 32,
+          "max_abs_error_m": 3.0180998662060476e-08,
+          "mean_abs_error_m": 1.1710489767886682e-08,
+          "rmse_m": 1.4174435518326898e-08
+        },
+        "penetrating": {
+          "states": 0,
+          "max_abs_error_m": 0.0,
+          "mean_abs_error_m": null,
+          "rmse_m": null
+        }
+      }
+    },
+    "environment_error_budget_m": 0.002,
+    "self_error_budget_m": 5e-06,
+    "all_rows_within_error_budget": true,
+    "comparison_seconds": 6.288154651003424,
+    "scope": "All output rows matched to saved Method1B distances and labels; field witness is estimated and has map ID, not exact convex ownership"
+  },
+  "whole_dataset_evaluation": false,
+  "input_preparation_seconds": 0.000180211995029822,
+  "input_validation_seconds": 0.46179252400179394,
+  "native_build_seconds": 0.0,
+  "analytic_test_process_seconds": 0.03036134700232651,
+  "field_preflight_reused": true,
+  "field_preflight_process_seconds": 6.435500108636916e-05,
+  "field_cache_reused": true,
+  "field_build_or_cache_validation_seconds": 2.2234641339964583,
+  "native_query_process_seconds": 3.7538532149992534,
+  "independent_verification_process_seconds": 1.6491642699984368,
+  "provenance": {
+    "method_config_sha256": "f2128773ab29b012b9015922f2085321f23f43dc5f0a1b422f0e2887fbfa0a0e",
+    "scene_config_sha256": "ffc25ec811c6ce129d20b5623bc1cb582a14c4ca2f7a59dd5b354ade34e68788",
+    "scene_manifest_sha256": "7fd31f99b3350bce0aa2d90a34f39b598b8a63f3bd2c1df8146de5a0239f1594",
+    "dataset_manifest_sha256": "435701c96af4af1c8a257dfb3ab0a7f7f4698adc7c0d88ab0c9ff7611affd60b",
+    "states_binary_sha256": "a0a0725a97b20e8e42b7805765eee53ffb589a515d743a6a88ea869df980eb57",
+    "sdk_binary_sha256": "f0ce39a49d5667dc758d3f52a4434d8062ddcaaed4362693046f73e3992f3d63",
+    "sdk_mir_binary_sha256": "ddca48e09ea294c0809753bbd98ad5924a75cb55180b001c5a2fffc979ad623a",
+    "fcl_binary_sha256": "691db1aa15eb269219531ff07b1926dd79379e7572b34fbb4b9219bcfa5eb042",
+    "source": {
+      "shua_repository": "ssh://git@gitlab.svfactory.com:22222/chendaoming/shua.git",
+      "shua_commit": "19a85e6a377f04efaf030c0f1d1c469ace170db3",
+      "source_config_sha256": "bd08b562f2022d9beb1bc3137e0404437214e7642eb888d039300dc6f5bc2470",
+      "note": "Only active robot calibrated DH is reused. Fixed environment world transforms stay frozen."
+    },
+    "joint_convention": "MORA_internal_rad",
+    "sphere_urdf": "/home/yjj/distance-query-method-comparison/assets/robots/Fanuc_200id_7L_optical_sphere/robot_spheres.urdf",
+    "sphere_urdf_sha256": "cbb84f913eb8972be5d4762aa071fad5f46182c1fd547e58238c321c2c3a1cb3",
+    "fk_reference_fixture_sha256": "007e2672324543fa87ab166fdd2311693badee10695195155a80e3a962d05b1b",
+    "baseline_method_config_sha256": "c16bc14e28bb2c230197f86cfcb8de788e150d19203d15adf4f0120cdaefed83",
+    "baseline_request_sha256": "f03c46a3f0d764b8b44792cb8ce48c50baf839406bed0a0cc794683d1e14f014",
+    "shua_commit": "19a85e6a377f04efaf030c0f1d1c469ace170db3",
+    "shua_manifest_sha256": "373cfb55e962bbc270a0c1e426a8857fb1019995871e5fe4b5626b8a97f6cfc5",
+    "query_states_sha256": "bf4563b80232b61b292e97549d968908921c841fd1b032817c9e0278345ff7b8"
+  },
+  "native_executable_sha256": "47cd53d0b99bafe2a3fd28a588df4e434b4b6c6685805225cd9b7ba241004891",
+  "implementation_source_sha256": {
+    "methods/method_02_esdf/CMakeLists.txt": "a932f721c5202bc794826a5d0acd3e00812ca075f2be4f819ea3d5b31d4e9ffa",
+    "methods/method_02_esdf/field.py": "f4f8fc1cd40be6e862833fde0480738cd192f45fd3be9bf091e82b689a8b53a4",
+    "methods/method_02_esdf/native/adapter.cpp": "a70d9cbc98259b8bcf1e877b7c46aa610a178be155ce979a236c2d4c96ed5c26",
+    "methods/method_02_esdf/native/adapter.h": "1f54d5e36b3370ecb4c5cadf2e2bd3d5f06441fea13a7d2f0614728a1c4aa8b6",
+    "methods/method_02_esdf/native/benchmark.cpp": "74dd1698644fd2e82582380ff10f1fb51e2935db78d82961d5cc30d8600560b3",
+    "methods/method_02_esdf/native/main.cpp": "f9d5eec7b053277af3447d637896fb78a0a1c7ebfe20ff7fb6234b3ca7833349",
+    "methods/method_02_esdf/native/prepare.cpp": "d06794667d6b2964f5fb46d53cdcc7eac97bed1f1880018dd6ab1fadf794209c",
+    "methods/method_02_esdf/native/tests.cpp": "8c01dcc0f0a78a6ffbd16e3ba0e3c59e7168bd0e089c939e39ac8897e0c1fc72",
+    "methods/method_02_esdf/runner.py": "947594a9169c5c8d48fc2e69cf6d8bf60df9c14bf87e229a321354ee3408fecf"
+  },
+  "results_csv_sha256": "0d89e8eefd40a45d11a4b04d7449291485f2d3b6dfe4537f83c17d21d7555429",
+  "runner_elapsed_before_final_summary_seconds": 14.681021401003818
+}

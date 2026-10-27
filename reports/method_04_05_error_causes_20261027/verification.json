@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checked_at": "2026-10-27T09:55:05.450943+08:00",
+  "scope": "Representative point reproduction and cause decomposition; not renewed full-state acceptance",
+  "selected_states": 4,
+  "selected_point_records": 8,
+  "distinct_points": 7,
+  "native_point_values_reproduced": 8,
+  "independent_bspline_stencils_reproduced": 8,
+  "occupied_union_distances_evaluated": 8,
+  "reference_convex_parts": 288,
+  "original_field_and_occupancy_hashes_verified": true,
+  "original_csv_hashes_checked": 4,
+  "original_formal_results_modified": false,
+  "fields_rebuilt": false,
+  "full_state_queries_repeated": false,
+  "report_sha256": "edae42fb4348aaf2b0260ae2415fd853ed151381a3e6880408cdf387c5d9ce7b",
+  "source_receipt_files": 30
+}

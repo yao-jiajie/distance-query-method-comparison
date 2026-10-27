@@ -1,0 +1,6 @@
+{
+  "sample_directory": "/home/yjj/distance-query-method-comparison/artifacts/method_04/lse_sampled_2mm_71bc403cc632",
+  "threads": 8,
+  "query_points_binary": "/home/yjj/distance-query-method-comparison/reports/method_04_05_error_causes_20261027/points.float32.bin",
+  "output_directory": "/home/yjj/distance-query-method-comparison/reports/method_04_05_error_causes_20261027/sampled"
+}

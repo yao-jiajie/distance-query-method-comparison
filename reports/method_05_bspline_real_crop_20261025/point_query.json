@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "gradient_scope": "Raw analytic derivative of the same cubic B-spline field",
+  "points": 32,
+  "query_wall_seconds": 0.000379892,
+  "threads": 8,
+  "unknown": 0,
+  "whole_dataset_evaluation": false
+}

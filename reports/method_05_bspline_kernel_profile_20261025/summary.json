@@ -1,0 +1,63 @@
+{
+  "cap_m": 0.008,
+  "complete": true,
+  "control_build_seconds": 0.003756283,
+  "control_count": 10648,
+  "maximum_gradient_difference": 0.0,
+  "passes_per_path": 1,
+  "paths": [
+    {
+      "coefficient_reads": 0,
+      "gradient_queries": 530944,
+      "path": "upstream_prepared_simd_all_gradients",
+      "query_wall_seconds": 0.032583424,
+      "refreshed_stencils": 0,
+      "reused_stencils": 0,
+      "simd_points": 0
+    },
+    {
+      "coefficient_reads": 530944,
+      "gradient_queries": 512,
+      "path": "value_only_scalar_active_gradient",
+      "query_wall_seconds": 0.025287074,
+      "refreshed_stencils": 8296,
+      "reused_stencils": 522648,
+      "simd_points": 0
+    },
+    {
+      "coefficient_reads": 530944,
+      "gradient_queries": 512,
+      "path": "value_only_avx2_active_gradient",
+      "query_wall_seconds": 0.024946238,
+      "refreshed_stencils": 8296,
+      "reused_stencils": 522648,
+      "simd_points": 530432
+    }
+  ],
+  "peak_workspace_payload_bytes": 72584,
+  "resolution_m": 0.002,
+  "scope": "Synthetic 512-state environment kernel, 8 outer workers, one pass per path. Includes cache/thread setup; excludes FK/self/file output. Original prepared SIMD computes gradients for every sphere. Warm shared fixture; not a formal speedup prediction.",
+  "simd_available": true,
+  "spheres_per_state": 1037,
+  "states": 512,
+  "threads": 8,
+  "upstream_build_seconds": 0.00032946,
+  "values_bitwise_equal": true,
+  "whole_dataset_evaluation": false,
+  "process_supervisor": {
+    "wall_seconds": 0.1123353270086227,
+    "peak_sampled_rss_bytes": 9830400,
+    "limit_bytes": 3221225472,
+    "rss_scope": "Owned process-group RSS sum, including optional JIT compiler children; shared pages may be counted in multiple processes"
+  },
+  "error_validation_performed": false,
+  "runner_elapsed_seconds": 0.11290469201048836,
+  "implementation_source_sha256": {
+    "methods/method_05_bspline/native/build.cpp": "3ffffdb370af853505ecefb632c0bdc31ac82479d4cafcbf32a05e73f0c8aeca",
+    "methods/method_05_bspline/native/main.cpp": "0489025d4e99be7b6ef9529a28b8e3c97315cab07338f6a2499202e4d8b0e8fb",
+    "methods/method_05_bspline/native/bspline.h": "41bc1b3bebff717ab4d6a970314dd2133131e23fb50f979af29464317ef3579a",
+    "methods/method_05_bspline/native/query.cpp": "3364e58ae18a4623e904067440b77daf9a2c6daa77555a6ec3577734216b53a3",
+    "methods/method_05_bspline/native/profile.cpp": "902fd631100197066adf98e5fe92dae19bd949d25f542d5fd2f2bb11f2210413",
+    "methods/method_05_bspline/native/tests.cpp": "069cd3e4ff14c4e1774ccce9fdea7606ce5cdedfb68a8bbef6ca7f3141ecb70b"
+  }
+}

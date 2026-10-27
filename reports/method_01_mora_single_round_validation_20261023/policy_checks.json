@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "sample_states": 32,
+  "threads": 8,
+  "query_rounds": 1,
+  "validation_passed": true,
+  "cli_rejects_repeated_rounds": true,
+  "native_rejects_repeated_rounds_before_query": true,
+  "formal_retained_round": 1,
+  "formal_query_wall_seconds": 639.384533386,
+  "formal_per_state_csv_hash_unchanged": true
+}

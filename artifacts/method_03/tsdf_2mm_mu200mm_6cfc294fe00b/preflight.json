@@ -1,0 +1,36 @@
+{
+  "center_max_m": [
+    0.9592246413230896,
+    0.43612927198410034,
+    0.9575663208961487
+  ],
+  "center_min_m": [
+    -0.16652275621891022,
+    -1.0171332359313965,
+    0.03323148190975189
+  ],
+  "complete": true,
+  "dims_xyz": [
+    573,
+    737,
+    472
+  ],
+  "domain_scan_seconds": 1.690083918,
+  "field_bytes": 797304288,
+  "field_cache_key": "6cfc294fe00b1c289ebee0190100025449f1f4376146b490473b563890c2515a",
+  "fk_max_matrix_difference": 4.440892098500626e-16,
+  "grid_points": 199326072,
+  "model_export_and_validation_seconds": 1.475326926,
+  "origin_m": [
+    -0.17600000835955143,
+    -1.026000048732385,
+    0.024000000208616257
+  ],
+  "query_spheres_per_state": 1037,
+  "requested_resolution_m": 0.002,
+  "resolution_m": 0.0020000000949949026,
+  "source_state_count": 963979,
+  "sphere_center_max_coordinate_difference_m": 2.980170055177922e-08,
+  "threads": 8,
+  "within_int32_gather": true
+}

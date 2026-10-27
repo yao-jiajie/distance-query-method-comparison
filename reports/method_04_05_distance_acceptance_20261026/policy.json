@@ -1,0 +1,8 @@
+{
+  "environment_abs_error_budget_m": 0.002,
+  "self_abs_error_budget_m": 5e-06,
+  "budget_basis": "Same 2mm environment / 5um self numerical criterion as Methods 02/03; no proxy-specific relaxation",
+  "scope": "All 963979 saved same-sphere state results versus saved Method 01B FCL; not continuous geometry or original convex model acceptance",
+  "original_margins_preserved": true,
+  "common_margin_labels": "Diagnostic reclassification at 12/1mm only"
+}

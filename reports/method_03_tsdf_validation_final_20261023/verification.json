@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "scope": "Output integrity and source provenance, not FCL numerical acceptance",
+  "rows_checked": 75,
+  "row_indices_match": true,
+  "finite_distances_and_witness_coordinates": true,
+  "safety_labels_match_config": true,
+  "source_and_executable_hashes_match": true,
+  "python_tests_passed": 7,
+  "native_analytic_cases_passed": 23,
+  "whole_dataset_evaluation": false,
+  "numerical_acceptance_passed": false
+}

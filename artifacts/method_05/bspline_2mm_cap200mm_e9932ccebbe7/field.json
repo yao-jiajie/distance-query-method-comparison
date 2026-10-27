@@ -1,0 +1,114 @@
+{
+  "axis_order": "z,y,x; x contiguous",
+  "bound_scope": "Ideal lower bound relative to closed occupied voxel union; not signed Euclidean penetration depth or a mesh error certificate",
+  "cap_m": 0.2,
+  "coefficient_write_seconds": 3.9458613209999998,
+  "complete": true,
+  "compressed_occupancy_storage_bytes": 63447216,
+  "construction_scope": "whole_dataset_controls",
+  "control_build_seconds": 7.724260314,
+  "control_count": 202464000,
+  "control_lower": [
+    -90,
+    -515,
+    10
+  ],
+  "control_upper_exclusive": [
+    486,
+    225,
+    485
+  ],
+  "cover_radius_m": 0.0017320708075688773,
+  "data_file": "controls.float64.bin",
+  "distance_bytes_per_cell": 2,
+  "distance_transform_seconds": 3.160540274,
+  "dtype": "float64",
+  "edt_axis_cells": 1488471156,
+  "edt_cells": 496157052,
+  "empty_tiles": 0,
+  "error_validation_performed": false,
+  "field_bytes": 1619712000,
+  "field_kind": "static_distance_bspline_lower_bound",
+  "interpolation_correction_m": 0.002000640000005685,
+  "mesh_to_occupancy_seconds_this_run": 0,
+  "numeric_scope": "Original center-distance controls, cap and constant corrections; no prefilter, no nearest-source labels",
+  "numerical_guard_m": 6.40000005684342e-07,
+  "occupancy_paint_seconds": 0.172446482,
+  "peak_workspace_payload_bytes": 992537824,
+  "preparation_seconds_native": 8.124532271,
+  "resolution_m": 0.002,
+  "solid_tiles": 0,
+  "source_halo_cells": 101,
+  "source_loading_seconds": 0.400119212,
+  "source_occupied_count": 512588262,
+  "squared_limit": 10175,
+  "threads": 8,
+  "tiles": 1,
+  "visited_regions": 116111,
+  "whole_dataset_field": true,
+  "source_field_metadata_sha256": "e3791a68aaa67038a0382290035b69c08c8a82d30c34cc28ab7386ad50e5467e",
+  "source_occupancy_files_sha256": {
+    "occupancy.json": "9134c17d86a9c35875043386fcca76189797d35d386111f9ba6a5f81a98e68d2",
+    "occupancy_regions.int64.bin": "4ce4e885a40ee2d6323ff73ccbb1f94dd10207111f6349da73d31d78ac3e691e",
+    "occupancy_masks.uint64.bin": "976ceecbf26098ecd05eea7a75ff27e7183513b48c2ada86bad6cf0be6241547"
+  },
+  "original_mesh_to_occupancy_seconds": 63.027818105,
+  "source_geometry_sha256": "0827f491dd8bf5783c0703154f941807614fd18b697f3ed0107bcf249e4548e6",
+  "source_model_sha256": "276c5b26aa77cfb2725e454ecc538b3e8340fa599898de015564cf63258a95be",
+  "domain_metadata_sha256": "11abfcbc16495a0c350ae814264f847c83ffccf21e0e9f8626d071c1e6b8605b",
+  "domain_coverage": {
+    "control_lower": [
+      -90,
+      -515,
+      10
+    ],
+    "control_upper_exclusive": [
+      486,
+      225,
+      485
+    ],
+    "controls_xyz": [
+      576,
+      740,
+      475
+    ],
+    "control_count": 202464000,
+    "field_bytes": 1619712000,
+    "query_world_lower_m": [
+      -0.17600000835955143,
+      -1.026000048732385,
+      0.024000000208616257
+    ],
+    "query_world_upper_m": [
+      0.9680000459775329,
+      0.4460000211838633,
+      0.9660000449512154
+    ],
+    "coordinate_policy": "Native p_k=(k+0.5)*h, origin0; cover complete reference node range with four-control support"
+  },
+  "data_sha256": "1a84810ad28d36fc235b5d0ce41c922df693c6d23dc0393137eb966b8c654966",
+  "native_executable_sha256": "fe26c7e36b4d5cd317193438fc50300f033b7ffec6bcfae699e760b58caed054",
+  "method_config_sha256": "08ba24e75e14ba1688b9aa3753d7c162e4208c6363b037c246c0fa7ec8b84b34",
+  "comparison_provenance": {
+    "method_config_sha256": "c16bc14e28bb2c230197f86cfcb8de788e150d19203d15adf4f0120cdaefed83",
+    "scene_config_sha256": "ffc25ec811c6ce129d20b5623bc1cb582a14c4ca2f7a59dd5b354ade34e68788",
+    "scene_manifest_sha256": "7fd31f99b3350bce0aa2d90a34f39b598b8a63f3bd2c1df8146de5a0239f1594",
+    "dataset_manifest_sha256": "435701c96af4af1c8a257dfb3ab0a7f7f4698adc7c0d88ab0c9ff7611affd60b",
+    "states_binary_sha256": "a0a0725a97b20e8e42b7805765eee53ffb589a515d743a6a88ea869df980eb57",
+    "sdk_binary_sha256": "f0ce39a49d5667dc758d3f52a4434d8062ddcaaed4362693046f73e3992f3d63",
+    "sdk_mir_binary_sha256": "ddca48e09ea294c0809753bbd98ad5924a75cb55180b001c5a2fffc979ad623a",
+    "fcl_binary_sha256": "691db1aa15eb269219531ff07b1926dd79379e7572b34fbb4b9219bcfa5eb042",
+    "source": {
+      "shua_repository": "ssh://git@gitlab.svfactory.com:22222/chendaoming/shua.git",
+      "shua_commit": "19a85e6a377f04efaf030c0f1d1c469ace170db3",
+      "source_config_sha256": "bd08b562f2022d9beb1bc3137e0404437214e7642eb888d039300dc6f5bc2470",
+      "note": "Only active robot calibrated DH is reused. Fixed environment world transforms stay frozen."
+    },
+    "joint_convention": "MORA_internal_rad",
+    "sphere_urdf": "/home/yjj/distance-query-method-comparison/assets/robots/Fanuc_200id_7L_optical_sphere/robot_spheres.urdf",
+    "sphere_urdf_sha256": "cbb84f913eb8972be5d4762aa071fad5f46182c1fd547e58238c321c2c3a1cb3",
+    "fk_reference_fixture_sha256": "007e2672324543fa87ab166fdd2311693badee10695195155a80e3a962d05b1b"
+  },
+  "field_cache_key": "e9932ccebbe7c679be00def6a935617e6e3b179c3ba096a673768c718fd0ae0a",
+  "construction_report": "/home/yjj/distance-query-method-comparison/reports/method_05_bspline_preparation_8t_20261025_205638"
+}

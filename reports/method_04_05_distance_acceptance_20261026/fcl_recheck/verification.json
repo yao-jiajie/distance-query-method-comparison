@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "states_checked": 143,
+  "exhaustive_states_checked": 8,
+  "reference_environment_max_difference_m": 0.0,
+  "reference_self_max_difference_m": 0.0,
+  "reference_repeatability_tolerance_m": 1e-06,
+  "process": {
+    "wall_seconds": 10.148853284015786,
+    "peak_sampled_rss_bytes": 132071424,
+    "limit_bytes": 3221225472,
+    "rss_scope": "Owned process-group RSS sum, including optional JIT compiler children; shared pages may be counted in multiple processes"
+  },
+  "scope": "Fresh same-sphere FCL queries at regular, largest-error and label-difference states; eight exhaustive FCL/analytic sphere checks. No field rebuilt and no formal timing replaced."
+}

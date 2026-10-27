@@ -1,0 +1,18 @@
+{
+  "verified_local": "2026-10-23T21:53:16.787631+08:00",
+  "complete": true,
+  "result_rows": 963979,
+  "safe": 788314,
+  "unsafe": 175665,
+  "invalid_witness_channels": 0,
+  "all_row_distances_finite": true,
+  "all_labels_follow_configured_thresholds": true,
+  "csv_sha256_verified": "c0ab4d3ba3694688d50aae95cb3553980f3992047ea01800bc1315ac1836006f",
+  "source_hashes_verified": true,
+  "original_1A_summary_unchanged": true,
+  "query_rounds": 1,
+  "threads": 8,
+  "query_wall_seconds": 1121.744241729,
+  "query_wall_ratio_1b_over_1a": 1.7544125376141944,
+  "in_scope_validation": "5 kinematics/sphere-center fixtures and 4 exhaustive pose checks; not exhaustive reference checking of all states"
+}

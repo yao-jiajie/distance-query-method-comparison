@@ -1,0 +1,81 @@
+{
+  "shua_commit": "19a85e6a377f04efaf030c0f1d1c469ace170db3",
+  "historical_mora_commit": "d92688a820d16e9307cd5d8114fdc439966dbad5",
+  "selected_static_convex_files": 288,
+  "static_matching_historical_mora_hashes": 288,
+  "moving_convex_files": 278,
+  "moving_matching_historical_mora_hashes": 278,
+  "csv_files_matching_historical_hashes": 8,
+  "current_scene_script_matches_archived": true,
+  "geometry_inventory": {
+    "static_geometry": {
+      "files": 288,
+      "stl_bytes": 1879092,
+      "binary_stl_triangles": 37098,
+      "nonbinary_or_unrecognized_files": 0
+    },
+    "moving_geometry": {
+      "files": 278,
+      "stl_bytes": 1374052,
+      "binary_stl_triangles": 27014,
+      "nonbinary_or_unrecognized_files": 0
+    },
+    "moving_piece_counts_by_source_link": {
+      "Fanuc_LR_Mate_200iD_7L_01/world": 0,
+      "Fanuc_LR_Mate_200iD_7L_01/base_link": 1,
+      "Fanuc_LR_Mate_200iD_7L_01/link1": 3,
+      "Fanuc_LR_Mate_200iD_7L_01/link2": 11,
+      "Fanuc_LR_Mate_200iD_7L_01/link3": 1,
+      "Fanuc_LR_Mate_200iD_7L_01/link4": 3,
+      "Fanuc_LR_Mate_200iD_7L_01/link5": 2,
+      "Fanuc_LR_Mate_200iD_7L_01/link6": 1,
+      "东风光学模组01/world": 0,
+      "东风光学模组01/base_link": 32,
+      "东风光学模组01/Link01": 32,
+      "东风光学模组01/Link02": 32,
+      "东风光学模组01/Link03": 32,
+      "东风光学模组01/Link04": 32,
+      "东风光学模组01/Link05": 32,
+      "东风光学模组01/Link06": 32,
+      "东风光学模组01/Link07": 32
+    }
+  },
+  "analysis_date": "2026-10-22",
+  "analysis_scope": {
+    "scene_construction_run": false,
+    "collision_query_run": false,
+    "whole_dataset_evaluation_run": false,
+    "sdk_module_import_and_class_attribute_inspection": true
+  },
+  "project_inputs_sha256": {
+    "config/scene.json": "ffc25ec811c6ce129d20b5623bc1cb582a14c4ca2f7a59dd5b354ade34e68788",
+    "assets/scenes/fanuc_01_local/scene.json": "7fd31f99b3350bce0aa2d90a34f39b598b8a63f3bd2c1df8146de5a0239f1594",
+    "assets/joint_states/dongfeng2_collision_all_points.manifest.json": "435701c96af4af1c8a257dfb3ab0a7f7f4698adc7c0d88ab0c9ff7611affd60b"
+  },
+  "inspected_shua_sources_sha256": {
+    "scripts/mora_scene.py": "cc17b85cf861c92f0fc87ffae3c92000e05a8efc4b47d10bea3e11fe425f8e7c",
+    "scripts/run_mora_all_points.py": "18fcf4e368231c85151eb812d6e7936f152dc877bad513de12bed68a01222d33",
+    "scripts/esdf_scene.py": "610d6faeee13e2a85e564e9b58769e38baf7164561f0d2b0b09dac2810c800ca",
+    "archive/results/mora-all-points-20261015/metadata.json": "0830bd7c5025165dc305fb8877e9bdaae54d304d33f7722c798a2892fbaaba8b"
+  },
+  "sdk_inspection": {
+    "mora_version": "1.6.0.0",
+    "python_abi": "CPython 3.10 / Linux x86_64",
+    "sdk_root": "/home/yjj/MicroiStream/build-deps/sdk-20261014/usr",
+    "runtime_library_directories": [
+      "/home/yjj/MicroiStream/build-deps/sdk-20261014/usr/local/lib",
+      "/home/yjj/MicroiStream/build-deps/sdk-20261014/usr/lib",
+      "/home/yjj/MicroiStream/build-deps/install/lib"
+    ],
+    "python_package_directory": "/home/yjj/MicroiStream/build-deps/sdk-20261014/usr/lib/python3.10/dist-packages",
+    "python_import_succeeded": true,
+    "python_collision_config_exposes_distance_early_exit": false,
+    "python_collision_result_exposes_minimum_distance": false,
+    "cpp_header_declares_both": true,
+    "binary_sha256": {
+      "usr/lib/libMORA.so": "f0ce39a49d5667dc758d3f52a4434d8062ddcaaed4362693046f73e3992f3d63",
+      "usr/lib/python3.10/dist-packages/pyMORA/_core.cpython-310-x86_64-linux-gnu.so": "cd126f3bb747632acaa3c7b499286ab657478479fcf9f33edc5e26584d11ccd8",
+      "usr/local/lib/libmicroi_ruckig.so": "ddca48e09ea294c0809753bbd98ad5924a75cb55180b001c5a2fffc979ad623a"
+    }
+  }
+}

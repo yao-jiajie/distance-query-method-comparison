@@ -1,0 +1,4834 @@
+{
+  "distance_tolerance_m": 1e-06,
+  "enabled_environment_piece_pairs": 79776,
+  "enabled_group_pairs": {
+    "2085287965436678144/optical_module | 2085301452401545216/base_link": {
+      "channel": "environment",
+      "piece_pairs": 1024
+    },
+    "2085287965436678144/optical_module | 2088218426890784768/base_link": {
+      "channel": "environment",
+      "piece_pairs": 27136
+    },
+    "2085287965436678144/optical_module | 2091346642614620160/base_link": {
+      "channel": "environment",
+      "piece_pairs": 3072
+    },
+    "2085287965436678144/optical_module | 2093273409940099072/base_link": {
+      "channel": "environment",
+      "piece_pairs": 256
+    },
+    "2085287965436678144/optical_module | 2100853058689830912/base_link": {
+      "channel": "self",
+      "piece_pairs": 256
+    },
+    "2085287965436678144/optical_module | 2100853058689830912/link1": {
+      "channel": "self",
+      "piece_pairs": 768
+    },
+    "2085287965436678144/optical_module | 2100853058689830912/link2": {
+      "channel": "self",
+      "piece_pairs": 2816
+    },
+    "2085287965436678144/optical_module | 2100853058689830912/link3": {
+      "channel": "self",
+      "piece_pairs": 256
+    },
+    "2085287965436678144/optical_module | 2100853058689830912/link4": {
+      "channel": "self",
+      "piece_pairs": 768
+    },
+    "2085287965436678144/optical_module | 2100856782225149952/Link08": {
+      "channel": "environment",
+      "piece_pairs": 16384
+    },
+    "2085287965436678144/optical_module | 2100856782225149952/base_link": {
+      "channel": "environment",
+      "piece_pairs": 16384
+    },
+    "2085287965436678144/optical_module | 2108104619107291136/base_link": {
+      "channel": "environment",
+      "piece_pairs": 7936
+    },
+    "2085287965436678144/optical_module | 2108105154648608768/base_link": {
+      "channel": "environment",
+      "piece_pairs": 1536
+    },
+    "2085301452401545216/base_link | 2100853058689830912/link1": {
+      "channel": "environment",
+      "piece_pairs": 12
+    },
+    "2085301452401545216/base_link | 2100853058689830912/link2": {
+      "channel": "environment",
+      "piece_pairs": 44
+    },
+    "2085301452401545216/base_link | 2100853058689830912/link3": {
+      "channel": "environment",
+      "piece_pairs": 4
+    },
+    "2085301452401545216/base_link | 2100853058689830912/link4": {
+      "channel": "environment",
+      "piece_pairs": 12
+    },
+    "2085301452401545216/base_link | 2100853058689830912/link5": {
+      "channel": "environment",
+      "piece_pairs": 8
+    },
+    "2085301452401545216/base_link | 2100853058689830912/link6": {
+      "channel": "environment",
+      "piece_pairs": 4
+    },
+    "2088218426890784768/base_link | 2100853058689830912/link1": {
+      "channel": "environment",
+      "piece_pairs": 318
+    },
+    "2088218426890784768/base_link | 2100853058689830912/link2": {
+      "channel": "environment",
+      "piece_pairs": 1166
+    },
+    "2088218426890784768/base_link | 2100853058689830912/link3": {
+      "channel": "environment",
+      "piece_pairs": 106
+    },
+    "2088218426890784768/base_link | 2100853058689830912/link4": {
+      "channel": "environment",
+      "piece_pairs": 318
+    },
+    "2088218426890784768/base_link | 2100853058689830912/link5": {
+      "channel": "environment",
+      "piece_pairs": 212
+    },
+    "2088218426890784768/base_link | 2100853058689830912/link6": {
+      "channel": "environment",
+      "piece_pairs": 106
+    },
+    "2091346642614620160/base_link | 2100853058689830912/link1": {
+      "channel": "environment",
+      "piece_pairs": 36
+    },
+    "2091346642614620160/base_link | 2100853058689830912/link2": {
+      "channel": "environment",
+      "piece_pairs": 132
+    },
+    "2091346642614620160/base_link | 2100853058689830912/link3": {
+      "channel": "environment",
+      "piece_pairs": 12
+    },
+    "2091346642614620160/base_link | 2100853058689830912/link4": {
+      "channel": "environment",
+      "piece_pairs": 36
+    },
+    "2091346642614620160/base_link | 2100853058689830912/link5": {
+      "channel": "environment",
+      "piece_pairs": 24
+    },
+    "2091346642614620160/base_link | 2100853058689830912/link6": {
+      "channel": "environment",
+      "piece_pairs": 12
+    },
+    "2093273409940099072/base_link | 2100853058689830912/link1": {
+      "channel": "environment",
+      "piece_pairs": 3
+    },
+    "2093273409940099072/base_link | 2100853058689830912/link2": {
+      "channel": "environment",
+      "piece_pairs": 11
+    },
+    "2093273409940099072/base_link | 2100853058689830912/link3": {
+      "channel": "environment",
+      "piece_pairs": 1
+    },
+    "2093273409940099072/base_link | 2100853058689830912/link4": {
+      "channel": "environment",
+      "piece_pairs": 3
+    },
+    "2093273409940099072/base_link | 2100853058689830912/link5": {
+      "channel": "environment",
+      "piece_pairs": 2
+    },
+    "2093273409940099072/base_link | 2100853058689830912/link6": {
+      "channel": "environment",
+      "piece_pairs": 1
+    },
+    "2100853058689830912/base_link | 2100853058689830912/link3": {
+      "channel": "self",
+      "piece_pairs": 1
+    },
+    "2100853058689830912/base_link | 2100853058689830912/link4": {
+      "channel": "self",
+      "piece_pairs": 3
+    },
+    "2100853058689830912/base_link | 2100853058689830912/link5": {
+      "channel": "self",
+      "piece_pairs": 2
+    },
+    "2100853058689830912/base_link | 2100853058689830912/link6": {
+      "channel": "self",
+      "piece_pairs": 1
+    },
+    "2100853058689830912/link1 | 2100853058689830912/link4": {
+      "channel": "self",
+      "piece_pairs": 9
+    },
+    "2100853058689830912/link1 | 2100853058689830912/link5": {
+      "channel": "self",
+      "piece_pairs": 6
+    },
+    "2100853058689830912/link1 | 2100853058689830912/link6": {
+      "channel": "self",
+      "piece_pairs": 3
+    },
+    "2100853058689830912/link1 | 2100856782225149952/Link08": {
+      "channel": "environment",
+      "piece_pairs": 192
+    },
+    "2100853058689830912/link1 | 2100856782225149952/base_link": {
+      "channel": "environment",
+      "piece_pairs": 192
+    },
+    "2100853058689830912/link1 | 2108104619107291136/base_link": {
+      "channel": "environment",
+      "piece_pairs": 93
+    },
+    "2100853058689830912/link1 | 2108105154648608768/base_link": {
+      "channel": "environment",
+      "piece_pairs": 18
+    },
+    "2100853058689830912/link2 | 2100853058689830912/link4": {
+      "channel": "self",
+      "piece_pairs": 33
+    },
+    "2100853058689830912/link2 | 2100853058689830912/link5": {
+      "channel": "self",
+      "piece_pairs": 22
+    },
+    "2100853058689830912/link2 | 2100853058689830912/link6": {
+      "channel": "self",
+      "piece_pairs": 11
+    },
+    "2100853058689830912/link2 | 2100856782225149952/Link08": {
+      "channel": "environment",
+      "piece_pairs": 704
+    },
+    "2100853058689830912/link2 | 2100856782225149952/base_link": {
+      "channel": "environment",
+      "piece_pairs": 704
+    },
+    "2100853058689830912/link2 | 2108104619107291136/base_link": {
+      "channel": "environment",
+      "piece_pairs": 341
+    },
+    "2100853058689830912/link2 | 2108105154648608768/base_link": {
+      "channel": "environment",
+      "piece_pairs": 66
+    },
+    "2100853058689830912/link3 | 2100853058689830912/link5": {
+      "channel": "self",
+      "piece_pairs": 2
+    },
+    "2100853058689830912/link3 | 2100853058689830912/link6": {
+      "channel": "self",
+      "piece_pairs": 1
+    },
+    "2100853058689830912/link3 | 2100856782225149952/Link08": {
+      "channel": "environment",
+      "piece_pairs": 64
+    },
+    "2100853058689830912/link3 | 2100856782225149952/base_link": {
+      "channel": "environment",
+      "piece_pairs": 64
+    },
+    "2100853058689830912/link3 | 2108104619107291136/base_link": {
+      "channel": "environment",
+      "piece_pairs": 31
+    },
+    "2100853058689830912/link3 | 2108105154648608768/base_link": {
+      "channel": "environment",
+      "piece_pairs": 6
+    },
+    "2100853058689830912/link4 | 2100856782225149952/Link08": {
+      "channel": "environment",
+      "piece_pairs": 192
+    },
+    "2100853058689830912/link4 | 2100856782225149952/base_link": {
+      "channel": "environment",
+      "piece_pairs": 192
+    },
+    "2100853058689830912/link4 | 2108104619107291136/base_link": {
+      "channel": "environment",
+      "piece_pairs": 93
+    },
+    "2100853058689830912/link4 | 2108105154648608768/base_link": {
+      "channel": "environment",
+      "piece_pairs": 18
+    },
+    "2100853058689830912/link5 | 2100856782225149952/Link08": {
+      "channel": "environment",
+      "piece_pairs": 128
+    },
+    "2100853058689830912/link5 | 2100856782225149952/base_link": {
+      "channel": "environment",
+      "piece_pairs": 128
+    },
+    "2100853058689830912/link5 | 2108104619107291136/base_link": {
+      "channel": "environment",
+      "piece_pairs": 62
+    },
+    "2100853058689830912/link5 | 2108105154648608768/base_link": {
+      "channel": "environment",
+      "piece_pairs": 12
+    },
+    "2100853058689830912/link6 | 2100856782225149952/Link08": {
+      "channel": "environment",
+      "piece_pairs": 64
+    },
+    "2100853058689830912/link6 | 2100856782225149952/base_link": {
+      "channel": "environment",
+      "piece_pairs": 64
+    },
+    "2100853058689830912/link6 | 2108104619107291136/base_link": {
+      "channel": "environment",
+      "piece_pairs": 31
+    },
+    "2100853058689830912/link6 | 2108105154648608768/base_link": {
+      "channel": "environment",
+      "piece_pairs": 6
+    }
+  },
+  "enabled_self_piece_pairs": 4958,
+  "fixed_pieces": 288,
+  "implementation_id": "method_01a_convex_fcl",
+  "moving_pieces": 278,
+  "moving_representation": "convex",
+  "objects": [
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_0",
+      "index": 0,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_1",
+      "index": 1,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_10",
+      "index": 2,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_11",
+      "index": 3,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_12",
+      "index": 4,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_13",
+      "index": 5,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_14",
+      "index": 6,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_15",
+      "index": 7,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_16",
+      "index": 8,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_17",
+      "index": 9,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_18",
+      "index": 10,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_19",
+      "index": 11,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_2",
+      "index": 12,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_20",
+      "index": 13,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_21",
+      "index": 14,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_22",
+      "index": 15,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_23",
+      "index": 16,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_24",
+      "index": 17,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_25",
+      "index": 18,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_26",
+      "index": 19,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_27",
+      "index": 20,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_28",
+      "index": 21,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_29",
+      "index": 22,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_3",
+      "index": 23,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_30",
+      "index": 24,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_31",
+      "index": 25,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_4",
+      "index": 26,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_5",
+      "index": 27,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_6",
+      "index": 28,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_7",
+      "index": 29,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_8",
+      "index": 30,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link01/collision_0/convex_9",
+      "index": 31,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_0",
+      "index": 32,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_1",
+      "index": 33,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_10",
+      "index": 34,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_11",
+      "index": 35,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_12",
+      "index": 36,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_13",
+      "index": 37,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_14",
+      "index": 38,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_15",
+      "index": 39,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_16",
+      "index": 40,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_17",
+      "index": 41,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_18",
+      "index": 42,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_19",
+      "index": 43,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_2",
+      "index": 44,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_20",
+      "index": 45,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_21",
+      "index": 46,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_22",
+      "index": 47,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_23",
+      "index": 48,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_24",
+      "index": 49,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_25",
+      "index": 50,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_26",
+      "index": 51,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_27",
+      "index": 52,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_28",
+      "index": 53,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_29",
+      "index": 54,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_3",
+      "index": 55,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_30",
+      "index": 56,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_31",
+      "index": 57,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_4",
+      "index": 58,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_5",
+      "index": 59,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_6",
+      "index": 60,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_7",
+      "index": 61,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_8",
+      "index": 62,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link02/collision_0/convex_9",
+      "index": 63,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_0",
+      "index": 64,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_1",
+      "index": 65,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_10",
+      "index": 66,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_11",
+      "index": 67,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_12",
+      "index": 68,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_13",
+      "index": 69,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_14",
+      "index": 70,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_15",
+      "index": 71,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_16",
+      "index": 72,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_17",
+      "index": 73,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_18",
+      "index": 74,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_19",
+      "index": 75,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_2",
+      "index": 76,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_20",
+      "index": 77,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_21",
+      "index": 78,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_22",
+      "index": 79,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_23",
+      "index": 80,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_24",
+      "index": 81,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_25",
+      "index": 82,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_26",
+      "index": 83,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_27",
+      "index": 84,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_28",
+      "index": 85,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_29",
+      "index": 86,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_3",
+      "index": 87,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_30",
+      "index": 88,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_31",
+      "index": 89,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_4",
+      "index": 90,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_5",
+      "index": 91,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_6",
+      "index": 92,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_7",
+      "index": 93,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_8",
+      "index": 94,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link03/collision_0/convex_9",
+      "index": 95,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_0",
+      "index": 96,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_1",
+      "index": 97,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_10",
+      "index": 98,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_11",
+      "index": 99,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_12",
+      "index": 100,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_13",
+      "index": 101,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_14",
+      "index": 102,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_15",
+      "index": 103,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_16",
+      "index": 104,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_17",
+      "index": 105,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_18",
+      "index": 106,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_19",
+      "index": 107,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_2",
+      "index": 108,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_20",
+      "index": 109,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_21",
+      "index": 110,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_22",
+      "index": 111,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_23",
+      "index": 112,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_24",
+      "index": 113,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_25",
+      "index": 114,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_26",
+      "index": 115,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_27",
+      "index": 116,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_28",
+      "index": 117,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_29",
+      "index": 118,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_3",
+      "index": 119,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_30",
+      "index": 120,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_31",
+      "index": 121,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_4",
+      "index": 122,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_5",
+      "index": 123,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_6",
+      "index": 124,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_7",
+      "index": 125,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_8",
+      "index": 126,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link04/collision_0/convex_9",
+      "index": 127,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_0",
+      "index": 128,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_1",
+      "index": 129,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_10",
+      "index": 130,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_11",
+      "index": 131,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_12",
+      "index": 132,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_13",
+      "index": 133,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_14",
+      "index": 134,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_15",
+      "index": 135,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_16",
+      "index": 136,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_17",
+      "index": 137,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_18",
+      "index": 138,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_19",
+      "index": 139,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_2",
+      "index": 140,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_20",
+      "index": 141,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_21",
+      "index": 142,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_22",
+      "index": 143,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_23",
+      "index": 144,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_24",
+      "index": 145,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_25",
+      "index": 146,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_26",
+      "index": 147,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_27",
+      "index": 148,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_28",
+      "index": 149,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_29",
+      "index": 150,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_3",
+      "index": 151,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_30",
+      "index": 152,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_31",
+      "index": 153,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_4",
+      "index": 154,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_5",
+      "index": 155,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_6",
+      "index": 156,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_7",
+      "index": 157,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_8",
+      "index": 158,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link05/collision_0/convex_9",
+      "index": 159,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_0",
+      "index": 160,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_1",
+      "index": 161,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_10",
+      "index": 162,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_11",
+      "index": 163,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_12",
+      "index": 164,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_13",
+      "index": 165,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_14",
+      "index": 166,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_15",
+      "index": 167,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_16",
+      "index": 168,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_17",
+      "index": 169,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_18",
+      "index": 170,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_19",
+      "index": 171,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_2",
+      "index": 172,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_20",
+      "index": 173,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_21",
+      "index": 174,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_22",
+      "index": 175,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_23",
+      "index": 176,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_24",
+      "index": 177,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_25",
+      "index": 178,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_26",
+      "index": 179,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_27",
+      "index": 180,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_28",
+      "index": 181,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_29",
+      "index": 182,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_3",
+      "index": 183,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_30",
+      "index": 184,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_31",
+      "index": 185,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_4",
+      "index": 186,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_5",
+      "index": 187,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_6",
+      "index": 188,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_7",
+      "index": 189,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_8",
+      "index": 190,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link06/collision_0/convex_9",
+      "index": 191,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_0",
+      "index": 192,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_1",
+      "index": 193,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_10",
+      "index": 194,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_11",
+      "index": 195,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_12",
+      "index": 196,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_13",
+      "index": 197,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_14",
+      "index": 198,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_15",
+      "index": 199,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_16",
+      "index": 200,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_17",
+      "index": 201,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_18",
+      "index": 202,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_19",
+      "index": 203,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_2",
+      "index": 204,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_20",
+      "index": 205,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_21",
+      "index": 206,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_22",
+      "index": 207,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_23",
+      "index": 208,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_24",
+      "index": 209,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_25",
+      "index": 210,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_26",
+      "index": 211,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_27",
+      "index": 212,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_28",
+      "index": 213,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_29",
+      "index": 214,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_3",
+      "index": 215,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_30",
+      "index": 216,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_31",
+      "index": 217,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_4",
+      "index": 218,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_5",
+      "index": 219,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_6",
+      "index": 220,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_7",
+      "index": 221,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_8",
+      "index": 222,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/Link07/collision_0/convex_9",
+      "index": 223,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_0",
+      "index": 224,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_1",
+      "index": 225,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_10",
+      "index": 226,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_11",
+      "index": 227,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_12",
+      "index": 228,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_13",
+      "index": 229,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_14",
+      "index": 230,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_15",
+      "index": 231,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_16",
+      "index": 232,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_17",
+      "index": 233,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_18",
+      "index": 234,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_19",
+      "index": 235,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_2",
+      "index": 236,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_20",
+      "index": 237,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_21",
+      "index": 238,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_22",
+      "index": 239,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_23",
+      "index": 240,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_24",
+      "index": 241,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_25",
+      "index": 242,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_26",
+      "index": 243,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_27",
+      "index": 244,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_28",
+      "index": 245,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_29",
+      "index": 246,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_3",
+      "index": 247,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_30",
+      "index": 248,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_31",
+      "index": 249,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_4",
+      "index": 250,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_5",
+      "index": 251,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_6",
+      "index": 252,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_7",
+      "index": 253,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_8",
+      "index": 254,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085287965436678144/optical_module",
+      "id": "2085287965436678144/base_link/collision_0/convex_9",
+      "index": 255,
+      "mora_type_mask": 32832,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085301452401545216/base_link",
+      "id": "2085301452401545216/base_link/collision_0/convex_0",
+      "index": 256,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085301452401545216/base_link",
+      "id": "2085301452401545216/base_link/collision_0/convex_1",
+      "index": 257,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085301452401545216/base_link",
+      "id": "2085301452401545216/base_link/collision_0/convex_2",
+      "index": 258,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2085301452401545216/base_link",
+      "id": "2085301452401545216/base_link/collision_0/convex_3",
+      "index": 259,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_0",
+      "index": 260,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_1",
+      "index": 261,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_100",
+      "index": 262,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_102",
+      "index": 263,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_103",
+      "index": 264,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_104",
+      "index": 265,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_105",
+      "index": 266,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_106",
+      "index": 267,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_107",
+      "index": 268,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_108",
+      "index": 269,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_109",
+      "index": 270,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_11",
+      "index": 271,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_110",
+      "index": 272,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_111",
+      "index": 273,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_112",
+      "index": 274,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_113",
+      "index": 275,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_114",
+      "index": 276,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_115",
+      "index": 277,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_116",
+      "index": 278,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_118",
+      "index": 279,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_119",
+      "index": 280,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_12",
+      "index": 281,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_120",
+      "index": 282,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_121",
+      "index": 283,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_122",
+      "index": 284,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_123",
+      "index": 285,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_124",
+      "index": 286,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_125",
+      "index": 287,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_126",
+      "index": 288,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_127",
+      "index": 289,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_13",
+      "index": 290,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_14",
+      "index": 291,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_16",
+      "index": 292,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_18",
+      "index": 293,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_2",
+      "index": 294,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_20",
+      "index": 295,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_22",
+      "index": 296,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_23",
+      "index": 297,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_25",
+      "index": 298,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_28",
+      "index": 299,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_29",
+      "index": 300,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_30",
+      "index": 301,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_32",
+      "index": 302,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_34",
+      "index": 303,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_35",
+      "index": 304,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_36",
+      "index": 305,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_39",
+      "index": 306,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_4",
+      "index": 307,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_40",
+      "index": 308,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_41",
+      "index": 309,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_42",
+      "index": 310,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_43",
+      "index": 311,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_44",
+      "index": 312,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_45",
+      "index": 313,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_46",
+      "index": 314,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_47",
+      "index": 315,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_48",
+      "index": 316,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_5",
+      "index": 317,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_50",
+      "index": 318,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_51",
+      "index": 319,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_52",
+      "index": 320,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_53",
+      "index": 321,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_54",
+      "index": 322,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_55",
+      "index": 323,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_56",
+      "index": 324,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_57",
+      "index": 325,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_58",
+      "index": 326,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_59",
+      "index": 327,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_6",
+      "index": 328,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_60",
+      "index": 329,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_61",
+      "index": 330,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_62",
+      "index": 331,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_63",
+      "index": 332,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_64",
+      "index": 333,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_65",
+      "index": 334,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_66",
+      "index": 335,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_67",
+      "index": 336,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_68",
+      "index": 337,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_69",
+      "index": 338,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_7",
+      "index": 339,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_70",
+      "index": 340,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_71",
+      "index": 341,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_72",
+      "index": 342,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_73",
+      "index": 343,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_74",
+      "index": 344,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_75",
+      "index": 345,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_78",
+      "index": 346,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_79",
+      "index": 347,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_8",
+      "index": 348,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_80",
+      "index": 349,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_81",
+      "index": 350,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_82",
+      "index": 351,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_83",
+      "index": 352,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_84",
+      "index": 353,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_86",
+      "index": 354,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_87",
+      "index": 355,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_88",
+      "index": 356,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_89",
+      "index": 357,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_9",
+      "index": 358,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_90",
+      "index": 359,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_93",
+      "index": 360,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_95",
+      "index": 361,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_96",
+      "index": 362,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_97",
+      "index": 363,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_98",
+      "index": 364,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2088218426890784768/base_link",
+      "id": "2088218426890784768/base_link/collision_0/convex_99",
+      "index": 365,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_0",
+      "index": 366,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_1",
+      "index": 367,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_10",
+      "index": 368,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_11",
+      "index": 369,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_2",
+      "index": 370,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_3",
+      "index": 371,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_4",
+      "index": 372,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_5",
+      "index": 373,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_6",
+      "index": 374,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_7",
+      "index": 375,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_8",
+      "index": 376,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2091346642614620160/base_link",
+      "id": "2091346642614620160/base_link/collision_0/convex_9",
+      "index": 377,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2093273409940099072/base_link",
+      "id": "2093273409940099072/base_link/collision_0/convex_0",
+      "index": 378,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/base_link",
+      "id": "2100853058689830912/base_link/collision_0/convex_0",
+      "index": 379,
+      "mora_type_mask": 32770,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link1",
+      "id": "2100853058689830912/link1/collision_0/convex_0",
+      "index": 380,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link1",
+      "id": "2100853058689830912/link1/collision_0/convex_1",
+      "index": 381,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link1",
+      "id": "2100853058689830912/link1/collision_0/convex_2",
+      "index": 382,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_0",
+      "index": 383,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_1",
+      "index": 384,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_10",
+      "index": 385,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_2",
+      "index": 386,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_3",
+      "index": 387,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_4",
+      "index": 388,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_5",
+      "index": 389,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_6",
+      "index": 390,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_7",
+      "index": 391,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_8",
+      "index": 392,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link2",
+      "id": "2100853058689830912/link2/collision_0/convex_9",
+      "index": 393,
+      "mora_type_mask": 32772,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link3",
+      "id": "2100853058689830912/link3/collision_0/convex_0",
+      "index": 394,
+      "mora_type_mask": 32776,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link4",
+      "id": "2100853058689830912/link4/collision_0/convex_0",
+      "index": 395,
+      "mora_type_mask": 32784,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link4",
+      "id": "2100853058689830912/link4/collision_0/convex_1",
+      "index": 396,
+      "mora_type_mask": 32784,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link4",
+      "id": "2100853058689830912/link4/collision_0/convex_2",
+      "index": 397,
+      "mora_type_mask": 32784,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link5",
+      "id": "2100853058689830912/link5/collision_0/convex_0",
+      "index": 398,
+      "mora_type_mask": 32800,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link5",
+      "id": "2100853058689830912/link5/collision_0/convex_1",
+      "index": 399,
+      "mora_type_mask": 32800,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100853058689830912/link6",
+      "id": "2100853058689830912/link6/collision_0/convex_0",
+      "index": 400,
+      "mora_type_mask": 32800,
+      "moving": true
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_0",
+      "index": 401,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_1",
+      "index": 402,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_10",
+      "index": 403,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_11",
+      "index": 404,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_12",
+      "index": 405,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_13",
+      "index": 406,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_14",
+      "index": 407,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_15",
+      "index": 408,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_16",
+      "index": 409,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_17",
+      "index": 410,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_18",
+      "index": 411,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_19",
+      "index": 412,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_2",
+      "index": 413,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_20",
+      "index": 414,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_21",
+      "index": 415,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_22",
+      "index": 416,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_23",
+      "index": 417,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_24",
+      "index": 418,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_25",
+      "index": 419,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_26",
+      "index": 420,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_27",
+      "index": 421,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_28",
+      "index": 422,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_29",
+      "index": 423,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_3",
+      "index": 424,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_30",
+      "index": 425,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_31",
+      "index": 426,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_32",
+      "index": 427,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_33",
+      "index": 428,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_34",
+      "index": 429,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_35",
+      "index": 430,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_36",
+      "index": 431,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_37",
+      "index": 432,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_38",
+      "index": 433,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_39",
+      "index": 434,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_4",
+      "index": 435,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_40",
+      "index": 436,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_41",
+      "index": 437,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_42",
+      "index": 438,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_43",
+      "index": 439,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_44",
+      "index": 440,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_45",
+      "index": 441,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_46",
+      "index": 442,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_47",
+      "index": 443,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_48",
+      "index": 444,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_49",
+      "index": 445,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_5",
+      "index": 446,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_50",
+      "index": 447,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_51",
+      "index": 448,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_52",
+      "index": 449,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_53",
+      "index": 450,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_54",
+      "index": 451,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_55",
+      "index": 452,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_56",
+      "index": 453,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_57",
+      "index": 454,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_58",
+      "index": 455,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_59",
+      "index": 456,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_6",
+      "index": 457,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_60",
+      "index": 458,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_61",
+      "index": 459,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_62",
+      "index": 460,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_63",
+      "index": 461,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_7",
+      "index": 462,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_8",
+      "index": 463,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/Link08",
+      "id": "2100856782225149952/Link08/collision_0/convex_9",
+      "index": 464,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_0",
+      "index": 465,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_1",
+      "index": 466,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_10",
+      "index": 467,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_11",
+      "index": 468,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_12",
+      "index": 469,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_13",
+      "index": 470,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_14",
+      "index": 471,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_15",
+      "index": 472,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_16",
+      "index": 473,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_17",
+      "index": 474,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_18",
+      "index": 475,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_19",
+      "index": 476,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_2",
+      "index": 477,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_20",
+      "index": 478,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_21",
+      "index": 479,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_22",
+      "index": 480,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_23",
+      "index": 481,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_24",
+      "index": 482,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_25",
+      "index": 483,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_26",
+      "index": 484,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_27",
+      "index": 485,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_28",
+      "index": 486,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_29",
+      "index": 487,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_3",
+      "index": 488,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_30",
+      "index": 489,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_31",
+      "index": 490,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_32",
+      "index": 491,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_33",
+      "index": 492,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_34",
+      "index": 493,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_35",
+      "index": 494,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_36",
+      "index": 495,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_37",
+      "index": 496,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_38",
+      "index": 497,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_39",
+      "index": 498,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_4",
+      "index": 499,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_40",
+      "index": 500,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_41",
+      "index": 501,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_42",
+      "index": 502,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_43",
+      "index": 503,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_44",
+      "index": 504,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_45",
+      "index": 505,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_46",
+      "index": 506,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_47",
+      "index": 507,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_48",
+      "index": 508,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_49",
+      "index": 509,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_5",
+      "index": 510,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_50",
+      "index": 511,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_51",
+      "index": 512,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_52",
+      "index": 513,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_53",
+      "index": 514,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_54",
+      "index": 515,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_55",
+      "index": 516,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_56",
+      "index": 517,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_57",
+      "index": 518,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_58",
+      "index": 519,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_59",
+      "index": 520,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_6",
+      "index": 521,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_60",
+      "index": 522,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_61",
+      "index": 523,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_62",
+      "index": 524,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_63",
+      "index": 525,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_7",
+      "index": 526,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_8",
+      "index": 527,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2100856782225149952/base_link",
+      "id": "2100856782225149952/base_link/collision_0/convex_9",
+      "index": 528,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_0",
+      "index": 529,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_11",
+      "index": 530,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_12",
+      "index": 531,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_14",
+      "index": 532,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_15",
+      "index": 533,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_19",
+      "index": 534,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_2",
+      "index": 535,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_20",
+      "index": 536,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_21",
+      "index": 537,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_23",
+      "index": 538,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_24",
+      "index": 539,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_26",
+      "index": 540,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_28",
+      "index": 541,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_3",
+      "index": 542,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_32",
+      "index": 543,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_35",
+      "index": 544,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_41",
+      "index": 545,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_42",
+      "index": 546,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_43",
+      "index": 547,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_46",
+      "index": 548,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_5",
+      "index": 549,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_51",
+      "index": 550,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_52",
+      "index": 551,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_54",
+      "index": 552,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_55",
+      "index": 553,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_56",
+      "index": 554,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_60",
+      "index": 555,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_63",
+      "index": 556,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_7",
+      "index": 557,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_8",
+      "index": 558,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108104619107291136/base_link",
+      "id": "2108104619107291136/base_link/collision_0/convex_9",
+      "index": 559,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108105154648608768/base_link",
+      "id": "2108105154648608768/base_link/collision_0/convex_1",
+      "index": 560,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108105154648608768/base_link",
+      "id": "2108105154648608768/base_link/collision_0/convex_12",
+      "index": 561,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108105154648608768/base_link",
+      "id": "2108105154648608768/base_link/collision_0/convex_14",
+      "index": 562,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108105154648608768/base_link",
+      "id": "2108105154648608768/base_link/collision_0/convex_2",
+      "index": 563,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108105154648608768/base_link",
+      "id": "2108105154648608768/base_link/collision_0/convex_7",
+      "index": 564,
+      "mora_type_mask": 1,
+      "moving": false
+    },
+    {
+      "fcl_node_type": 15,
+      "group": "2108105154648608768/base_link",
+      "id": "2108105154648608768/base_link/collision_0/convex_9",
+      "index": 565,
+      "mora_type_mask": 1,
+      "moving": false
+    }
+  ],
+  "solver": "FCL GST_LIBCCD, signed distance, nearest points"
+}

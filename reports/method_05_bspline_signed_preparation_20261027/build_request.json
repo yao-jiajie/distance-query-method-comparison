@@ -1,0 +1,20 @@
+{
+  "field_directory": "/home/yjj/distance-query-method-comparison/artifacts/method_05/bspline_signed_2mm_a329f502cdc6",
+  "geometry_json": "/home/yjj/distance-query-method-comparison/artifacts/method_04/lse_2mm_50b0bea6367f/geometry.json",
+  "source_geometry_sha256": "0827f491dd8bf5783c0703154f941807614fd18b697f3ed0107bcf249e4548e6",
+  "resolution_m": 0.002,
+  "cap_m": 0.2,
+  "control_lower": [
+    -90,
+    -515,
+    10
+  ],
+  "control_upper_exclusive": [
+    486,
+    225,
+    485
+  ],
+  "max_output_bytes": 2147483648,
+  "threads": 8,
+  "build_chunk_points": 131072
+}

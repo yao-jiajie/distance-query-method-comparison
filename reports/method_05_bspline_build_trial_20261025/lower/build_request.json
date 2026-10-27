@@ -1,0 +1,20 @@
+{
+  "output_directory": "/home/yjj/distance-query-method-comparison/reports/method_05_bspline_build_trial_20261025/lower",
+  "occupancy_directory": "/home/yjj/distance-query-method-comparison/artifacts/method_04/lse_2mm_50b0bea6367f",
+  "resolution_m": 0.002,
+  "cap_m": 0.2,
+  "control_lower": [
+    -90,
+    -515,
+    10
+  ],
+  "control_upper_exclusive": [
+    486,
+    225,
+    74
+  ],
+  "threads": 8,
+  "build_profile": true,
+  "max_workspace_bytes": 1342177280,
+  "max_output_bytes": 2147483648
+}

@@ -1,0 +1,37 @@
+{
+  "source_field_metadata_sha256": "e3791a68aaa67038a0382290035b69c08c8a82d30c34cc28ab7386ad50e5467e",
+  "domain_metadata_sha256": "11abfcbc16495a0c350ae814264f847c83ffccf21e0e9f8626d071c1e6b8605b",
+  "native_executable_sha256": "fe26c7e36b4d5cd317193438fc50300f033b7ffec6bcfae699e760b58caed054",
+  "resolution_m": 0.002,
+  "cap_m": 0.2,
+  "coverage": {
+    "control_lower": [
+      -90,
+      -515,
+      10
+    ],
+    "control_upper_exclusive": [
+      486,
+      225,
+      485
+    ],
+    "controls_xyz": [
+      576,
+      740,
+      475
+    ],
+    "control_count": 202464000,
+    "field_bytes": 1619712000,
+    "query_world_lower_m": [
+      -0.17600000835955143,
+      -1.026000048732385,
+      0.024000000208616257
+    ],
+    "query_world_upper_m": [
+      0.9680000459775329,
+      0.4460000211838633,
+      0.9660000449512154
+    ],
+    "coordinate_policy": "Native p_k=(k+0.5)*h, origin0; cover complete reference node range with four-control support"
+  }
+}

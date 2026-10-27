@@ -1,0 +1,52 @@
+{
+  "adapter_checks": {
+    "passed": true,
+    "reference_center_max_error_m": 2.980170055177922e-08,
+    "scalar_minimum_max_error_m": 0.0,
+    "scope": "Shared calibrated sphere centers, scalar enumeration, gradient finite differences and analytic self pairs; no mesh/FCL distance acceptance",
+    "self_exhaustive_max_error_m": 3.6656132573753553e-09,
+    "spatial_gradient_finite_difference_max_error": 6.823599463245955e-10,
+    "states_checked": 8,
+    "wall_seconds": 2.918371784
+  },
+  "amortized_seconds_per_state": 0.00035201392260742186,
+  "batch_size": 64,
+  "cap_policy": "Winning support all at cap flags truncated/Unknown, raw proxy remains recorded; zero gradient alone is valid.",
+  "complete": true,
+  "environment_margin_m": 0.012,
+  "error_validation_performed": false,
+  "initialization_seconds": 0.008078861,
+  "input_read_seconds": 0.000150989,
+  "invalid_function_gradients": 0,
+  "invalid_self_witnesses": 0,
+  "numeric_scope": "FP64 calibrated FK; same FP32 sphere centers/radii as methods02/03/04; FP64 B-spline value/gradient. Raw gradient may be zero; no synthetic environment closest point.",
+  "output_write_seconds": 0.028255168,
+  "outside": 0,
+  "peak_process_rss_bytes": 989069312,
+  "query_complete": true,
+  "query_outputs_valid": true,
+  "query_statistics": {
+    "coefficient_reads": 241201024,
+    "gradient_queries": 4096,
+    "refreshed_stencils": 3768766,
+    "reused_stencils": 478786,
+    "simd_points": 4243456
+  },
+  "query_wall_seconds": 1.441849027,
+  "repeats": 1,
+  "safe": 3827,
+  "self_margin_m": 0.001,
+  "states": 4096,
+  "threads": 8,
+  "timing_scope": "One 8-worker pass, dispatch+shared calibrated FK+1037 field values+active spatial gradient+same self kernel+row buffer. Initialization/warmup/output/adapter checks excluded. Sum of worker intervals is not wall time.",
+  "truncated": 0,
+  "unknown": 0,
+  "unsafe": 269,
+  "warmup_seconds": 0.000461745,
+  "whole_dataset_evaluation": false,
+  "worker_seconds_sum": {
+    "environment_values_and_active_gradient": 10.849660282,
+    "fk_and_centers": 0.089804021,
+    "self_query_and_validity": 0.3083320120000004
+  }
+}

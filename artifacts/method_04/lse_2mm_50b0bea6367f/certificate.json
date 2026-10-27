@@ -1,0 +1,9 @@
+{
+  "applied": true,
+  "closed_occupancy_set_certified": true,
+  "kind": "disjoint_integer_partition_and_phi_closed_set_induction_v1",
+  "occupied_count": 512588262,
+  "partition_nodes_checked": 1203281,
+  "scope": "Integer partition/count/packed-mask invariants plus the fixed Phi construction; floating voxel classification is not interval certified; not an Euclidean error certificate",
+  "strict_sign_certified": false
+}

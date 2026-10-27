@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "observed_at": "2026-10-25T19:44:26.321355+08:00",
+  "progress": {
+    "complete": true,
+    "completed_nodes": 199326072,
+    "completed_parent_regions": 270,
+    "completed_tiles": 14400,
+    "phase": "lse_sampling_complete",
+    "sample_adaptive_levels": 2,
+    "sample_hierarchy_levels": 1,
+    "sampling_schedule": "regions",
+    "sampling_wall_seconds_so_far": 3922.914510381,
+    "tail_budget_m": 5e-05,
+    "threads": 8,
+    "total_nodes": 199326072,
+    "total_tiles": 14400
+  },
+  "completed_percent": 100.0,
+  "actual_grid_sampling_seconds": 3922.914272602,
+  "actual_total_preparation_seconds": 3929.5625361429993,
+  "remaining_sampling_seconds": 0,
+  "nodes_per_second": 50810.713196592624,
+  "peak_sampled_rss_bytes": 1563557888,
+  "initial_forecast_total_sampling_seconds": 2993.336518716906,
+  "initial_forecast_observed_at": "2026-10-25T10:34:44.905583+08:00",
+  "scope": "Completed actual timing from this run; no old attempts carried forward"
+}

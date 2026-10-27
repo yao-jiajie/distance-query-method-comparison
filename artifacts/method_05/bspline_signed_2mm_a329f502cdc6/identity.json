@@ -1,0 +1,38 @@
+{
+  "variant": "signed_convex_samples",
+  "geometry": "0827f491dd8bf5783c0703154f941807614fd18b697f3ed0107bcf249e4548e6",
+  "model": "276c5b26aa77cfb2725e454ecc538b3e8340fa599898de015564cf63258a95be",
+  "domain": "11abfcbc16495a0c350ae814264f847c83ffccf21e0e9f8626d071c1e6b8605b",
+  "builder_sha256": "2a8597c1965c442a81cedfc04c90b6a455f1488eb3f52883999f448870036db9",
+  "config_sha256": "d831dc23e76848230c153051783dc37dbf9dac10609484170695078c304f90e9",
+  "coverage": {
+    "control_lower": [
+      -90,
+      -515,
+      10
+    ],
+    "control_upper_exclusive": [
+      486,
+      225,
+      485
+    ],
+    "controls_xyz": [
+      576,
+      740,
+      475
+    ],
+    "control_count": 202464000,
+    "field_bytes": 1619712000,
+    "query_world_lower_m": [
+      -0.17600000835955143,
+      -1.026000048732385,
+      0.024000000208616257
+    ],
+    "query_world_upper_m": [
+      0.9680000459775329,
+      0.4460000211838633,
+      0.9660000449512154
+    ],
+    "coordinate_policy": "Native p_k=(k+0.5)*h, origin0; cover complete reference node range with four-control support"
+  }
+}

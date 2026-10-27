@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "comparison_scope": "All 4096 rows and 22 fields exactly match the saved 17-digit CSV, including minimum, active ID, gradient, safety, self witness and Unknown; no geometry error acceptance.",
+  "baseline": "reports/method_05_bspline_state_smoke_8t_1r_20261025_211006",
+  "candidate": "reports/method_05_bspline_pruned_state_smoke_8t_1r_20261025",
+  "states_binary_sha256": "e41539c89c5d2421a8a32b5e5b50103d03eb407a6759d08b9d2b75db2eecd103",
+  "field_metadata_sha256": "362cf2b61bbd6e977e07bc0b9c761810c09fb2623e9e9f9d0d77b52c47e9f004",
+  "rows": 4096,
+  "columns": 22,
+  "cells_compared": 90112,
+  "mismatches": 0,
+  "baseline_query_wall_seconds": 1.441849027,
+  "candidate_query_wall_seconds": 0.153923803,
+  "query_speedup": 9.36729082116039,
+  "average_evaluated_spheres": 5.680419921875,
+  "pruned_fraction": 0.9945222565844986,
+  "support_coefficient_read_reduction": 161.97902608845146,
+  "total_coefficient_read_reduction": 42.04569643554415,
+  "baseline_query_plus_initialization_seconds": 1.449927888,
+  "candidate_query_plus_initialization_seconds": 1.4919431200000002,
+  "limits": "Saved baseline vs one candidate pass, both 8 threads/1 round. Candidate scans the entire mmap before querying and counts that scan in initialization. Timing depends on machine load and caches; no full-dataset timing inference."
+}

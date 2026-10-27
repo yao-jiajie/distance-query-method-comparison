@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "preparation_report": "reports/method_05_bspline_signed_preparation_20261027",
+  "formal_report": "reports/method_05_bspline_signed_formal_20261027",
+  "acceptance_report": "reports/method_05_bspline_signed_acceptance_20261027",
+  "query_seconds": 12.163800448,
+  "environment": {
+    "states": 963979,
+    "environment_max_abs_error_m": 0.004315484811251002,
+    "self_max_abs_error_m": 8.428870321500193e-08,
+    "signed_reference_minus_proxy_min_m": -0.001066196575674961,
+    "signed_reference_minus_proxy_max_m": 0.004315484811251002,
+    "environment_rows_over_budget": 7,
+    "self_rows_over_budget": 0,
+    "environment_mean_abs_error_m": 1.5037950439114103e-05,
+    "environment_rmse_m": 5.804891514865663e-05
+  },
+  "labels": {
+    "mismatches": 60,
+    "reference_unsafe_proxy_safe": 51,
+    "reference_safe_proxy_unsafe": 9
+  },
+  "distance_error_acceptance_passed": false,
+  "same_seven_indices_as_methods_02_03": true,
+  "report_sha256": "f08e120075b899f813f9e94289b256b79ec75af64d883903363febf6d730bdf0",
+  "previous_report_sha256": "edae42fb4348aaf2b0260ae2415fd853ed151381a3e6880408cdf387c5d9ce7b"
+}

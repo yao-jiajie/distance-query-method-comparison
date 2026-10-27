@@ -1,0 +1,146 @@
+{
+  "complete": true,
+  "construction_complete": true,
+  "field_directory": "/home/yjj/distance-query-method-comparison/artifacts/method_05/bspline_signed_2mm_a329f502cdc6",
+  "field_metadata_sha256": "3e91136dc40bb97c3cb787644687fe58394a42ab3a5c98389484ca1fd3489e02",
+  "field": {
+    "complete": true,
+    "field_kind": "static_signed_distance_bspline",
+    "dtype": "float64",
+    "axis_order": "z,y,x; x contiguous",
+    "data_file": "controls.float64.bin",
+    "data_sha256": "73c3403714945d8bc73ae4effd71d79fd75b61b4f22eaea085f91c7c000e39b3",
+    "resolution_m": 0.002,
+    "cap_m": 0.2,
+    "cover_radius_m": 0.0,
+    "interpolation_correction_m": 0.0,
+    "numerical_guard_m": 0.0,
+    "negative_distance_truncated": false,
+    "control_lower": [
+      -90,
+      -515,
+      10
+    ],
+    "control_upper_exclusive": [
+      486,
+      225,
+      485
+    ],
+    "control_count": 202464000,
+    "field_bytes": 1619712000,
+    "whole_dataset_field": true,
+    "construction_scope": "whole_dataset_controls",
+    "field_definition": "Cubic uniform B-spline of independently sampled min per-convex signed Euclidean distance; positive controls capped at R, negative controls untruncated",
+    "coordinate_policy": "p_k=(k+0.5)*h, origin0",
+    "distance_is_conservative_lower_bound": false,
+    "geometry_parts": 288,
+    "source_geometry_sha256": "0827f491dd8bf5783c0703154f941807614fd18b697f3ed0107bcf249e4548e6",
+    "sampling_geometry_preparation_seconds": 0.16157194200786762,
+    "geometry_audit_seconds": 0.9826909849944059,
+    "unsigned_control_sampling_seconds": 689.5745556280017,
+    "signed_interiors_seconds": 15.850926129001891,
+    "output_flush_seconds": 0.9542238640133291,
+    "builder_elapsed_seconds": 711.1382404630131,
+    "min_m": -0.08508825380451146,
+    "max_m": 0.2,
+    "threads": 8,
+    "builder_parallelism": "8 processes for unsigned distances; serial convex interior sign pass",
+    "numpy": "2.2.6",
+    "libigl": "2.6.3",
+    "mesh_to_occupancy_seconds_this_run": 0.0,
+    "source_occupancy_reused": false,
+    "source_distance_fields_reused": false,
+    "error_validation_performed": false,
+    "algorithm_validation": {
+      "points": 1664,
+      "max_abs_error_m": 9.725560032603716e-14,
+      "reference": "Per-convex unsigned triangle distance and generalized winding-number sign",
+      "scope": "Deterministic random, interior and surface-offset points; not every control"
+    },
+    "source_model_sha256": "276c5b26aa77cfb2725e454ecc538b3e8340fa599898de015564cf63258a95be",
+    "domain_metadata_sha256": "11abfcbc16495a0c350ae814264f847c83ffccf21e0e9f8626d071c1e6b8605b",
+    "domain_coverage": {
+      "control_lower": [
+        -90,
+        -515,
+        10
+      ],
+      "control_upper_exclusive": [
+        486,
+        225,
+        485
+      ],
+      "controls_xyz": [
+        576,
+        740,
+        475
+      ],
+      "control_count": 202464000,
+      "field_bytes": 1619712000,
+      "query_world_lower_m": [
+        -0.17600000835955143,
+        -1.026000048732385,
+        0.024000000208616257
+      ],
+      "query_world_upper_m": [
+        0.9680000459775329,
+        0.4460000211838633,
+        0.9660000449512154
+      ],
+      "coordinate_policy": "Native p_k=(k+0.5)*h, origin0; cover complete reference node range with four-control support"
+    },
+    "construction_report": "/home/yjj/distance-query-method-comparison/reports/method_05_bspline_signed_preparation_20261027",
+    "field_cache_key": "a329f502cdc684c3fdb505b3011dec757065ba049849884c2444dcee7b7ef80e",
+    "comparison_provenance": {
+      "method_config_sha256": "c16bc14e28bb2c230197f86cfcb8de788e150d19203d15adf4f0120cdaefed83",
+      "scene_config_sha256": "ffc25ec811c6ce129d20b5623bc1cb582a14c4ca2f7a59dd5b354ade34e68788",
+      "scene_manifest_sha256": "7fd31f99b3350bce0aa2d90a34f39b598b8a63f3bd2c1df8146de5a0239f1594",
+      "dataset_manifest_sha256": "435701c96af4af1c8a257dfb3ab0a7f7f4698adc7c0d88ab0c9ff7611affd60b",
+      "states_binary_sha256": "a0a0725a97b20e8e42b7805765eee53ffb589a515d743a6a88ea869df980eb57",
+      "sdk_binary_sha256": "f0ce39a49d5667dc758d3f52a4434d8062ddcaaed4362693046f73e3992f3d63",
+      "sdk_mir_binary_sha256": "ddca48e09ea294c0809753bbd98ad5924a75cb55180b001c5a2fffc979ad623a",
+      "fcl_binary_sha256": "691db1aa15eb269219531ff07b1926dd79379e7572b34fbb4b9219bcfa5eb042",
+      "source": {
+        "shua_repository": "ssh://git@gitlab.svfactory.com:22222/chendaoming/shua.git",
+        "shua_commit": "19a85e6a377f04efaf030c0f1d1c469ace170db3",
+        "source_config_sha256": "bd08b562f2022d9beb1bc3137e0404437214e7642eb888d039300dc6f5bc2470",
+        "note": "Only active robot calibrated DH is reused. Fixed environment world transforms stay frozen."
+      },
+      "joint_convention": "MORA_internal_rad",
+      "sphere_urdf": "/home/yjj/distance-query-method-comparison/assets/robots/Fanuc_200id_7L_optical_sphere/robot_spheres.urdf",
+      "sphere_urdf_sha256": "cbb84f913eb8972be5d4762aa071fad5f46182c1fd547e58238c321c2c3a1cb3",
+      "fk_reference_fixture_sha256": "007e2672324543fa87ab166fdd2311693badee10695195155a80e3a962d05b1b"
+    },
+    "method_config_sha256": "d831dc23e76848230c153051783dc37dbf9dac10609484170695078c304f90e9",
+    "signed_builder_sha256": "2a8597c1965c442a81cedfc04c90b6a455f1488eb3f52883999f448870036db9"
+  },
+  "build_process": {
+    "wall_seconds": 711.4779607160017,
+    "peak_sampled_rss_bytes": 2491576320,
+    "limit_bytes": 3221225472,
+    "rss_scope": "Owned process-group RSS sum, including optional JIT compiler children; shared pages may be counted in multiple processes"
+  },
+  "runner_elapsed_seconds": 714.7940383040113,
+  "implementation_source_sha256": {
+    "methods/method_05_bspline/signed_runner.py": "35059911a94633837aa3e6452d5bf9e02cf96f92f5768b4a630e646a776ce62e",
+    "methods/method_05_bspline/signed_field.py": "2a8597c1965c442a81cedfc04c90b6a455f1488eb3f52883999f448870036db9",
+    "config/method_05_bspline_signed.json": "d831dc23e76848230c153051783dc37dbf9dac10609484170695078c304f90e9",
+    "methods/method_05_bspline/native/build.cpp": "97473302a6a34bef4a6b6632b903e89f6030109f56964696411b80e340c5271e",
+    "methods/method_05_bspline/native/states.cpp": "2915be7a32e0ad870afed9d806077501a5c97f42514ba3d499ba21450bf0093a",
+    "methods/method_05_bspline/native/coarse_rounding.h": "988cdbef7186aefef0f7f37e18573cb57f57f39e82c5aa580a0fb8505d1f87c1",
+    "methods/method_05_bspline/native/main.cpp": "4a776a85d7b4def2c8e64ddba6ecf0f00c07bf7fa354322776fb2fb63a35c602",
+    "methods/method_05_bspline/native/bspline.h": "17783ffb2bbb9e59a276211fc01272e5d8d84feff3f5caa3cedd96b63de40968",
+    "methods/method_05_bspline/native/query.cpp": "a695c81f9aa4316c5f6d62916e16037ea43d6e1e5afed63d5b4d19bd1c654f7b",
+    "methods/method_05_bspline/native/profile.cpp": "902fd631100197066adf98e5fe92dae19bd949d25f542d5fd2f2bb11f2210413",
+    "methods/method_05_bspline/native/tests.cpp": "953378226bfb1f690e61d353619cfc202292d97630fe800622af70f1896cfb49",
+    "methods/method_05_bspline/CMakeLists.txt": "0f948519ee6155c89d486bb17d39b35a3df26b11ab9962ea97bf5df6ad890c8f"
+  },
+  "field_selection": {
+    "field_metadata": "artifacts/method_05/bspline_signed_2mm_a329f502cdc6/field.json",
+    "field_metadata_sha256": "3e91136dc40bb97c3cb787644687fe58394a42ab3a5c98389484ca1fd3489e02",
+    "variant": "signed_convex_samples",
+    "preparation_report": "reports/method_05_bspline_signed_preparation_20261027"
+  },
+  "original_fields_modified": false,
+  "states_queried": 0
+}

@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "phase": "complete_domain_field_sealed",
+  "whole_dataset_evaluation": false,
+  "whole_dataset_field": true,
+  "control_count": 202464000,
+  "field_directory": "/home/yjj/distance-query-method-comparison/artifacts/method_05/bspline_2mm_cap200mm_e9932ccebbe7"
+}

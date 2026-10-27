@@ -1,0 +1,30 @@
+# Local environments, build products and editor state
+/.venv/
+/build/
+__pycache__/
+*.pyc
+/core
+/core.*
+/.vscode/
+/.idea/
+.DS_Store
+/config/*.local.json
+
+# Derived field payloads; JSON descriptors and source hashes remain versioned.
+/artifacts/**/*.bin
+/artifacts/**/*.npy
+/artifacts/**/*.npz
+
+# Per-state results and duplicate binary inputs; retain summaries and receipts.
+/reports/**/*.bin
+/reports/**/results.csv
+/reports/**/differences.csv.gz
+/reports/**/*.log
+/reports/**/*.process.json
+/reports/**/*.launch.json
+/reports/**/*.launch.config.json
+/reports/**/progress.json
+/reports/comparison_editorial_review_20261027/
+
+# Original ZIPs duplicate the extracted, versioned inputs.
+/assets/archives/*.zip

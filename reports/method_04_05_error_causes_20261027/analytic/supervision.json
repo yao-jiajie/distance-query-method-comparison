@@ -1,0 +1,6 @@
+{
+  "wall_seconds": 2.9644402200065088,
+  "peak_sampled_rss_bytes": 571314176,
+  "limit_bytes": 3221225472,
+  "rss_scope": "Owned process-group RSS sum, including optional JIT compiler children; shared pages may be counted in multiple processes"
+}

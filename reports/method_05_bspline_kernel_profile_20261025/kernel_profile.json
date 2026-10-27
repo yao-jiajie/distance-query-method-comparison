@@ -1,0 +1,47 @@
+{
+  "cap_m": 0.008,
+  "complete": true,
+  "control_build_seconds": 0.003756283,
+  "control_count": 10648,
+  "maximum_gradient_difference": 0.0,
+  "passes_per_path": 1,
+  "paths": [
+    {
+      "coefficient_reads": 0,
+      "gradient_queries": 530944,
+      "path": "upstream_prepared_simd_all_gradients",
+      "query_wall_seconds": 0.032583424,
+      "refreshed_stencils": 0,
+      "reused_stencils": 0,
+      "simd_points": 0
+    },
+    {
+      "coefficient_reads": 530944,
+      "gradient_queries": 512,
+      "path": "value_only_scalar_active_gradient",
+      "query_wall_seconds": 0.025287074,
+      "refreshed_stencils": 8296,
+      "reused_stencils": 522648,
+      "simd_points": 0
+    },
+    {
+      "coefficient_reads": 530944,
+      "gradient_queries": 512,
+      "path": "value_only_avx2_active_gradient",
+      "query_wall_seconds": 0.024946238,
+      "refreshed_stencils": 8296,
+      "reused_stencils": 522648,
+      "simd_points": 530432
+    }
+  ],
+  "peak_workspace_payload_bytes": 72584,
+  "resolution_m": 0.002,
+  "scope": "Synthetic 512-state environment kernel, 8 outer workers, one pass per path. Includes cache/thread setup; excludes FK/self/file output. Original prepared SIMD computes gradients for every sphere. Warm shared fixture; not a formal speedup prediction.",
+  "simd_available": true,
+  "spheres_per_state": 1037,
+  "states": 512,
+  "threads": 8,
+  "upstream_build_seconds": 0.00032946,
+  "values_bitwise_equal": true,
+  "whole_dataset_evaluation": false
+}

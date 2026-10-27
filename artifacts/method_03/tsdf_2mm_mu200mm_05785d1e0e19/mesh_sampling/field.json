@@ -1,0 +1,49 @@
+{
+  "complete": true,
+  "field_cache_key": "05785d1e0e195a0126d3395245aef023c4b1ba2b8022dd940f583cd9a1bf037a",
+  "data_file": "field.float32.bin",
+  "data_sha256": "e147a68db5774cdcf210217dd1f66d8517c018ad8e846cc98dac3389acc33ae1",
+  "dtype": "float32",
+  "axis_order": "z,y,x; x contiguous",
+  "origin_m": [
+    -0.17600000835955143,
+    -1.026000048732385,
+    0.024000000208616257
+  ],
+  "dims_xyz": [
+    573,
+    737,
+    472
+  ],
+  "resolution_m": 0.0020000000949949026,
+  "requested_resolution_m": 0.002,
+  "grid_points": 199326072,
+  "field_bytes": 797304288,
+  "field_definition": "min of signed Euclidean distance to each runtime fixed convex; not exact signed distance to union in overlaps",
+  "geometry_parts": 288,
+  "source_geometry_sha256": "0827f491dd8bf5783c0703154f941807614fd18b697f3ed0107bcf249e4548e6",
+  "source_model_sha256": "276c5b26aa77cfb2725e454ecc538b3e8340fa599898de015564cf63258a95be",
+  "source_preflight_sha256": "c1f7fc90cd0b4a4567081df8d0b314062a18f49034c21f8136e69aa339c01ff6",
+  "map_geometry_preparation_seconds": 0.28620069900352973,
+  "field_sampling_seconds": 744.1063713469994,
+  "field_sign_seconds": 13.395068313002412,
+  "field_output_flush_seconds": 1.3260253640037263,
+  "field_validation_seconds": 1.0326077150020865,
+  "field_hash_seconds": 1.6183295640003053,
+  "field_total_elapsed_seconds": 761.9491177480013,
+  "min_m": -0.08419181406497955,
+  "max_m": 0.4990035891532898,
+  "algorithm_validation": {
+    "probes": 1664,
+    "max_abs_error_m": 1.7959507880860315e-08,
+    "sign_disagreements_beyond_1e_8": 0,
+    "reference": "min of per-convex libigl unsigned triangle distance with winding-number sign",
+    "scope": "seeded points, per-piece interior and surface +/-1um probes; not all field nodes"
+  },
+  "libigl": "2.6.3",
+  "numpy": "2.2.6",
+  "interpolation": "SHUA FP32 trilinear; no truncation",
+  "outside_policy": "Unknown, never safe/infinite-clearance fallback",
+  "builder_workers": 8,
+  "builder_policy": "bounded process pool for unsigned field, serial convex interiors; BLAS/OpenMP environment budget 1 per worker; libigl wheel internal threads not asserted"
+}

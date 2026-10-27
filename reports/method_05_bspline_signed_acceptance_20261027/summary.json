@@ -1,0 +1,94 @@
+{
+  "execution_complete": true,
+  "checked_at": "2026-10-27T11:06:29.393794+08:00",
+  "method": {
+    "overall": {
+      "states": 963979,
+      "environment_max_abs_error_m": 0.004315484811251002,
+      "self_max_abs_error_m": 8.428870321500193e-08,
+      "signed_reference_minus_proxy_min_m": -0.001066196575674961,
+      "signed_reference_minus_proxy_max_m": 0.004315484811251002,
+      "environment_rows_over_budget": 7,
+      "self_rows_over_budget": 0,
+      "environment_mean_abs_error_m": 1.5037950439114103e-05,
+      "environment_rmse_m": 5.804891514865663e-05
+    },
+    "strata": {
+      "reference_penetrating": {
+        "states": 137040,
+        "environment_max_abs_error_m": 0.001066196575674961,
+        "self_max_abs_error_m": 8.428870321500193e-08,
+        "signed_reference_minus_proxy_min_m": -0.001066196575674961,
+        "signed_reference_minus_proxy_max_m": 0.0005178166159768849,
+        "environment_rows_over_budget": 0,
+        "self_rows_over_budget": 0,
+        "environment_mean_abs_error_m": 6.119805360245112e-05,
+        "environment_rmse_m": 0.0001467400570399854
+      },
+      "reference_nonpenetrating": {
+        "states": 826939,
+        "environment_max_abs_error_m": 0.004315484811251002,
+        "self_max_abs_error_m": 8.041166555186607e-08,
+        "signed_reference_minus_proxy_min_m": -8.378633600611939e-05,
+        "signed_reference_minus_proxy_max_m": 0.004315484811251002,
+        "environment_rows_over_budget": 7,
+        "self_rows_over_budget": 0,
+        "environment_mean_abs_error_m": 7.38831662391758e-06,
+        "environment_rmse_m": 1.896620150750453e-05
+      },
+      "reference_environment_within_2mm_of_12mm": {
+        "states": 22644,
+        "environment_max_abs_error_m": 0.0008202301207932191,
+        "self_max_abs_error_m": 8.041166555186607e-08,
+        "signed_reference_minus_proxy_min_m": -5.9054940886493074e-05,
+        "signed_reference_minus_proxy_max_m": 0.0008202301207932191,
+        "environment_rows_over_budget": 0,
+        "self_rows_over_budget": 0,
+        "environment_mean_abs_error_m": 1.1929975893358637e-05,
+        "environment_rmse_m": 1.910142485122247e-05
+      }
+    },
+    "unknown": 0,
+    "invalid_outputs": 0,
+    "label_mismatches": 60,
+    "reference_unsafe_proxy_safe": 51,
+    "reference_safe_proxy_unsafe": 9,
+    "common_margin_label_mismatches": 60,
+    "common_margin_reference_unsafe_proxy_safe": 51,
+    "common_margin_reference_safe_proxy_unsafe": 9,
+    "compared_states": 963979,
+    "environment_error_budget_m": 0.002,
+    "self_error_budget_m": 5e-06,
+    "method_environment_margin_m": 0.012,
+    "reference_environment_margin_m": 0.012,
+    "self_margin_m": 0.001,
+    "common_margin_reclassification_only": true,
+    "thresholds_relaxed": false,
+    "distance_error_acceptance_passed": false,
+    "safety_label_equivalence_passed": false
+  },
+  "selected_report": "reports/method_05_bspline_signed_formal_20261027",
+  "full_csv_comparison_seconds": 23.891207683976972,
+  "fcl_recheck": {
+    "passed": true,
+    "states_checked": 120,
+    "exhaustive_states_checked": 8,
+    "reference_environment_max_difference_m": 0.0,
+    "reference_self_max_difference_m": 0.0,
+    "reference_repeatability_tolerance_m": 1e-06,
+    "process": {
+      "wall_seconds": 10.283782795013394,
+      "peak_sampled_rss_bytes": 142995456,
+      "limit_bytes": 3221225472,
+      "rss_scope": "Owned process-group RSS sum, including optional JIT compiler children; shared pages may be counted in multiple processes"
+    },
+    "scope": "Fresh same-sphere FCL queries at regular, largest-error and label-difference states; eight exhaustive FCL/analytic sphere checks. No field rebuilt and no formal timing replaced."
+  },
+  "total_acceptance_seconds": 44.09727803198621,
+  "tool_sha256": "8b51cc71855f08b890397153fd7717065e1dd731bdf423c8cd85e2ca49ad427b",
+  "comparison_tool_sha256": "1bd68c59184f29fe163861b0b374d1a795c60e4f9f25e6abcf057595321dead1",
+  "source_hashes_verified_before_and_after": true,
+  "budgets_relaxed": false,
+  "original_formal_results_modified": false,
+  "complete_state_queries_repeated_for_acceptance": false
+}

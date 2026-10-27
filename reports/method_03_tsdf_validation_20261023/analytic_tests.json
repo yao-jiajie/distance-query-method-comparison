@@ -1,0 +1,120 @@
+{
+  "cases": [
+    {
+      "distance_m": 0.012099998071789742,
+      "name": "normalized_metre_decode_and_threshold",
+      "x": 0.01510000042617321
+    },
+    {
+      "distance_m": 0.011900003999471664,
+      "name": "normalized_metre_decode_and_threshold",
+      "x": 0.01489999983459711
+    },
+    {
+      "distance_m": 0.002000001259148121,
+      "name": "normalized_metre_decode_and_threshold",
+      "x": 0.004999999888241291
+    },
+    {
+      "distance_m": -0.008000001311302185,
+      "name": "normalized_metre_decode_and_threshold",
+      "x": -0.004999999888241291
+    },
+    {
+      "name": "positive_saturation_is_incomplete",
+      "passed": true
+    },
+    {
+      "name": "negative_clipped_loser_scanned",
+      "passed": true
+    },
+    {
+      "name": "positive_clipped_loser_is_lower_bound",
+      "passed": true
+    },
+    {
+      "name": "out_of_map_unknown",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "TSDF normalization units, threshold sides, nearest filter, clipping completeness and map coverage; no performance claim",
+  "shared_shua_checks": {
+    "cases": [
+      {
+        "distance_m": 0.1900000423192978,
+        "name": "FP32_plane_trilinear_AVX2_nearest_filter",
+        "x": 0.2
+      },
+      {
+        "distance_m": 0.012009968981146812,
+        "name": "FP32_plane_trilinear_AVX2_nearest_filter",
+        "x": 0.02201
+      },
+      {
+        "distance_m": 0.011989941820502281,
+        "name": "FP32_plane_trilinear_AVX2_nearest_filter",
+        "x": 0.02199
+      },
+      {
+        "distance_m": -9.313225746154785e-09,
+        "name": "FP32_plane_trilinear_AVX2_nearest_filter",
+        "x": 0.01
+      },
+      {
+        "distance_m": -0.20999999344348907,
+        "name": "FP32_plane_trilinear_AVX2_nearest_filter",
+        "x": -0.2
+      },
+      {
+        "name": "outside_map_is_unknown",
+        "passed": true
+      },
+      {
+        "name": "eight_contexts_share_immutable_model_and_map",
+        "passed": true
+      },
+      {
+        "distance_m": 0.12000000476837158,
+        "name": "sphere_self_positive_contact_overlap_concentric",
+        "x": 0.20000000298023224
+      },
+      {
+        "distance_m": 0.0010099969804286957,
+        "name": "sphere_self_positive_contact_overlap_concentric",
+        "x": 0.08100999891757965
+      },
+      {
+        "distance_m": 0.0009899996221065521,
+        "name": "sphere_self_positive_contact_overlap_concentric",
+        "x": 0.08099000155925751
+      },
+      {
+        "distance_m": -3.725290298461914e-09,
+        "name": "sphere_self_positive_contact_overlap_concentric",
+        "x": 0.07999999821186066
+      },
+      {
+        "distance_m": -0.03999999910593033,
+        "name": "sphere_self_positive_contact_overlap_concentric",
+        "x": 0.03999999910593033
+      },
+      {
+        "distance_m": -0.07899999618530273,
+        "name": "sphere_self_positive_contact_overlap_concentric",
+        "x": 0.0010000000474974513
+      },
+      {
+        "distance_m": -0.07999999821186066,
+        "name": "sphere_self_positive_contact_overlap_concentric",
+        "x": 0.0
+      },
+      {
+        "name": "nonaxis_sphere_self_analytic",
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "scope": "Linux GCC port analytic kernels, filters, Unknown propagation and shared-map concurrency; no timed single-thread benchmark"
+  }
+}

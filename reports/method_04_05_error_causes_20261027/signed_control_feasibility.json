@@ -1,0 +1,97 @@
+{
+  "scope": "Bounded point feasibility probe; not a rebuilt field, state minimum or FCL acceptance",
+  "resolution_m": 0.002,
+  "unique_control_points": 448,
+  "point_records": 8,
+  "reference": "Independent Float64 per-convex triangle distance with winding-number sign; minimum across 288 pieces",
+  "controls": "Signed distance samples, no prefilter, no voxel input, no global downward bias",
+  "radius_and_margin_scope": "Radius only subtracted in proposed_sphere_gap_m; no safety margin subtracted",
+  "max_center_abs_error_m": 0.00023713626925455505,
+  "mean_center_abs_error_m": 4.703301026381121e-05,
+  "full_state_queries_performed": false,
+  "original_fields_modified": false,
+  "geometry_sha256": "0827f491dd8bf5783c0703154f941807614fd18b697f3ed0107bcf249e4548e6",
+  "script_sha256": "c6a967d0632872181e500cdc4adb6279566cea314619c9d55492b27674263b38",
+  "records": [
+    {
+      "source_method": "lse",
+      "state_index": 12249,
+      "sphere_id": 26,
+      "reference_center_distance_m": 0.14405844752505964,
+      "original_bspline_center_value_m": 0.13963346258004902,
+      "proposed_center_value_m": 0.14406307533399224,
+      "proposed_sphere_gap_m": 0.11212569966928124,
+      "center_abs_error_m": 4.627808932594624e-06
+    },
+    {
+      "source_method": "lse",
+      "state_index": 115180,
+      "sphere_id": 304,
+      "reference_center_distance_m": 0.014849231299953034,
+      "original_bspline_center_value_m": 0.01004090450055912,
+      "proposed_center_value_m": 0.014894183010201342,
+      "proposed_sphere_gap_m": 0.0029781034517692394,
+      "center_abs_error_m": 4.4951710248307755e-05
+    },
+    {
+      "source_method": "lse",
+      "state_index": 387845,
+      "sphere_id": 38,
+      "reference_center_distance_m": 0.02986164285169713,
+      "original_bspline_center_value_m": 0.02487191404920956,
+      "proposed_center_value_m": 0.02988520676692731,
+      "proposed_sphere_gap_m": -8.142327467196286e-05,
+      "center_abs_error_m": 2.3563915230180588e-05
+    },
+    {
+      "source_method": "lse",
+      "state_index": 748501,
+      "sphere_id": 34,
+      "reference_center_distance_m": -0.04275382752477906,
+      "original_bspline_center_value_m": -0.0037327108075745578,
+      "proposed_center_value_m": -0.04251669125552451,
+      "proposed_sphere_gap_m": -0.07410781236286437,
+      "center_abs_error_m": 0.00023713626925455505
+    },
+    {
+      "source_method": "bspline",
+      "state_index": 12249,
+      "sphere_id": 524,
+      "reference_center_distance_m": 0.13717263691212297,
+      "original_bspline_center_value_m": 0.1318472748131554,
+      "proposed_center_value_m": 0.13717264138812352,
+      "proposed_sphere_gap_m": 0.10808658242875863,
+      "center_abs_error_m": 4.476000542430469e-09
+    },
+    {
+      "source_method": "bspline",
+      "state_index": 115180,
+      "sphere_id": 304,
+      "reference_center_distance_m": 0.014849231299953034,
+      "original_bspline_center_value_m": 0.01004090450055912,
+      "proposed_center_value_m": 0.014894183010201342,
+      "proposed_sphere_gap_m": 0.0029781034517692394,
+      "center_abs_error_m": 4.4951710248307755e-05
+    },
+    {
+      "source_method": "bspline",
+      "state_index": 387845,
+      "sphere_id": 22,
+      "reference_center_distance_m": 0.031709201884905724,
+      "original_bspline_center_value_m": 0.026634810008798842,
+      "proposed_center_value_m": 0.03173023007710164,
+      "proposed_sphere_gap_m": -0.00020714558760935586,
+      "center_abs_error_m": 2.1028192195918227e-05
+    },
+    {
+      "source_method": "bspline",
+      "state_index": 748501,
+      "sphere_id": 13,
+      "reference_center_distance_m": -0.011062546575923886,
+      "original_bspline_center_value_m": -0.003732710807574487,
+      "proposed_center_value_m": -0.011062546575923803,
+      "proposed_sphere_gap_m": -0.04503311117972934,
+      "center_abs_error_m": 8.326672684688674e-17
+    }
+  ]
+}

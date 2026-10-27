@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "scope": "Saved output integrity and provenance audit; independent of the failed FCL numerical acceptance",
+  "rows_checked": 963979,
+  "state_indices_match": true,
+  "finite_distances_and_witness_coordinates": true,
+  "source_executable_config_and_csv_hashes_match": true,
+  "safe": 788324,
+  "unsafe": 175655,
+  "unknown": 0,
+  "workers_with_completed_batches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "post_run_audit_seconds": 17.319601894996595,
+  "whole_dataset_evaluation": true,
+  "numerical_acceptance_passed": false
+}

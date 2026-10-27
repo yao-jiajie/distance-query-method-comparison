@@ -1,0 +1,4 @@
+# Preserve the exact bytes bound by source and input SHA-256 manifests.
+* -text
+*.stl binary
+*.ply binary

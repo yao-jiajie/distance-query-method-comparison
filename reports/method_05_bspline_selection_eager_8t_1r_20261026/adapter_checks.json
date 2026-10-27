@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "reference_center_max_error_m": 2.980170055177922e-08,
+  "scalar_minimum_max_error_m": 0.0,
+  "scope": "Shared calibrated sphere centers, scalar enumeration, gradient finite differences and analytic self pairs; no mesh/FCL distance acceptance",
+  "self_exhaustive_max_error_m": 3.6656132573753553e-09,
+  "spatial_gradient_finite_difference_max_error": 6.823599463245955e-10,
+  "states_checked": 8,
+  "wall_seconds": 2.23221728
+}

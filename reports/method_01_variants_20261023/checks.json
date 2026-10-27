@@ -1,0 +1,37 @@
+{
+  "complete": true,
+  "scope": "two implementations and small-sample validation only; no new formal full-dataset run",
+  "implementations": {
+    "1A": "reports/method_01a_variant_validation_20261023",
+    "1B": "reports/method_01b_spheres_validation_20261023"
+  },
+  "shared_sample_states": 32,
+  "threads": 8,
+  "query_rounds_each": 1,
+  "fixed_environment_pieces": 288,
+  "self_body_pairs": 17,
+  "same_group_filters": true,
+  "same_input_order_and_samples": true,
+  "all_1064_query_shapes_are_fcl_spheres": true,
+  "environment_eligible_spheres": 1037,
+  "base_spheres_excluded_from_environment": 27,
+  "sphere_environment_pairs": 298656,
+  "sphere_self_pairs": 356073,
+  "sphere_world_center_reference_states": 5,
+  "maximum_sphere_center_coordinate_difference_m": 2.220446049250313e-16,
+  "sphere_analytic_self_reference_passed": true,
+  "convex_regression_against_prior_32_state_validation_passed": true,
+  "historical_full_convex_summary_sha256_unchanged": "0d744d912cba012f1e1b7dc90a4ce153c76dab577223ddbddcccff14eed25aec",
+  "historical_full_convex_csv_sha256_unchanged": "56e4cf30e6bae90883eee29490781293df43115a9519026a01b3f77e217511ab",
+  "small_sample_label_differences": [
+    {
+      "state_index": 25,
+      "convex_safe": true,
+      "spheres_safe": false,
+      "convex_environment_distance_m": 0.014633287111648007,
+      "spheres_environment_distance_m": 0.011979784468042976,
+      "convex_self_distance_m": 0.032076162861568364,
+      "spheres_self_distance_m": 0.027162963291200132
+    }
+  ]
+}

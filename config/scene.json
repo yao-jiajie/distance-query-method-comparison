@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "scene_id": "fanuc_01_local",
+  "confirmed_on": "2026-10-22",
+  "units": {
+    "length": "m",
+    "joint_angle": "rad"
+  },
+  "scene_manifest": "../assets/scenes/fanuc_01_local/scene.json",
+  "scene_manifest_sha256": "7fd31f99b3350bce0aa2d90a34f39b598b8a63f3bd2c1df8146de5a0239f1594",
+  "fixed_environment": {
+    "representation": "source_convex_union",
+    "pieces_collection": "static_collision_pieces",
+    "piece_count": 288,
+    "component_ids": [
+      "2091346642614620160",
+      "2085301452401545216",
+      "2093273409940099072",
+      "2100856782225149952",
+      "2108104619107291136",
+      "2088218426890784768",
+      "2108105154648608768"
+    ],
+    "world_pose_field": "world_from_geometry",
+    "frozen_joint_positions_rad": {
+      "2100856782225149952": {
+        "joint08": 0.0
+      }
+    },
+    "source": "Existing collision meshes declared by the original docker_config.zip URDF convex elements.",
+    "original_generation_algorithm": "unknown"
+  },
+  "moving_components": {
+    "robot_id": "2100853058689830912",
+    "tool_id": "2085287965436678144",
+    "tool_parent_link": "link6"
+  },
+  "reference_visuals_collection": "static_visuals",
+  "other_robot": {
+    "component_id": "2100854484769968128",
+    "configuration": "source_HOME",
+    "retained": false,
+    "reason": "outside_selected_local_scene"
+  }
+}

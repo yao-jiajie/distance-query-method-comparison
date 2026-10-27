@@ -1,0 +1,22 @@
+{
+  "adjacent_difference_m": [
+    0.0020000000000000577,
+    0.002000000000000002,
+    0.002000000000000016
+  ],
+  "arithmetic_guard_m": 1.0000000000000002e-08,
+  "cache_reused": true,
+  "coefficient_max_m": 0.2,
+  "coefficient_min_m": -0.08508825380451146,
+  "controls_scanned": 202464000,
+  "controls_scanned_this_run": 0,
+  "coordinate_policy": "Nearest control of the same computed u=x/h-0.5 used by the cubic weights",
+  "data_sha256": "73c3403714945d8bc73ae4effd71d79fd75b61b4f22eaea085f91c7c000e39b3",
+  "field_metadata": "/home/yjj/distance-query-method-comparison/artifacts/method_05/bspline_signed_2mm_a329f502cdc6/field.json",
+  "format": "method05_actual_control_bounds_v1",
+  "original_scan_seconds": 1.465187103,
+  "preparation_seconds": 0.0,
+  "scope": "Actual coefficients of this read-only Field; strict lower-bound pruning only, no mesh/FCL error certificate",
+  "support_deviation_m": 0.0032500000000000415,
+  "threads": 8
+}

@@ -1,0 +1,73 @@
+{
+  "states": 7,
+  "same_indices_as_methods_02_03": true,
+  "max_same_point_bspline_triangle_error_m": 4.495171024808571e-05,
+  "scope": "Direct triangle reference at saved winning centers; not an independent global minimum across all spheres",
+  "field_metadata_sha256": "3e91136dc40bb97c3cb787644687fe58394a42ab3a5c98389484ca1fd3489e02",
+  "source_geometry_sha256": "0827f491dd8bf5783c0703154f941807614fd18b697f3ed0107bcf249e4548e6",
+  "records": [
+    {
+      "state_index": 64283,
+      "sphere_id": 259,
+      "fcl_global_gap_m": 0.03867259415228316,
+      "bspline_global_gap_m": 0.03577361761615394,
+      "direct_triangle_gap_at_bspline_winner_m": 0.03575897569022689,
+      "same_point_bspline_triangle_error_m": 1.4641925927053046e-05,
+      "scalar_stencil_reproduced": true
+    },
+    {
+      "state_index": 115180,
+      "sphere_id": 304,
+      "fcl_global_gap_m": 0.0071316938153571825,
+      "bspline_global_gap_m": 0.0029781034517690173,
+      "direct_triangle_gap_at_bspline_winner_m": 0.0029331517415209316,
+      "same_point_bspline_triangle_error_m": 4.495171024808571e-05,
+      "scalar_stencil_reproduced": true
+    },
+    {
+      "state_index": 123682,
+      "sphere_id": 243,
+      "fcl_global_gap_m": 0.023227581140940062,
+      "bspline_global_gap_m": 0.020985351079177372,
+      "direct_triangle_gap_at_bspline_winner_m": 0.020966238701947595,
+      "same_point_bspline_triangle_error_m": 1.9112377229776878e-05,
+      "scalar_stencil_reproduced": true
+    },
+    {
+      "state_index": 142441,
+      "sphere_id": 304,
+      "fcl_global_gap_m": 0.023188724518105358,
+      "bspline_global_gap_m": 0.01924602841076655,
+      "direct_triangle_gap_at_bspline_winner_m": 0.01922472483876117,
+      "same_point_bspline_triangle_error_m": 2.1303572005380855e-05,
+      "scalar_stencil_reproduced": true
+    },
+    {
+      "state_index": 238757,
+      "sphere_id": 304,
+      "fcl_global_gap_m": 0.02206391241963267,
+      "bspline_global_gap_m": 0.01774842760838167,
+      "direct_triangle_gap_at_bspline_winner_m": 0.017727325846298412,
+      "same_point_bspline_triangle_error_m": 2.1101762083256675e-05,
+      "scalar_stencil_reproduced": true
+    },
+    {
+      "state_index": 307057,
+      "sphere_id": 259,
+      "fcl_global_gap_m": 0.1046031706832973,
+      "bspline_global_gap_m": 0.10223632124279923,
+      "direct_triangle_gap_at_bspline_winner_m": 0.10223524904330006,
+      "same_point_bspline_triangle_error_m": 1.072199499171922e-06,
+      "scalar_stencil_reproduced": true
+    },
+    {
+      "state_index": 648496,
+      "sphere_id": 304,
+      "fcl_global_gap_m": 0.05392472122013413,
+      "bspline_global_gap_m": 0.05142822404551403,
+      "direct_triangle_gap_at_bspline_winner_m": 0.05141870540843885,
+      "same_point_bspline_triangle_error_m": 9.5186370751843e-06,
+      "scalar_stencil_reproduced": true
+    }
+  ]
+}

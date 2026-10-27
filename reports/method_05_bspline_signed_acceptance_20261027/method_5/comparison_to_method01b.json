@@ -1,0 +1,66 @@
+{
+  "overall": {
+    "states": 963979,
+    "environment_max_abs_error_m": 0.004315484811251002,
+    "self_max_abs_error_m": 8.428870321500193e-08,
+    "signed_reference_minus_proxy_min_m": -0.001066196575674961,
+    "signed_reference_minus_proxy_max_m": 0.004315484811251002,
+    "environment_rows_over_budget": 7,
+    "self_rows_over_budget": 0,
+    "environment_mean_abs_error_m": 1.5037950439114103e-05,
+    "environment_rmse_m": 5.804891514865663e-05
+  },
+  "strata": {
+    "reference_penetrating": {
+      "states": 137040,
+      "environment_max_abs_error_m": 0.001066196575674961,
+      "self_max_abs_error_m": 8.428870321500193e-08,
+      "signed_reference_minus_proxy_min_m": -0.001066196575674961,
+      "signed_reference_minus_proxy_max_m": 0.0005178166159768849,
+      "environment_rows_over_budget": 0,
+      "self_rows_over_budget": 0,
+      "environment_mean_abs_error_m": 6.119805360245112e-05,
+      "environment_rmse_m": 0.0001467400570399854
+    },
+    "reference_nonpenetrating": {
+      "states": 826939,
+      "environment_max_abs_error_m": 0.004315484811251002,
+      "self_max_abs_error_m": 8.041166555186607e-08,
+      "signed_reference_minus_proxy_min_m": -8.378633600611939e-05,
+      "signed_reference_minus_proxy_max_m": 0.004315484811251002,
+      "environment_rows_over_budget": 7,
+      "self_rows_over_budget": 0,
+      "environment_mean_abs_error_m": 7.38831662391758e-06,
+      "environment_rmse_m": 1.896620150750453e-05
+    },
+    "reference_environment_within_2mm_of_12mm": {
+      "states": 22644,
+      "environment_max_abs_error_m": 0.0008202301207932191,
+      "self_max_abs_error_m": 8.041166555186607e-08,
+      "signed_reference_minus_proxy_min_m": -5.9054940886493074e-05,
+      "signed_reference_minus_proxy_max_m": 0.0008202301207932191,
+      "environment_rows_over_budget": 0,
+      "self_rows_over_budget": 0,
+      "environment_mean_abs_error_m": 1.1929975893358637e-05,
+      "environment_rmse_m": 1.910142485122247e-05
+    }
+  },
+  "unknown": 0,
+  "invalid_outputs": 0,
+  "label_mismatches": 60,
+  "reference_unsafe_proxy_safe": 51,
+  "reference_safe_proxy_unsafe": 9,
+  "common_margin_label_mismatches": 60,
+  "common_margin_reference_unsafe_proxy_safe": 51,
+  "common_margin_reference_safe_proxy_unsafe": 9,
+  "compared_states": 963979,
+  "environment_error_budget_m": 0.002,
+  "self_error_budget_m": 5e-06,
+  "method_environment_margin_m": 0.012,
+  "reference_environment_margin_m": 0.012,
+  "self_margin_m": 0.001,
+  "common_margin_reclassification_only": true,
+  "thresholds_relaxed": false,
+  "distance_error_acceptance_passed": false,
+  "safety_label_equivalence_passed": false
+}

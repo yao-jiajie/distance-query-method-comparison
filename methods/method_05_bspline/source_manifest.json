@@ -1,0 +1,19 @@
+{
+  "source_project": "/home/yjj/cgal_halfspace_project",
+  "source_commit": "c09e1d605d945e5851900cc2a45fc26d12b4601a",
+  "selected_component": "rokae_demo::DistanceBSpline",
+  "upstream_snapshot": "thirdparty/lse",
+  "upstream_modified": false,
+  "upstream_files_sha256": {
+    "include/rokae_demo/distance_bspline.hpp": "522872571574ce7d1be41f417493162c6e6b00a470c2a4348ec5390ccfa73bfb",
+    "src/distance_bspline.cpp": "e7edcb427a9303042cc532af3a36c8cbac280fc46f8199f466f603655f1c4ea4",
+    "src/distance_bspline_simd.cpp": "ac6c27e392e73d5ccdf80fb1514eccedab92a1fa551b28647fb11a98a2a1b3a7",
+    "src/distance_bspline_sample.hpp": "7438edf180aadb12e5357464d10e42d2774948d4d5ee24b158f87f6aaf1342e8",
+    "include/rokae_demo/conservative_voxelization.hpp": "62cbeb4d757505e197cba83ed4d9c21b092f23813386a3291ab80650e4de3aa9",
+    "src/conservative_voxelization.cpp": "ac1480025ca6e731166e79d213caca3317ffdc67bce9f03923fed1a53c71bed0",
+    "src/sphere_barrier_evaluator.cpp": "5c9ce10e48c34c9eed6ea5e31056608dc174e73a62967bad7ec9346e484d8501"
+  },
+  "static_adapter": "methods/method_05_bspline/native",
+  "profile": "static_compact_edt_and_value_only_active_gradient_v1",
+  "note": "New static adapter preserves original control formula, coordinate phase, cap/corrections, ordered 64-term accumulation and spatial derivatives. Upstream is a separate software oracle; no full trajectory launch in this profile."
+}

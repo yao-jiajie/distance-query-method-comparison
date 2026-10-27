@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "model_id": "fanuc_200id_7l_optical_sphere",
+  "robot_name": "dongfeng_fanuc_lr_mate_200id_7l_optical_module",
+  "source_archive": "assets/archives/Fanuc_200id_7L_optical_sphere.zip",
+  "source_archive_sha256": "43bf1d6be41a75b6c6efe514c8bd274922973c1352b732e15cee69e422f63e81",
+  "urdf": "assets/robots/Fanuc_200id_7L_optical_sphere/robot_spheres.urdf",
+  "units": {
+    "coordinates_and_radii": "m",
+    "revolute_joint_angles": "rad"
+  },
+  "links": [
+    {
+      "name": "world",
+      "sphere_count": 0,
+      "collision_origins": []
+    },
+    {
+      "name": "base_link",
+      "sphere_count": 27,
+      "collision_origins": [
+        {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        }
+      ]
+    },
+    {
+      "name": "link1",
+      "sphere_count": 57,
+      "collision_origins": [
+        {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        }
+      ]
+    },
+    {
+      "name": "link2",
+      "sphere_count": 303,
+      "collision_origins": [
+        {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        }
+      ]
+    },
+    {
+      "name": "link3",
+      "sphere_count": 23,
+      "collision_origins": [
+        {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        }
+      ]
+    },
+    {
+      "name": "link4",
+      "sphere_count": 272,
+      "collision_origins": [
+        {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        }
+      ]
+    },
+    {
+      "name": "link5",
+      "sphere_count": 18,
+      "collision_origins": [
+        {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        }
+      ]
+    },
+    {
+      "name": "link6",
+      "sphere_count": 20,
+      "collision_origins": [
+        {
+          "xyz": "0 0 0",
+          "rpy": "0 -1.57079632 0"
+        }
+      ]
+    },
+    {
+      "name": "optical_module",
+      "sphere_count": 344,
+      "collision_origins": [
+        {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        }
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "name": "world",
+      "type": "fixed",
+      "parent": "world",
+      "child": "base_link"
+    },
+    {
+      "name": "joint1",
+      "type": "revolute",
+      "parent": "base_link",
+      "child": "link1"
+    },
+    {
+      "name": "joint2",
+      "type": "revolute",
+      "parent": "link1",
+      "child": "link2"
+    },
+    {
+      "name": "joint3",
+      "type": "revolute",
+      "parent": "link2",
+      "child": "link3"
+    },
+    {
+      "name": "joint4",
+      "type": "revolute",
+      "parent": "link3",
+      "child": "link4"
+    },
+    {
+      "name": "joint5",
+      "type": "revolute",
+      "parent": "link4",
+      "child": "link5"
+    },
+    {
+      "name": "joint6",
+      "type": "revolute",
+      "parent": "link5",
+      "child": "link6"
+    },
+    {
+      "name": "link6_to_optical_module",
+      "type": "fixed",
+      "parent": "link6",
+      "child": "optical_module"
+    }
+  ],
+  "actuated_revolute_joints": 6,
+  "sphere_count": 1064,
+  "sphere_radius_range_m": [
+    0.005,
+    0.10515702501291929
+  ],
+  "mesh_file_count": 44,
+  "unique_referenced_meshes": 44,
+  "sphere_format": "All collision/geometry/sphere elements; xyz and radius attributes; compose collision origin and link kinematics.",
+  "geometry_scope": "User-supplied decomposition; source mesh approximation error has not been evaluated in this project.",
+  "files": [
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/base_link.STL",
+      "bytes": 869784,
+      "sha256": "1dcb8e92bcfe19c6fea5faab2d92c2cf91ac3df524e08a7d941a9d6ae5884a56"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_0.STL",
+      "bytes": 7984,
+      "sha256": "48e7e16e203990febe0c7b5cdd9d496d8e0c76adbe05656a56d87a642a8d4e84"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_1.STL",
+      "bytes": 7984,
+      "sha256": "48e7e16e203990febe0c7b5cdd9d496d8e0c76adbe05656a56d87a642a8d4e84"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_10.STL",
+      "bytes": 5584,
+      "sha256": "5cca171700d773ff6acbbd21403f0689e55dd630bf229915ef803ab25e66d6c1"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_11.STL",
+      "bytes": 10284,
+      "sha256": "d85a436e33f236bada38221b656890c47c66b9af528ec18f87028775735fc2d2"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_12.STL",
+      "bytes": 4484,
+      "sha256": "5b48cee3175df0c2ba9c9d24dfc69e37f75780e8d8a0b396df81a6d07f52e11d"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_13.STL",
+      "bytes": 3584,
+      "sha256": "884041810dce9249e1ee842ef2db295ee711879bfbcae1e6823608f3bbcb95c7"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_14.STL",
+      "bytes": 6884,
+      "sha256": "d07eac12f032f77f781920f3426c452b4d74229afd1ab6e4ec7d14e39b528ce1"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_15.STL",
+      "bytes": 3384,
+      "sha256": "85c994d2b059516716016f768babf89b64194e707d28d1f1ec243049eae236aa"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_16.STL",
+      "bytes": 6884,
+      "sha256": "286494a6252311206df96b1ed7243f984804699c9d7ffb56c9ade0cc5f8868a4"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_17.STL",
+      "bytes": 3584,
+      "sha256": "a8c9b47124fced1fca779f0bb9868ce04762bfbb25ebc94cfcbe6b59ac4958da"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_18.STL",
+      "bytes": 5184,
+      "sha256": "571d5c40071f2eb612a16a26175bffcf94ded3e973652cc8859115140ad87793"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_19.STL",
+      "bytes": 1484,
+      "sha256": "6b12d751e972bce03aa08678cb017412afe9fecd51c88c2102cd6d07099a0635"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_2.STL",
+      "bytes": 7984,
+      "sha256": "48e7e16e203990febe0c7b5cdd9d496d8e0c76adbe05656a56d87a642a8d4e84"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_20.STL",
+      "bytes": 1284,
+      "sha256": "d3c13d170ff68a65c5064cd4eed124013e0bbc1992a11d1ca92adc7feb8fcfbf"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_21.STL",
+      "bytes": 35984,
+      "sha256": "ddd2a4b1159645eed7973a55834ce481ce14a290c62707b49f65d840d746b951"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_22.STL",
+      "bytes": 35984,
+      "sha256": "ddd2a4b1159645eed7973a55834ce481ce14a290c62707b49f65d840d746b951"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_23.STL",
+      "bytes": 35984,
+      "sha256": "ddd2a4b1159645eed7973a55834ce481ce14a290c62707b49f65d840d746b951"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_24.STL",
+      "bytes": 15884,
+      "sha256": "2d70f185ef043cfcbd597b718cb7d21f05394f86bb7a750c1886c01fe3ac7730"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_25.STL",
+      "bytes": 10284,
+      "sha256": "ae09cab520144ddf358a556d110ac39591fdf8b3dc16d3304c57a1a68e4a8b25"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_26.STL",
+      "bytes": 7584,
+      "sha256": "e1ca4ecfff4fd61974d68540fcc5055a804b525dc2329b2ac6f403ceb53e2d8a"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_27.STL",
+      "bytes": 4284,
+      "sha256": "d8d92cb930309570b391a460b729a8a9276ef0f7cbe0743862281da04e9dd730"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_28.STL",
+      "bytes": 4184,
+      "sha256": "bbfc6b4d05a8730237e56da2f6d54fd2c04ddd8e2760a0008d5a777e1b53b692"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_29.STL",
+      "bytes": 29184,
+      "sha256": "79e3c868d3870af4c5087596073c6c9890478d38505205b2f51836d64441a58d"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_3.STL",
+      "bytes": 66284,
+      "sha256": "df6632f78b897b5eab0034257611da37696e787aebbccd0012c4dfd3c48afdab"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_30.STL",
+      "bytes": 24284,
+      "sha256": "c51b4f9c9ee274f1ee17597924be11981543014c2d13415d49110d5a3033ea0a"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_31.STL",
+      "bytes": 9684,
+      "sha256": "90fd87abd42b7217a8c8ec571e4116be3e8771df3d6b00c79e41af356a750711"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_32.STL",
+      "bytes": 19584,
+      "sha256": "b1eafabde04654ccb6cf40086f4f99849cd05e11ddd5bca7ca30faa985629359"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_33.STL",
+      "bytes": 28184,
+      "sha256": "f82d611cc9542f5228a0c3d9833caf04becbcf8ae762edd1aeb59ce465d0c4b3"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_34.STL",
+      "bytes": 28184,
+      "sha256": "f82d611cc9542f5228a0c3d9833caf04becbcf8ae762edd1aeb59ce465d0c4b3"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_35.STL",
+      "bytes": 28184,
+      "sha256": "f82d611cc9542f5228a0c3d9833caf04becbcf8ae762edd1aeb59ce465d0c4b3"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_4.STL",
+      "bytes": 49284,
+      "sha256": "d33ac9c73744196555584d5c310b4f7def3ad2c33283e317bb9162ede4827ae9"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_5.STL",
+      "bytes": 27584,
+      "sha256": "2b394586ef639036a0710cfd7b578b2cf6d52b689345193608076001f8cb82a9"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_6.STL",
+      "bytes": 26684,
+      "sha256": "45e1f24c64ccc264ecb9396cafaa48b755385d0a3881265c6b858b3a3e896b31"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_7.STL",
+      "bytes": 12184,
+      "sha256": "91e32898e78deac49ca35b66d0f4f2ff73a8a827b6fee7bfae3922d18bb1ffa5"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_8.STL",
+      "bytes": 51784,
+      "sha256": "836173e460fca460a446b79076d8c44727aadae3fe012f63fd4259bcd912b78b"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/collision_resource_9.STL",
+      "bytes": 18684,
+      "sha256": "5a9292c0c58638ad38e5a9f3bc136ecbaf769f4b5db7ec8294d381e3e81f3159"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/link1.STL",
+      "bytes": 505484,
+      "sha256": "f341391a2e8584346dd13107e9c783f660b7d2ceb1d40cf39b9d80ca1d4bb33c"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/link2.STL",
+      "bytes": 740784,
+      "sha256": "510576e88347fdf1b7d6b70c37bd4080c8b0b224b003b948d207d3b31468717d"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/link3.STL",
+      "bytes": 342384,
+      "sha256": "ad094c2dde9fd466779a05ba0000150aaf00c90e85eb1e719f748addef82a4d0"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/link4.STL",
+      "bytes": 635984,
+      "sha256": "b28e9066157ec4aff186f72e488a6347b50847ecfceba9188408fbc694a42dae"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/link5.STL",
+      "bytes": 386384,
+      "sha256": "791b844f1f8d42fc13004753ec1e8808ecf435d20ac37bd8318c2aeb858fb1de"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/link6.STL",
+      "bytes": 220084,
+      "sha256": "f47cbb4d1c4629851c6b54dd08ee2cee7944e54a72dd3b02041aac939099c5ff"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/meshes/optical_module.STL",
+      "bytes": 3296984,
+      "sha256": "45ba5f18c8607e2b144a5d33539d7e1efa5886b76c4e36631117c11cf7d67151"
+    },
+    {
+      "path": "assets/robots/Fanuc_200id_7L_optical_sphere/robot_spheres.urdf",
+      "bytes": 137146,
+      "sha256": "cbb84f913eb8972be5d4762aa071fad5f46182c1fd547e58238c321c2c3a1cb3"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "analytic_dag_loaded": false,
+  "complete": true,
+  "gradient_scope": "Derivative of the same trilinear interpolant; piecewise gradient, no analytic-gradient error guarantee",
+  "input_and_field_load_seconds": 0.001186875,
+  "points": 8,
+  "query_wall_seconds": 0.005717063,
+  "threads": 8,
+  "unknown": 0
+}

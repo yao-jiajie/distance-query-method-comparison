@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "checked_at": "2026-10-26T18:15:58.355056+08:00",
+  "scope": "Audit integrity and report consistency; method distance acceptance is separate",
+  "full_comparisons_per_method": 963979,
+  "distance_error_acceptance_passed": {
+    "4": false,
+    "5": false
+  },
+  "environment_budget_m": 0.002,
+  "self_budget_m": 5e-06,
+  "source_hashes_verified_before_and_after": true,
+  "original_metadata_rechecked": 8,
+  "regression_tests_passed": 12,
+  "source_receipts_files": 653,
+  "csv_difference_gzip_integrity_and_rows_verified": {
+    "4": 923194,
+    "5": 941050
+  },
+  "fcl_reference_recheck_passed": true,
+  "fcl_reference_states": 143,
+  "exhaustive_fcl_states": 8,
+  "method_04_original_10mm_margin_preserved": true,
+  "common_12mm_labels_reclassification_only": true,
+  "original_formal_results_modified": false,
+  "fields_rebuilt": false,
+  "report_sha256": "a48318e367621d0231360ff9022e1d4f239261c1cae87b46edc85fbf9bcac7ac",
+  "numeric_cells_checked": 169,
+  "markdown_tables_checked": 12,
+  "local_supplement_links_checked": 4
+}

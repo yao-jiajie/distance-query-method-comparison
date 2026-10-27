@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "scope": "Acceptance execution integrity, not the numerical pass/fail outcome",
+  "states_checked": 963979,
+  "distance_error_acceptance_passed": false,
+  "fcl_reference_reproduced": true,
+  "fields_modified": false,
+  "thresholds_relaxed": false,
+  "source_hashes_verified_before_and_after": true
+}

@@ -1,0 +1,16 @@
+{
+  "method_id": "method_05_bspline",
+  "field_metadata": "artifacts/method_05/bspline_2mm_cap200mm_e9932ccebbe7/field.json",
+  "field_metadata_sha256": "362cf2b61bbd6e977e07bc0b9c761810c09fb2623e9e9f9d0d77b52c47e9f004",
+  "construction_report": "reports/method_05_bspline_preparation_8t_20261025_205638",
+  "complete": true,
+  "whole_dataset_field": true,
+  "whole_dataset_evaluation": false,
+  "resolution_m": 0.002,
+  "cap_m": 0.2,
+  "control_count": 202464000,
+  "query_bounds_certificate": {
+    "path": "artifacts/method_05/query_bounds/362cf2b61bbd6e97/b34a753758042460b2984e99866b01bcfd93500b93b97aba08bdaf0a8bbc1c48.json",
+    "sha256": "b34a753758042460b2984e99866b01bcfd93500b93b97aba08bdaf0a8bbc1c48"
+  }
+}

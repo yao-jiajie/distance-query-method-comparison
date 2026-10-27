@@ -1,0 +1,20 @@
+{
+  "method_id": "method_02_esdf",
+  "backend": "shua_native_cpu_linux_fp32",
+  "baseline_directory": "../reports/method_01b_spheres_fcl_formal_8t_1r_20261023_204607",
+  "resolution_m": 0.002,
+  "threads": 8,
+  "batch_size": 4096,
+  "smoke_batch_size": 4,
+  "repeats": 1,
+  "nearest_filter": true,
+  "environment_margin_m": 0.012,
+  "self_margin_m": 0.001,
+  "max_field_bytes": 4294967296,
+  "memory_reserve_bytes": 2147483648,
+  "build_chunk_points": 65536,
+  "builder_workers": 8,
+  "builder_workspace_per_worker_bytes": 268435456,
+  "validation_max_environment_abs_error_m": 0.002,
+  "validation_max_self_abs_error_m": 0.000005
+}

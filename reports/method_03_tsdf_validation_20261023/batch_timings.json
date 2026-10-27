@@ -1,0 +1,121 @@
+[
+  {
+    "batches": [
+      {
+        "count": 4,
+        "first": 8,
+        "wall_seconds": 0.000499374,
+        "worker": 0
+      },
+      {
+        "count": 4,
+        "first": 44,
+        "wall_seconds": 0.000383152,
+        "worker": 0
+      },
+      {
+        "count": 4,
+        "first": 64,
+        "wall_seconds": 0.000378154,
+        "worker": 0
+      },
+      {
+        "count": 4,
+        "first": 0,
+        "wall_seconds": 0.000487887,
+        "worker": 1
+      },
+      {
+        "count": 4,
+        "first": 36,
+        "wall_seconds": 0.000388538,
+        "worker": 1
+      },
+      {
+        "count": 4,
+        "first": 60,
+        "wall_seconds": 0.00028199,
+        "worker": 1
+      },
+      {
+        "count": 4,
+        "first": 16,
+        "wall_seconds": 0.000480918,
+        "worker": 2
+      },
+      {
+        "count": 4,
+        "first": 32,
+        "wall_seconds": 0.000403414,
+        "worker": 2
+      },
+      {
+        "count": 4,
+        "first": 68,
+        "wall_seconds": 0.000363295,
+        "worker": 2
+      },
+      {
+        "count": 4,
+        "first": 12,
+        "wall_seconds": 0.000489343,
+        "worker": 3
+      },
+      {
+        "count": 4,
+        "first": 40,
+        "wall_seconds": 0.000327488,
+        "worker": 3
+      },
+      {
+        "count": 4,
+        "first": 48,
+        "wall_seconds": 0.000385354,
+        "worker": 3
+      },
+      {
+        "count": 4,
+        "first": 4,
+        "wall_seconds": 0.00048496,
+        "worker": 4
+      },
+      {
+        "count": 4,
+        "first": 28,
+        "wall_seconds": 0.000464733,
+        "worker": 4
+      },
+      {
+        "count": 3,
+        "first": 72,
+        "wall_seconds": 0.000295918,
+        "worker": 4
+      },
+      {
+        "count": 4,
+        "first": 24,
+        "wall_seconds": 0.000392157,
+        "worker": 6
+      },
+      {
+        "count": 4,
+        "first": 52,
+        "wall_seconds": 0.000332969,
+        "worker": 6
+      },
+      {
+        "count": 4,
+        "first": 20,
+        "wall_seconds": 0.000417356,
+        "worker": 7
+      },
+      {
+        "count": 4,
+        "first": 56,
+        "wall_seconds": 0.00029798,
+        "worker": 7
+      }
+    ],
+    "round": 1
+  }
+]

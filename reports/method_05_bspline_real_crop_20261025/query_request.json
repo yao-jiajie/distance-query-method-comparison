@@ -1,0 +1,6 @@
+{
+  "output_directory": "/home/yjj/distance-query-method-comparison/reports/method_05_bspline_real_crop_20261025",
+  "field_metadata": "/home/yjj/distance-query-method-comparison/reports/method_05_bspline_real_crop_20261025/field.json",
+  "query_points_binary": "/home/yjj/distance-query-method-comparison/reports/method_05_bspline_real_crop_20261025/points.float64.bin",
+  "threads": 8
+}

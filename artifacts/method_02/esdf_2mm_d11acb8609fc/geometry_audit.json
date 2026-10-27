@@ -1,0 +1,1739 @@
+{
+  "parts": [
+    {
+      "id": "2085301452401545216/base_link/collision_0/convex_0",
+      "vertices": 173,
+      "triangles": 342,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2085301452401545216/base_link/collision_0/convex_1",
+      "vertices": 268,
+      "triangles": 532,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2085301452401545216/base_link/collision_0/convex_2",
+      "vertices": 159,
+      "triangles": 314,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2085301452401545216/base_link/collision_0/convex_3",
+      "vertices": 287,
+      "triangles": 570,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_0",
+      "vertices": 36,
+      "triangles": 68,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_1",
+      "vertices": 72,
+      "triangles": 140,
+      "hull_max_vertex_residual_m": 4.440892098500626e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_100",
+      "vertices": 54,
+      "triangles": 104,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_102",
+      "vertices": 22,
+      "triangles": 40,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_103",
+      "vertices": 23,
+      "triangles": 42,
+      "hull_max_vertex_residual_m": 2.7755575615628914e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_104",
+      "vertices": 34,
+      "triangles": 64,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_105",
+      "vertices": 44,
+      "triangles": 84,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_106",
+      "vertices": 54,
+      "triangles": 104,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_107",
+      "vertices": 30,
+      "triangles": 56,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_108",
+      "vertices": 105,
+      "triangles": 206,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_109",
+      "vertices": 34,
+      "triangles": 64,
+      "hull_max_vertex_residual_m": 2.7755575615628914e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_11",
+      "vertices": 66,
+      "triangles": 128,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_110",
+      "vertices": 44,
+      "triangles": 84,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_111",
+      "vertices": 42,
+      "triangles": 80,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_112",
+      "vertices": 55,
+      "triangles": 106,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_113",
+      "vertices": 47,
+      "triangles": 90,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_114",
+      "vertices": 48,
+      "triangles": 92,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_115",
+      "vertices": 56,
+      "triangles": 108,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_116",
+      "vertices": 62,
+      "triangles": 120,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_118",
+      "vertices": 115,
+      "triangles": 226,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_119",
+      "vertices": 11,
+      "triangles": 18,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_12",
+      "vertices": 15,
+      "triangles": 26,
+      "hull_max_vertex_residual_m": 2.7755575615628914e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_120",
+      "vertices": 35,
+      "triangles": 66,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_121",
+      "vertices": 42,
+      "triangles": 80,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_122",
+      "vertices": 72,
+      "triangles": 140,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_123",
+      "vertices": 10,
+      "triangles": 16,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_124",
+      "vertices": 36,
+      "triangles": 68,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_125",
+      "vertices": 18,
+      "triangles": 32,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_126",
+      "vertices": 66,
+      "triangles": 128,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_127",
+      "vertices": 46,
+      "triangles": 88,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_13",
+      "vertices": 89,
+      "triangles": 174,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_14",
+      "vertices": 46,
+      "triangles": 88,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_16",
+      "vertices": 18,
+      "triangles": 32,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_18",
+      "vertices": 46,
+      "triangles": 88,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_2",
+      "vertices": 51,
+      "triangles": 98,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_20",
+      "vertices": 60,
+      "triangles": 116,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_22",
+      "vertices": 133,
+      "triangles": 262,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_23",
+      "vertices": 87,
+      "triangles": 170,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_25",
+      "vertices": 43,
+      "triangles": 82,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_28",
+      "vertices": 54,
+      "triangles": 104,
+      "hull_max_vertex_residual_m": 4.440892098500626e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_29",
+      "vertices": 27,
+      "triangles": 50,
+      "hull_max_vertex_residual_m": 1.3877787807814457e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_30",
+      "vertices": 52,
+      "triangles": 100,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_32",
+      "vertices": 46,
+      "triangles": 88,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_34",
+      "vertices": 32,
+      "triangles": 60,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_35",
+      "vertices": 32,
+      "triangles": 60,
+      "hull_max_vertex_residual_m": 2.7755575615628914e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_36",
+      "vertices": 20,
+      "triangles": 36,
+      "hull_max_vertex_residual_m": 1.3877787807814457e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_39",
+      "vertices": 37,
+      "triangles": 70,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_4",
+      "vertices": 70,
+      "triangles": 136,
+      "hull_max_vertex_residual_m": 4.440892098500626e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_40",
+      "vertices": 42,
+      "triangles": 80,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_41",
+      "vertices": 70,
+      "triangles": 136,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_42",
+      "vertices": 33,
+      "triangles": 62,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_43",
+      "vertices": 72,
+      "triangles": 140,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_44",
+      "vertices": 38,
+      "triangles": 72,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_45",
+      "vertices": 22,
+      "triangles": 40,
+      "hull_max_vertex_residual_m": 1.3877787807814457e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_46",
+      "vertices": 84,
+      "triangles": 164,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_47",
+      "vertices": 62,
+      "triangles": 120,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_48",
+      "vertices": 28,
+      "triangles": 52,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_5",
+      "vertices": 52,
+      "triangles": 100,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_50",
+      "vertices": 49,
+      "triangles": 94,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_51",
+      "vertices": 45,
+      "triangles": 86,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_52",
+      "vertices": 25,
+      "triangles": 46,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_53",
+      "vertices": 30,
+      "triangles": 56,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_54",
+      "vertices": 41,
+      "triangles": 78,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_55",
+      "vertices": 21,
+      "triangles": 38,
+      "hull_max_vertex_residual_m": 2.7755575615628914e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_56",
+      "vertices": 67,
+      "triangles": 130,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_57",
+      "vertices": 56,
+      "triangles": 108,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_58",
+      "vertices": 70,
+      "triangles": 136,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_59",
+      "vertices": 97,
+      "triangles": 190,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_6",
+      "vertices": 53,
+      "triangles": 102,
+      "hull_max_vertex_residual_m": 4.440892098500626e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_60",
+      "vertices": 111,
+      "triangles": 218,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_61",
+      "vertices": 51,
+      "triangles": 98,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_62",
+      "vertices": 71,
+      "triangles": 138,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_63",
+      "vertices": 53,
+      "triangles": 102,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_64",
+      "vertices": 23,
+      "triangles": 42,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_65",
+      "vertices": 58,
+      "triangles": 112,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_66",
+      "vertices": 41,
+      "triangles": 78,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_67",
+      "vertices": 32,
+      "triangles": 60,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_68",
+      "vertices": 41,
+      "triangles": 78,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_69",
+      "vertices": 26,
+      "triangles": 48,
+      "hull_max_vertex_residual_m": 1.3877787807814457e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_7",
+      "vertices": 72,
+      "triangles": 140,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_70",
+      "vertices": 62,
+      "triangles": 120,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_71",
+      "vertices": 80,
+      "triangles": 156,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_72",
+      "vertices": 17,
+      "triangles": 30,
+      "hull_max_vertex_residual_m": 2.7755575615628914e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_73",
+      "vertices": 107,
+      "triangles": 210,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_74",
+      "vertices": 57,
+      "triangles": 110,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_75",
+      "vertices": 59,
+      "triangles": 114,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_78",
+      "vertices": 11,
+      "triangles": 18,
+      "hull_max_vertex_residual_m": 0.0
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_79",
+      "vertices": 81,
+      "triangles": 158,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_8",
+      "vertices": 73,
+      "triangles": 142,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_80",
+      "vertices": 53,
+      "triangles": 102,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_81",
+      "vertices": 72,
+      "triangles": 140,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_82",
+      "vertices": 42,
+      "triangles": 80,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_83",
+      "vertices": 52,
+      "triangles": 100,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_84",
+      "vertices": 33,
+      "triangles": 62,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_86",
+      "vertices": 28,
+      "triangles": 52,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_87",
+      "vertices": 92,
+      "triangles": 180,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_88",
+      "vertices": 30,
+      "triangles": 56,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_89",
+      "vertices": 19,
+      "triangles": 34,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_9",
+      "vertices": 17,
+      "triangles": 30,
+      "hull_max_vertex_residual_m": 2.7755575615628914e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_90",
+      "vertices": 25,
+      "triangles": 46,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_93",
+      "vertices": 25,
+      "triangles": 46,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_95",
+      "vertices": 15,
+      "triangles": 26,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_96",
+      "vertices": 17,
+      "triangles": 30,
+      "hull_max_vertex_residual_m": 1.3877787807814457e-17
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_97",
+      "vertices": 66,
+      "triangles": 128,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_98",
+      "vertices": 38,
+      "triangles": 72,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2088218426890784768/base_link/collision_0/convex_99",
+      "vertices": 80,
+      "triangles": 156,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_0",
+      "vertices": 36,
+      "triangles": 68,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_1",
+      "vertices": 36,
+      "triangles": 68,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_10",
+      "vertices": 67,
+      "triangles": 130,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_11",
+      "vertices": 18,
+      "triangles": 32,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_2",
+      "vertices": 36,
+      "triangles": 68,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_3",
+      "vertices": 36,
+      "triangles": 68,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_4",
+      "vertices": 248,
+      "triangles": 492,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_5",
+      "vertices": 76,
+      "triangles": 148,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_6",
+      "vertices": 100,
+      "triangles": 196,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_7",
+      "vertices": 160,
+      "triangles": 316,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_8",
+      "vertices": 172,
+      "triangles": 340,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2091346642614620160/base_link/collision_0/convex_9",
+      "vertices": 177,
+      "triangles": 350,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2093273409940099072/base_link/collision_0/convex_0",
+      "vertices": 482,
+      "triangles": 960,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_0",
+      "vertices": 63,
+      "triangles": 122,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_1",
+      "vertices": 118,
+      "triangles": 232,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_10",
+      "vertices": 102,
+      "triangles": 200,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_11",
+      "vertices": 134,
+      "triangles": 264,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_12",
+      "vertices": 51,
+      "triangles": 98,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_13",
+      "vertices": 79,
+      "triangles": 154,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_14",
+      "vertices": 425,
+      "triangles": 846,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_15",
+      "vertices": 149,
+      "triangles": 294,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_16",
+      "vertices": 133,
+      "triangles": 262,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_17",
+      "vertices": 55,
+      "triangles": 106,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_18",
+      "vertices": 28,
+      "triangles": 52,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_19",
+      "vertices": 93,
+      "triangles": 182,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_2",
+      "vertices": 51,
+      "triangles": 98,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_20",
+      "vertices": 68,
+      "triangles": 132,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_21",
+      "vertices": 99,
+      "triangles": 194,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_22",
+      "vertices": 115,
+      "triangles": 226,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_23",
+      "vertices": 33,
+      "triangles": 62,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_24",
+      "vertices": 64,
+      "triangles": 124,
+      "hull_max_vertex_residual_m": 1.6653345369377348e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_25",
+      "vertices": 100,
+      "triangles": 196,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_26",
+      "vertices": 58,
+      "triangles": 112,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_27",
+      "vertices": 91,
+      "triangles": 178,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_28",
+      "vertices": 100,
+      "triangles": 196,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_29",
+      "vertices": 55,
+      "triangles": 106,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_3",
+      "vertices": 78,
+      "triangles": 152,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_30",
+      "vertices": 37,
+      "triangles": 70,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_31",
+      "vertices": 108,
+      "triangles": 212,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_32",
+      "vertices": 73,
+      "triangles": 142,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_33",
+      "vertices": 127,
+      "triangles": 250,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_34",
+      "vertices": 35,
+      "triangles": 66,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_35",
+      "vertices": 37,
+      "triangles": 70,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_36",
+      "vertices": 90,
+      "triangles": 176,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_37",
+      "vertices": 77,
+      "triangles": 150,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_38",
+      "vertices": 62,
+      "triangles": 120,
+      "hull_max_vertex_residual_m": 1.3877787807814457e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_39",
+      "vertices": 66,
+      "triangles": 128,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_4",
+      "vertices": 41,
+      "triangles": 78,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_40",
+      "vertices": 117,
+      "triangles": 230,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_41",
+      "vertices": 51,
+      "triangles": 98,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_42",
+      "vertices": 73,
+      "triangles": 142,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_43",
+      "vertices": 83,
+      "triangles": 162,
+      "hull_max_vertex_residual_m": 2.7755575615628914e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_44",
+      "vertices": 55,
+      "triangles": 106,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_45",
+      "vertices": 71,
+      "triangles": 138,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_46",
+      "vertices": 48,
+      "triangles": 92,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_47",
+      "vertices": 31,
+      "triangles": 58,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_48",
+      "vertices": 38,
+      "triangles": 72,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_49",
+      "vertices": 64,
+      "triangles": 124,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_5",
+      "vertices": 51,
+      "triangles": 98,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_50",
+      "vertices": 18,
+      "triangles": 32,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_51",
+      "vertices": 43,
+      "triangles": 82,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_52",
+      "vertices": 101,
+      "triangles": 198,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_53",
+      "vertices": 54,
+      "triangles": 104,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_54",
+      "vertices": 42,
+      "triangles": 80,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_55",
+      "vertices": 61,
+      "triangles": 118,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_56",
+      "vertices": 28,
+      "triangles": 52,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_57",
+      "vertices": 23,
+      "triangles": 42,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_58",
+      "vertices": 63,
+      "triangles": 122,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_59",
+      "vertices": 25,
+      "triangles": 46,
+      "hull_max_vertex_residual_m": 6.938893903907228e-18
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_6",
+      "vertices": 90,
+      "triangles": 176,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_60",
+      "vertices": 45,
+      "triangles": 86,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_61",
+      "vertices": 93,
+      "triangles": 182,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_62",
+      "vertices": 91,
+      "triangles": 178,
+      "hull_max_vertex_residual_m": 1.6653345369377348e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_63",
+      "vertices": 38,
+      "triangles": 72,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_7",
+      "vertices": 33,
+      "triangles": 62,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_8",
+      "vertices": 36,
+      "triangles": 68,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/Link08/collision_0/convex_9",
+      "vertices": 84,
+      "triangles": 164,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_0",
+      "vertices": 53,
+      "triangles": 102,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_1",
+      "vertices": 107,
+      "triangles": 210,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_10",
+      "vertices": 140,
+      "triangles": 276,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_11",
+      "vertices": 227,
+      "triangles": 450,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_12",
+      "vertices": 77,
+      "triangles": 150,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_13",
+      "vertices": 126,
+      "triangles": 248,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_14",
+      "vertices": 46,
+      "triangles": 88,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_15",
+      "vertices": 101,
+      "triangles": 198,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_16",
+      "vertices": 113,
+      "triangles": 222,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_17",
+      "vertices": 42,
+      "triangles": 80,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_18",
+      "vertices": 46,
+      "triangles": 88,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_19",
+      "vertices": 140,
+      "triangles": 276,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_2",
+      "vertices": 99,
+      "triangles": 194,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_20",
+      "vertices": 63,
+      "triangles": 122,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_21",
+      "vertices": 76,
+      "triangles": 148,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_22",
+      "vertices": 150,
+      "triangles": 296,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_23",
+      "vertices": 93,
+      "triangles": 182,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_24",
+      "vertices": 77,
+      "triangles": 150,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_25",
+      "vertices": 93,
+      "triangles": 182,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_26",
+      "vertices": 107,
+      "triangles": 210,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_27",
+      "vertices": 187,
+      "triangles": 370,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_28",
+      "vertices": 81,
+      "triangles": 158,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_29",
+      "vertices": 30,
+      "triangles": 56,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_3",
+      "vertices": 149,
+      "triangles": 294,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_30",
+      "vertices": 91,
+      "triangles": 178,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_31",
+      "vertices": 71,
+      "triangles": 138,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_32",
+      "vertices": 82,
+      "triangles": 160,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_33",
+      "vertices": 48,
+      "triangles": 92,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_34",
+      "vertices": 214,
+      "triangles": 424,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_35",
+      "vertices": 129,
+      "triangles": 254,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_36",
+      "vertices": 72,
+      "triangles": 140,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_37",
+      "vertices": 34,
+      "triangles": 64,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_38",
+      "vertices": 54,
+      "triangles": 104,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_39",
+      "vertices": 33,
+      "triangles": 62,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_4",
+      "vertices": 28,
+      "triangles": 52,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_40",
+      "vertices": 59,
+      "triangles": 114,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_41",
+      "vertices": 74,
+      "triangles": 144,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_42",
+      "vertices": 23,
+      "triangles": 42,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_43",
+      "vertices": 83,
+      "triangles": 162,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_44",
+      "vertices": 69,
+      "triangles": 134,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_45",
+      "vertices": 60,
+      "triangles": 116,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_46",
+      "vertices": 89,
+      "triangles": 174,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_47",
+      "vertices": 30,
+      "triangles": 56,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_48",
+      "vertices": 32,
+      "triangles": 60,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_49",
+      "vertices": 46,
+      "triangles": 88,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_5",
+      "vertices": 68,
+      "triangles": 132,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_50",
+      "vertices": 21,
+      "triangles": 38,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_51",
+      "vertices": 30,
+      "triangles": 56,
+      "hull_max_vertex_residual_m": 2.7755575615628914e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_52",
+      "vertices": 30,
+      "triangles": 56,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_53",
+      "vertices": 78,
+      "triangles": 152,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_54",
+      "vertices": 56,
+      "triangles": 108,
+      "hull_max_vertex_residual_m": 1.6653345369377348e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_55",
+      "vertices": 44,
+      "triangles": 84,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_56",
+      "vertices": 41,
+      "triangles": 78,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_57",
+      "vertices": 55,
+      "triangles": 106,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_58",
+      "vertices": 40,
+      "triangles": 76,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_59",
+      "vertices": 25,
+      "triangles": 46,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_6",
+      "vertices": 74,
+      "triangles": 144,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_60",
+      "vertices": 60,
+      "triangles": 116,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_61",
+      "vertices": 60,
+      "triangles": 116,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_62",
+      "vertices": 63,
+      "triangles": 122,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_63",
+      "vertices": 64,
+      "triangles": 124,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_7",
+      "vertices": 120,
+      "triangles": 236,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_8",
+      "vertices": 47,
+      "triangles": 90,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2100856782225149952/base_link/collision_0/convex_9",
+      "vertices": 114,
+      "triangles": 224,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_0",
+      "vertices": 78,
+      "triangles": 152,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_11",
+      "vertices": 18,
+      "triangles": 32,
+      "hull_max_vertex_residual_m": 4.440892098500626e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_12",
+      "vertices": 7,
+      "triangles": 10,
+      "hull_max_vertex_residual_m": 6.938893903907228e-18
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_14",
+      "vertices": 71,
+      "triangles": 138,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_15",
+      "vertices": 63,
+      "triangles": 122,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_19",
+      "vertices": 62,
+      "triangles": 120,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_2",
+      "vertices": 36,
+      "triangles": 68,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_20",
+      "vertices": 75,
+      "triangles": 146,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_21",
+      "vertices": 54,
+      "triangles": 104,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_23",
+      "vertices": 43,
+      "triangles": 82,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_24",
+      "vertices": 47,
+      "triangles": 90,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_26",
+      "vertices": 66,
+      "triangles": 128,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_28",
+      "vertices": 33,
+      "triangles": 62,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_3",
+      "vertices": 54,
+      "triangles": 104,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_32",
+      "vertices": 18,
+      "triangles": 32,
+      "hull_max_vertex_residual_m": 5.551115123125783e-17
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_35",
+      "vertices": 26,
+      "triangles": 48,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_41",
+      "vertices": 39,
+      "triangles": 74,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_42",
+      "vertices": 43,
+      "triangles": 82,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_43",
+      "vertices": 36,
+      "triangles": 68,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_46",
+      "vertices": 18,
+      "triangles": 32,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_5",
+      "vertices": 52,
+      "triangles": 100,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_51",
+      "vertices": 35,
+      "triangles": 66,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_52",
+      "vertices": 53,
+      "triangles": 102,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_54",
+      "vertices": 37,
+      "triangles": 70,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_55",
+      "vertices": 107,
+      "triangles": 210,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_56",
+      "vertices": 28,
+      "triangles": 52,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_60",
+      "vertices": 59,
+      "triangles": 114,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_63",
+      "vertices": 65,
+      "triangles": 126,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_7",
+      "vertices": 69,
+      "triangles": 134,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_8",
+      "vertices": 72,
+      "triangles": 140,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108104619107291136/base_link/collision_0/convex_9",
+      "vertices": 53,
+      "triangles": 102,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108105154648608768/base_link/collision_0/convex_1",
+      "vertices": 40,
+      "triangles": 76,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108105154648608768/base_link/collision_0/convex_12",
+      "vertices": 12,
+      "triangles": 20,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    },
+    {
+      "id": "2108105154648608768/base_link/collision_0/convex_14",
+      "vertices": 33,
+      "triangles": 62,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108105154648608768/base_link/collision_0/convex_2",
+      "vertices": 41,
+      "triangles": 78,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108105154648608768/base_link/collision_0/convex_7",
+      "vertices": 35,
+      "triangles": 66,
+      "hull_max_vertex_residual_m": 2.220446049250313e-16
+    },
+    {
+      "id": "2108105154648608768/base_link/collision_0/convex_9",
+      "vertices": 13,
+      "triangles": 22,
+      "hull_max_vertex_residual_m": 1.1102230246251565e-16
+    }
+  ],
+  "algorithm_validation": {
+    "probes": 1664,
+    "max_abs_error_m": 1.7959507880860315e-08,
+    "sign_disagreements_beyond_1e_8": 0,
+    "reference": "min of per-convex libigl unsigned triangle distance with winding-number sign",
+    "scope": "seeded points, per-piece interior and surface +/-1um probes; not all field nodes"
+  }
+}

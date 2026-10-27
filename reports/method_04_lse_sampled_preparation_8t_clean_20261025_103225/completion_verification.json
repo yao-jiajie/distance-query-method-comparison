@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "verified_at": "2026-10-25T19:44:26.321355+08:00",
+  "started_at": "2026-10-25T10:32:25.393588+08:00",
+  "finished_at_derived_from_runner_elapsed": "2026-10-25T11:37:55.418964+08:00",
+  "timing": {
+    "mesh_to_occupancy_reused_seconds": 0.0,
+    "grid_preflight_seconds": 0.002673405,
+    "source_loading_seconds": 2.70117426,
+    "grid_sampling_seconds": 3922.914272602,
+    "publication_seconds": 3.346244364998711,
+    "other_preparation_overhead_seconds": 0.5981715110006007,
+    "total_preparation_seconds": 3929.5625361429993,
+    "runner_total_seconds": 3930.025376023994
+  },
+  "field_path": "/home/yjj/distance-query-method-comparison/artifacts/method_04/lse_sampled_2mm_71bc403cc632/field.json",
+  "field_metadata_sha256": "a6bb14f5dccef6547a27c537be15c7617e0cbdd44250c33b7792da0653459e03",
+  "grid_data_sha256": "ec8d4bd0ce71ef6c65f16bda0a8c9066ab3ec98800d2277ec99d2b1c3568dd23",
+  "grid_nodes": 199326072,
+  "grid_bytes": 797304288,
+  "resolution_m": 0.0020000000949949026,
+  "peak_sampled_rss_bytes": 1563557888,
+  "peak_sampled_rss_gib": 1.4561767578125,
+  "hash_and_full_scope_checks_pass": true,
+  "all_nodes_written": true,
+  "no_partial_file": true,
+  "native_returncode": 0,
+  "old_costs_carried_forward": false,
+  "trajectory_query_started": false,
+  "error_validation_performed": false
+}

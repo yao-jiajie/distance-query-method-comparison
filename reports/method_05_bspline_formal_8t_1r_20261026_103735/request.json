@@ -1,0 +1,42 @@
+{
+  "output_directory": "/home/yjj/distance-query-method-comparison/reports/method_05_bspline_formal_8t_1r_20261026_103735",
+  "state_count": 963979,
+  "states_binary": "/home/yjj/distance-query-method-comparison/reports/method_01b_spheres_fcl_formal_8t_1r_20261023_204607/states.float64.bin",
+  "baseline_state_indices": [],
+  "baseline_request": "/home/yjj/distance-query-method-comparison/reports/method_01b_spheres_fcl_formal_8t_1r_20261023_204607/request.json",
+  "model_json": "/home/yjj/distance-query-method-comparison/artifacts/method_04/lse_2mm_50b0bea6367f/model.json",
+  "field_metadata": "/home/yjj/distance-query-method-comparison/artifacts/method_05/bspline_2mm_cap200mm_e9932ccebbe7/field.json",
+  "threads": 8,
+  "repeats": 1,
+  "batch_size": 4096,
+  "query_acceleration": true,
+  "coarse_mode": "simd",
+  "selection_mode": "compact",
+  "verified_bounds_certificate": {
+    "format": "method05_actual_control_bounds_v1",
+    "data_sha256": "1a84810ad28d36fc235b5d0ce41c922df693c6d23dc0393137eb966b8c654966",
+    "controls_scanned": 202464000,
+    "threads": 8,
+    "adjacent_difference_m": [
+      0.002000000000000002,
+      0.002000000000000002,
+      0.002000000000000002
+    ],
+    "coefficient_min_m": -0.0017320708075688775,
+    "coefficient_max_m": 0.2,
+    "support_deviation_m": 0.003250000000000004,
+    "arithmetic_guard_m": 1.0000000000000002e-08,
+    "preparation_seconds": 1.378953507,
+    "field_metadata_sha256": "362cf2b61bbd6e977e07bc0b9c761810c09fb2623e9e9f9d0d77b52c47e9f004",
+    "producer_report": "reports/method_05_bspline_pipeline_scan_8t_1r_20261026",
+    "native_executable_sha256": "90bea581803e4dc0cb69d51d7f271e287c926713ec6fae07e41df41cb0a242c6"
+  },
+  "bounds_cache_status": "verified",
+  "field_metadata_sha256": "362cf2b61bbd6e977e07bc0b9c761810c09fb2623e9e9f9d0d77b52c47e9f004",
+  "environment_margin_m": 0.012,
+  "self_margin_m": 0.001,
+  "source_occupancy_reused": true,
+  "field_build_seconds_this_run": 0,
+  "whole_dataset_evaluation": true,
+  "state_selection": "All original saved states in order, fixed environment unchanged"
+}

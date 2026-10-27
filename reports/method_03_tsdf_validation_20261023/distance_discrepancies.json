@@ -1,0 +1,55 @@
+{
+  "first_100_cases": [
+    {
+      "baseline_state_index": 64283,
+      "reference": "method01b",
+      "environment_abs_error_m": 0.002912541650127859,
+      "reference_environment_m": 0.03867259415228316,
+      "tsdf_environment_m": 0.035760052502155304
+    },
+    {
+      "baseline_state_index": 115180,
+      "reference": "method01b",
+      "environment_abs_error_m": 0.004192273994452451,
+      "reference_environment_m": 0.0071316938153571825,
+      "tsdf_environment_m": 0.0029394198209047318
+    },
+    {
+      "baseline_state_index": 123682,
+      "reference": "method01b",
+      "environment_abs_error_m": 0.0022508533125566166,
+      "reference_environment_m": 0.023227581140940062,
+      "tsdf_environment_m": 0.020976727828383446
+    },
+    {
+      "baseline_state_index": 142441,
+      "reference": "method01b",
+      "environment_abs_error_m": 0.003955870271012157,
+      "reference_environment_m": 0.023188724518105358,
+      "tsdf_environment_m": 0.0192328542470932
+    },
+    {
+      "baseline_state_index": 238757,
+      "reference": "method01b",
+      "environment_abs_error_m": 0.004324374316290614,
+      "reference_environment_m": 0.02206391241963267,
+      "tsdf_environment_m": 0.017739538103342056
+    },
+    {
+      "baseline_state_index": 307057,
+      "reference": "method01b",
+      "environment_abs_error_m": 0.0023676448368159797,
+      "reference_environment_m": 0.1046031706832973,
+      "tsdf_environment_m": 0.10223552584648132
+    },
+    {
+      "baseline_state_index": 648496,
+      "reference": "method01b",
+      "environment_abs_error_m": 0.0024987277775987277,
+      "reference_environment_m": 0.05392472122013413,
+      "tsdf_environment_m": 0.0514259934425354
+    }
+  ],
+  "all_cases_csv": "distance_discrepancies.csv",
+  "scope": "Differences from saved references; not proof of which side is correct"
+}

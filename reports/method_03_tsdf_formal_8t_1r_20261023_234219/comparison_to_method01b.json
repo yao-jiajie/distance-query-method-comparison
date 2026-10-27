@@ -1,0 +1,17 @@
+{
+  "compared_states": 963979,
+  "finite_distance_states": 963979,
+  "environment_max_abs_error_m": 0.004324374316290614,
+  "self_max_abs_error_m": 8.428870321500193e-08,
+  "label_mismatches": 36,
+  "false_safe": 23,
+  "false_unsafe": 13,
+  "unknown": 0,
+  "environment_rows_over_error_budget": 7,
+  "environment_mean_abs_error_m": 7.681224413219412e-06,
+  "environment_rmse_m": 3.4882068306480246e-05,
+  "environment_error_budget_m": 0.002,
+  "self_error_budget_m": 5e-06,
+  "thresholds_relaxed": false,
+  "all_rows_within_error_budget": false
+}

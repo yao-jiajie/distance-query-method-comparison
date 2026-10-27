@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "method_id": "method_01_mora",
+  "backend": "mora_fcl_full_distance_adapter",
+  "scene_config": "scene.json",
+  "sdk_prefix": "/home/yjj/MicroiStream/build-deps/sdk-20261014/usr",
+  "dependency_prefix": "/home/yjj/MicroiStream/build-deps/install",
+  "environment_margin_m": 0.012,
+  "self_margin_m": 0.001,
+  "threads": 8,
+  "batch_size": 4096,
+  "repeats": 1,
+  "profile_stages": true,
+  "robot": {
+    "calibrated_dh": [
+      [
+        0,
+        0,
+        0.33000001311302185,
+        0
+      ],
+      [
+        0.05000000074505806,
+        -1.570796012878418,
+        0,
+        0
+      ],
+      [
+        0.4399999976158142,
+        0,
+        0,
+        -1.570796012878418
+      ],
+      [
+        0.03500000014901161,
+        -1.570796012878418,
+        0,
+        0
+      ],
+      [
+        0,
+        1.570796012878418,
+        0.41999998688697815,
+        0
+      ],
+      [
+        0,
+        -1.570796012878418,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0.07999999821186066,
+        0
+      ]
+    ],
+    "compensation": "Full",
+    "home_internal_rad": [
+      0,
+      -0.171,
+      0.052,
+      0,
+      -0.27,
+      0
+    ],
+    "input_joint_convention": "MORA_internal_rad"
+  },
+  "provenance": {
+    "shua_repository": "ssh://git@gitlab.svfactory.com:22222/chendaoming/shua.git",
+    "shua_commit": "19a85e6a377f04efaf030c0f1d1c469ace170db3",
+    "source_config_sha256": "bd08b562f2022d9beb1bc3137e0404437214e7642eb888d039300dc6f5bc2470",
+    "note": "Only active robot calibrated DH is reused. Fixed environment world transforms stay frozen."
+  },
+  "implementation_id": "method_01b_spheres_fcl",
+  "moving_representation": "spheres",
+  "sphere_model": {
+    "urdf": "../assets/robots/Fanuc_200id_7L_optical_sphere/robot_spheres.urdf",
+    "sha256": "cbb84f913eb8972be5d4762aa071fad5f46182c1fd547e58238c321c2c3a1cb3",
+    "sphere_count": 1064
+  }
+}

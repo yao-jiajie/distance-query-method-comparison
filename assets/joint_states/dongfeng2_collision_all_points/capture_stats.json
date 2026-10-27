@@ -1,0 +1,13 @@
+{
+  "calls": 963979,
+  "missing": 0,
+  "errors": 0,
+  "resets": 1,
+  "native_count": "963979",
+  "dll": "C:\\Users\\Chend\\Documents\\1Microi\\mrmp\\release_3.8.0\\.venv\\lib\\site-packages\\pymora.libs\\MORA-84fa07c2e403abdd5aafeacbad8b6131.dll",
+  "messages": [],
+  "test_result": {
+    "exit_code": 0,
+    "native_count": 963979
+  }
+}

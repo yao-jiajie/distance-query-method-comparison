@@ -1,0 +1,66 @@
+[
+  {
+    "method": "lse",
+    "state_index": 12249,
+    "sphere_id": 26,
+    "radius_m": 0.031937375664711,
+    "formal_value_m": 0.0814286395907402,
+    "formal_proxy_m": 0.049491263926029205
+  },
+  {
+    "method": "lse",
+    "state_index": 115180,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "formal_value_m": 0.01088494248688221,
+    "formal_proxy_m": -0.0010311370715498924
+  },
+  {
+    "method": "lse",
+    "state_index": 387845,
+    "sphere_id": 38,
+    "radius_m": 0.029966630041599274,
+    "formal_value_m": 0.016986241564154625,
+    "formal_proxy_m": -0.012980388477444649
+  },
+  {
+    "method": "lse",
+    "state_index": 748501,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "formal_value_m": -0.03268679603934288,
+    "formal_proxy_m": -0.06427791714668274
+  },
+  {
+    "method": "bspline",
+    "state_index": 12249,
+    "sphere_id": 524,
+    "radius_m": 0.02908605895936489,
+    "formal_value_m": 0.1318472748131554,
+    "formal_proxy_m": 0.1027612158537905
+  },
+  {
+    "method": "bspline",
+    "state_index": 115180,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "formal_value_m": 0.01004090450055912,
+    "formal_proxy_m": -0.0018751750578729822
+  },
+  {
+    "method": "bspline",
+    "state_index": 387845,
+    "sphere_id": 22,
+    "radius_m": 0.031937375664711,
+    "formal_value_m": 0.026634810008798842,
+    "formal_proxy_m": -0.005302565655912157
+  },
+  {
+    "method": "bspline",
+    "state_index": 748501,
+    "sphere_id": 13,
+    "radius_m": 0.03397056460380554,
+    "formal_value_m": -0.003732710807574487,
+    "formal_proxy_m": -0.03770327541138003
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "field_metadata": "artifacts/method_05/bspline_signed_2mm_a329f502cdc6/field.json",
+  "field_metadata_sha256": "3e91136dc40bb97c3cb787644687fe58394a42ab3a5c98389484ca1fd3489e02",
+  "variant": "signed_convex_samples",
+  "preparation_report": "reports/method_05_bspline_signed_preparation_20261027",
+  "query_bounds_certificate": {
+    "path": "artifacts/method_05/query_bounds/3e91136dc40bb97c/34dc2263fa28efc2d658da14d64ef2d0097b19eab5e8e9bb8caf2d1b7751c05f.json",
+    "sha256": "34dc2263fa28efc2d658da14d64ef2d0097b19eab5e8e9bb8caf2d1b7751c05f"
+  }
+}

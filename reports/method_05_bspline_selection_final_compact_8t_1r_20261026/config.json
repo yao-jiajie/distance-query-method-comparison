@@ -1,0 +1,33 @@
+{
+  "method_id": "method_05_bspline",
+  "phase": "static_field_preparation",
+  "source_field": "artifacts/method_04/lse_2mm_50b0bea6367f/field.json",
+  "source_field_sha256": "e3791a68aaa67038a0382290035b69c08c8a82d30c34cc28ab7386ad50e5467e",
+  "sample_domain_metadata": "artifacts/method_03/tsdf_2mm_mu200mm_05785d1e0e19/field.json",
+  "sample_domain_metadata_sha256": "11abfcbc16495a0c350ae814264f847c83ffccf21e0e9f8626d071c1e6b8605b",
+  "baseline_directory": "reports/method_01b_spheres_fcl_formal_8t_1r_20261023_204607",
+  "resolution_m": 0.002,
+  "cap_m": 0.2,
+  "threads": 8,
+  "repeats": 1,
+  "max_query_cache_controls": 131072,
+  "max_workspace_bytes": 1342177280,
+  "max_output_bytes": 2147483648,
+  "worker_rss_limit_bytes": 3221225472,
+  "reserve_available_bytes": 2147483648,
+  "wall_timeout_seconds": 180,
+  "smoke_center_m": [
+    0.0,
+    0.0,
+    0.33
+  ],
+  "smoke_controls_xyz": [
+    32,
+    32,
+    32
+  ],
+  "environment_margin_m": 0.012,
+  "self_margin_m": 0.001,
+  "error_validation_enabled": false,
+  "note": "Default bounded raw function/space-gradient checks; --prepare-only builds the complete frozen query domain with native half-cell controls. Reuses sealed compressed occupancy, no new mesh voxelization. No full-trajectory entry yet. Margins are future state-query policy and are not subtracted by the point API."
+}

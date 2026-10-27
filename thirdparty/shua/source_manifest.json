@@ -1,0 +1,30 @@
+{
+  "repository": "ssh://git@gitlab.svfactory.com:22222/chendaoming/shua.git",
+  "commit": "19a85e6a377f04efaf030c0f1d1c469ace170db3",
+  "scope": "Pinned upstream native core and reference builder; Linux build wrapper maintained separately; source numerics unmodified",
+  "files_sha256": {
+    "src/api/api.cpp": "1650dcbcf398fdb6acbb50c9e982608b70f22823313cf402590d327fa800e7b7",
+    "src/detail/common.hpp": "5e4cf19ec8ece10d636f7fa3914727852278284de575a19d9420400ccda497f6",
+    "src/detail/profile.hpp": "934507578edad76c2bcd783fbba4a881fd1931cded7c68388632a452c8fd5871",
+    "src/esdf/map.cpp": "6cd4ac43498e20ee7c77b4606547df1a21ed139c0b52ad9758dff90dda842245",
+    "src/esdf/map.hpp": "ff6ef32a85466a930effe765d2276837cc313d4e91f6602091549373caa30f99",
+    "src/esdf/sample.hpp": "bb3633b89525a0592200812e79d55ea1a038da4beff4299358e7242783ade38a",
+    "src/execution/context.hpp": "1c0ccbeb62d80426843871a760dce3a7ecde6b15f7fe6c19ec031042d69ea3af",
+    "src/execution/execution.cpp": "228673e6f8d02c56fced4bb68425cf86527f26e7bb0dbd272c4b970a70b5000e",
+    "src/geometry/geometry.cpp": "d87118f7ee93fd4185cb9943cee7aa7ed9d4058c4a1115f71d228ffe9756f96b",
+    "src/geometry/geometry.hpp": "37c51fbbb7b681f8174b5926b64ae46e1bbbc108237bc5b15efe0c1570aed2d6",
+    "src/geometry/scratch.hpp": "a3dd386a86226f896aac83dd668587d23a2b59146cf58686afc76227040a73c1",
+    "src/kinematics/kinematics.cpp": "a4bbe51df6a97605d97feb444dedaad97d76a7ccca8dec0d8b8295247950aa67",
+    "src/kinematics/kinematics.hpp": "5b3daaa176a7953d00ef5ef81e182796c2442411b783ec30ceece998ab835bdb",
+    "src/kinematics/transform.hpp": "bbbd20049b59ab98b0e534a679ca1b517e5b333db3252f3e9e3ecaab3f5a27d8",
+    "src/model/model.cpp": "027dd994fde3d71d786e454e2f467b24823ac0b5d663d5142726ef82a8494ad7",
+    "src/model/model.hpp": "11842f154c2b8df66d2f55d21a026ac1ce524a0297d08112c7c0478d4ae4ab4d",
+    "src/query/query.cpp": "6be06e2b1077bba7d6e0300639127dfe7849cec68b0304385849e5562bb0bb12",
+    "include/shua/core.h": "bab01682dee06dc5598ba9e805fa707db8d6dec88626eb2c52a075e2ab8d3f56",
+    "include/shua/core.hpp": "9be777ae843d5af32df08189ec8c28ffb0525f6736318b865b08c104f0aa9ff8",
+    "UPSTREAM_README.md": "a1f7889dff6ee5929669b5862b844c266c9ca888655150ded745b8aa931f5fc8",
+    "UPSTREAM_CMakeLists.txt": "d287de053fb2d2887229a7e71ca705a0ed4ba6e4b2ae92884603623177e9bce2",
+    "scripts/build_esdf.py": "a4b1e1d47adaf87a078a660feb03da8d0174ba9ae00f264b34f38f90be10857a",
+    "adapters/mora/core.py": "d724499e4737403bfe51b6d95aa9a0e892e0e1e7ac735288984aa4e8e88999a8"
+  }
+}

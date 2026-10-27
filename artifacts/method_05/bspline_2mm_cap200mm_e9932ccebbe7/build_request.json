@@ -1,0 +1,21 @@
+{
+  "output_directory": "/home/yjj/distance-query-method-comparison/artifacts/method_05/bspline_2mm_cap200mm_e9932ccebbe7",
+  "occupancy_directory": "/home/yjj/distance-query-method-comparison/artifacts/method_04/lse_2mm_50b0bea6367f",
+  "resolution_m": 0.002,
+  "cap_m": 0.2,
+  "control_lower": [
+    -90,
+    -515,
+    10
+  ],
+  "control_upper_exclusive": [
+    486,
+    225,
+    485
+  ],
+  "whole_dataset_field": true,
+  "build_profile": false,
+  "threads": 8,
+  "max_workspace_bytes": 1342177280,
+  "max_output_bytes": 2147483648
+}

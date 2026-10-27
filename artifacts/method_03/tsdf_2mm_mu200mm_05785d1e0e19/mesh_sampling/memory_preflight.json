@@ -1,0 +1,10 @@
+{
+  "field_bytes": 797304288,
+  "available_bytes": 7407239168,
+  "max_field_bytes": 4294967296,
+  "reserve_bytes": 2147483648,
+  "builder_workers": 8,
+  "estimated_workspace_per_worker_bytes": 268435456,
+  "fits": true,
+  "policy": "bounded worker count and point chunks; shared mmap output; no automatic resolution changes"
+}

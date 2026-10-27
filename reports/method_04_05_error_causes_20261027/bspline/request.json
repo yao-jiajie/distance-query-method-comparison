@@ -1,0 +1,6 @@
+{
+  "field_metadata": "/home/yjj/distance-query-method-comparison/artifacts/method_05/bspline_2mm_cap200mm_e9932ccebbe7/field.json",
+  "threads": 8,
+  "query_points_binary": "/home/yjj/distance-query-method-comparison/reports/method_04_05_error_causes_20261027/points.float64.bin",
+  "output_directory": "/home/yjj/distance-query-method-comparison/reports/method_04_05_error_causes_20261027/bspline"
+}

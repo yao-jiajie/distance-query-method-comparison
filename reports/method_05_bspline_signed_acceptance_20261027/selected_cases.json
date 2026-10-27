@@ -1,0 +1,2042 @@
+[
+  {
+    "state_index": 0,
+    "reference_environment_m": 0.09983990900804357,
+    "reference_self_m": 0.028673445794844665,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.0998497941311024,
+        "actual_self_m": 0.0286734476685524,
+        "environment_abs_error_m": 9.88512305882816e-06,
+        "self_abs_error_m": 1.8737077341068886e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 22
+      }
+    }
+  },
+  {
+    "state_index": 4920,
+    "reference_environment_m": 0.011988164487478446,
+    "reference_self_m": 0.028462189461216376,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.012013748269281432,
+        "actual_self_m": 0.02846216782927513,
+        "environment_abs_error_m": 2.5583781802986094e-05,
+        "self_abs_error_m": 2.1631941245214836e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 17622,
+    "reference_environment_m": 0.10848758128110933,
+    "reference_self_m": 0.028207369347739215,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.1084876801403045,
+        "actual_self_m": 0.02820734493434429,
+        "environment_abs_error_m": 9.885919516339214e-08,
+        "self_abs_error_m": 2.4413394923705756e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 505
+      }
+    }
+  },
+  {
+    "state_index": 22589,
+    "reference_environment_m": 0.01199720537377955,
+    "reference_self_m": 0.028268634287691073,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.01202244902152956,
+        "actual_self_m": 0.02826865017414093,
+        "environment_abs_error_m": 2.524364775001106e-05,
+        "self_abs_error_m": 1.588644985700549e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 250
+      }
+    }
+  },
+  {
+    "state_index": 35244,
+    "reference_environment_m": 0.10858819378083091,
+    "reference_self_m": 0.025538838812108736,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10858816684821851,
+        "actual_self_m": 0.02553883194923401,
+        "environment_abs_error_m": 2.6932612404162448e-08,
+        "self_abs_error_m": 6.8628747268428825e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 505
+      }
+    }
+  },
+  {
+    "state_index": 36685,
+    "reference_environment_m": 0.011990870783687324,
+    "reference_self_m": 0.02899847369029421,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.01202552206481311,
+        "actual_self_m": 0.02899847738444805,
+        "environment_abs_error_m": 3.465128112578597e-05,
+        "self_abs_error_m": 3.694153840466674e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 253
+      }
+    }
+  },
+  {
+    "state_index": 47228,
+    "reference_environment_m": 0.011975701002597863,
+    "reference_self_m": 0.02846566897763128,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.01200341996333813,
+        "actual_self_m": 0.028465691953897476,
+        "environment_abs_error_m": 2.771896074026635e-05,
+        "self_abs_error_m": 2.297626619518489e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 47611,
+    "reference_environment_m": 0.011996597460671565,
+    "reference_self_m": 0.028438239403447294,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.012019513453483944,
+        "actual_self_m": 0.02843824401497841,
+        "environment_abs_error_m": 2.291599281237927e-05,
+        "self_abs_error_m": 4.6115311153061e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 50999,
+    "reference_environment_m": 0.011998277993974741,
+    "reference_self_m": 0.02875049188278416,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.012023090886960405,
+        "actual_self_m": 0.02875048667192459,
+        "environment_abs_error_m": 2.4812892985663637e-05,
+        "self_abs_error_m": 5.210859570226045e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 255
+      }
+    }
+  },
+  {
+    "state_index": 52212,
+    "reference_environment_m": 0.011984255723319818,
+    "reference_self_m": 0.02843357770411191,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.012004237176119887,
+        "actual_self_m": 0.02843358740210533,
+        "environment_abs_error_m": 1.9981452800068786e-05,
+        "self_abs_error_m": 9.697993422208562e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 52866,
+    "reference_environment_m": -0.006458645495148649,
+    "reference_self_m": 0.027773975039965614,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.006458695823609183,
+        "actual_self_m": 0.027773968875408173,
+        "environment_abs_error_m": 5.03284605336482e-08,
+        "self_abs_error_m": 6.164557440901941e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 251
+      }
+    }
+  },
+  {
+    "state_index": 57128,
+    "reference_environment_m": 0.011996455566465771,
+    "reference_self_m": 0.028465667909801567,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.012024114975143541,
+        "actual_self_m": 0.028465669602155685,
+        "environment_abs_error_m": 2.7659408677769767e-05,
+        "self_abs_error_m": 1.692354117954764e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 64283,
+    "reference_environment_m": 0.03867259415228316,
+    "reference_self_m": 0.028859937288981306,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.03577361761615394,
+        "actual_self_m": 0.02885994128882885,
+        "environment_abs_error_m": 0.002898976536129222,
+        "self_abs_error_m": 3.999847543456614e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 259
+      }
+    }
+  },
+  {
+    "state_index": 70488,
+    "reference_environment_m": 0.05638170646845161,
+    "reference_self_m": 0.02849473014825256,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.056382459904361595,
+        "actual_self_m": 0.028494738042354584,
+        "environment_abs_error_m": 7.534359099878318e-07,
+        "self_abs_error_m": 7.89410202484131e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 257
+      }
+    }
+  },
+  {
+    "state_index": 72595,
+    "reference_environment_m": 0.012422301389520623,
+    "reference_self_m": 0.027580976815805083,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.011602071268727403,
+        "actual_self_m": 0.027580972760915756,
+        "environment_abs_error_m": 0.0008202301207932191,
+        "self_abs_error_m": 4.05488932708753e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 158
+      }
+    }
+  },
+  {
+    "state_index": 88110,
+    "reference_environment_m": 0.03818521469297228,
+    "reference_self_m": 0.02861282751189146,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.03819265115691514,
+        "actual_self_m": 0.028612814843654633,
+        "environment_abs_error_m": 7.436463942862848e-06,
+        "self_abs_error_m": 1.2668236827606538e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 1
+      }
+    }
+  },
+  {
+    "state_index": 105732,
+    "reference_environment_m": 0.10843448186508568,
+    "reference_self_m": 0.028503873976582904,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10843629395135143,
+        "actual_self_m": 0.028503907844424248,
+        "environment_abs_error_m": 1.8120862657483583e-06,
+        "self_abs_error_m": 3.386784134390419e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 505
+      }
+    }
+  },
+  {
+    "state_index": 111881,
+    "reference_environment_m": 0.05747801897555121,
+    "reference_self_m": 0.0281978036207891,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.0563099088060654,
+        "actual_self_m": 0.028197800740599632,
+        "environment_abs_error_m": 0.0011681101694858073,
+        "self_abs_error_m": 2.880189468867922e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 87
+      }
+    }
+  },
+  {
+    "state_index": 115180,
+    "reference_environment_m": 0.0071316938153571825,
+    "reference_self_m": 0.02842599216781947,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.0029781034517690173,
+        "actual_self_m": 0.028425976634025574,
+        "environment_abs_error_m": 0.004153590363588165,
+        "self_abs_error_m": 1.5533793897015702e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 123354,
+    "reference_environment_m": 0.047957824277355,
+    "reference_self_m": 0.02837580764537727,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.04796049071985607,
+        "actual_self_m": 0.028375770896673203,
+        "environment_abs_error_m": 2.6664425010688997e-06,
+        "self_abs_error_m": 3.6748704065892035e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 252
+      }
+    }
+  },
+  {
+    "state_index": 123682,
+    "reference_environment_m": 0.023227581140940062,
+    "reference_self_m": 0.024307571479903596,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.020985351079177372,
+        "actual_self_m": 0.024307582527399063,
+        "environment_abs_error_m": 0.00224223006176269,
+        "self_abs_error_m": 1.1047495467042534e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 243
+      }
+    }
+  },
+  {
+    "state_index": 140976,
+    "reference_environment_m": 0.039421859219890325,
+    "reference_self_m": 0.029048102880207628,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.039430219260674845,
+        "actual_self_m": 0.029048090800642967,
+        "environment_abs_error_m": 8.360040784520517e-06,
+        "self_abs_error_m": 1.2079564661038322e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 259
+      }
+    }
+  },
+  {
+    "state_index": 142441,
+    "reference_environment_m": 0.023188724518105358,
+    "reference_self_m": 0.028421395919216483,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.01924602841076655,
+        "actual_self_m": 0.028421398252248764,
+        "environment_abs_error_m": 0.003942696107338807,
+        "self_abs_error_m": 2.3330322812542548e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 158598,
+    "reference_environment_m": 0.10838696088253062,
+    "reference_self_m": 0.027690386797707287,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10839119814938719,
+        "actual_self_m": 0.027690377086400986,
+        "environment_abs_error_m": 4.237266856568778e-06,
+        "self_abs_error_m": 9.711306300785871e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 524
+      }
+    }
+  },
+  {
+    "state_index": 169322,
+    "reference_environment_m": 0.05756926754513169,
+    "reference_self_m": 0.028190099937058975,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.056336183031376136,
+        "actual_self_m": 0.02819010429084301,
+        "environment_abs_error_m": 0.0012330845137555543,
+        "self_abs_error_m": 4.353784034683006e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 87
+      }
+    }
+  },
+  {
+    "state_index": 176220,
+    "reference_environment_m": 0.09231488012334255,
+    "reference_self_m": 0.01610163848765906,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.09231486773616704,
+        "actual_self_m": 0.016101665794849396,
+        "environment_abs_error_m": 1.2387175507555526e-08,
+        "self_abs_error_m": 2.730719033533502e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 193842,
+    "reference_environment_m": 0.1072771600794712,
+    "reference_self_m": 0.028000643524787025,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10728180658326572,
+        "actual_self_m": 0.028000643476843834,
+        "environment_abs_error_m": 4.646503794517032e-06,
+        "self_abs_error_m": 4.794319108381018e-11,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  },
+  {
+    "state_index": 211464,
+    "reference_environment_m": 0.10741402083768353,
+    "reference_self_m": 0.028078658354123747,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.1074140124541974,
+        "actual_self_m": 0.028078651055693626,
+        "environment_abs_error_m": 8.383486127527817e-09,
+        "self_abs_error_m": 7.29843012067799e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  },
+  {
+    "state_index": 229086,
+    "reference_environment_m": 0.10847859043143804,
+    "reference_self_m": 0.02806044222228877,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.1084787703276146,
+        "actual_self_m": 0.028060447424650192,
+        "environment_abs_error_m": 1.7989617656644086e-07,
+        "self_abs_error_m": 5.202361423595203e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 505
+      }
+    }
+  },
+  {
+    "state_index": 238757,
+    "reference_environment_m": 0.02206391241963267,
+    "reference_self_m": 0.028420363273992957,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.01774842760838167,
+        "actual_self_m": 0.028420377522706985,
+        "environment_abs_error_m": 0.004315484811251002,
+        "self_abs_error_m": 1.42487140281089e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 246708,
+    "reference_environment_m": 0.07627413944567515,
+    "reference_self_m": 0.028216314957921866,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.07628606746272563,
+        "actual_self_m": 0.028216324746608734,
+        "environment_abs_error_m": 1.192801705048041e-05,
+        "self_abs_error_m": 9.788686868017482e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 1151
+      }
+    }
+  },
+  {
+    "state_index": 264330,
+    "reference_environment_m": 0.1090439845909848,
+    "reference_self_m": 0.028064139786097037,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10904872751115663,
+        "actual_self_m": 0.028064144775271416,
+        "environment_abs_error_m": 4.7429201718296454e-06,
+        "self_abs_error_m": 4.9891743791885546e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  },
+  {
+    "state_index": 264331,
+    "reference_environment_m": 0.06448206220314943,
+    "reference_self_m": 0.02752652608109732,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.06445620077064894,
+        "actual_self_m": 0.02752653881907463,
+        "environment_abs_error_m": 2.5861432500495773e-05,
+        "self_abs_error_m": 1.2737977311827464e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 191
+      }
+    }
+  },
+  {
+    "state_index": 280519,
+    "reference_environment_m": 0.06677838896532803,
+    "reference_self_m": 0.028550414542096773,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.0667784675877168,
+        "actual_self_m": 0.02855038270354271,
+        "environment_abs_error_m": 7.862238876610306e-08,
+        "self_abs_error_m": 3.183855406402314e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 256
+      }
+    }
+  },
+  {
+    "state_index": 296708,
+    "reference_environment_m": -0.015107937527479917,
+    "reference_self_m": 0.02738070527191091,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.015007130055348324,
+        "actual_self_m": 0.027380699291825294,
+        "environment_abs_error_m": 0.00010080747213159387,
+        "self_abs_error_m": 5.980085614198938e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 242
+      }
+    }
+  },
+  {
+    "state_index": 299536,
+    "reference_environment_m": 0.012027437715799222,
+    "reference_self_m": 0.027804385007407416,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.011635378452883795,
+        "actual_self_m": 0.02780439704656601,
+        "environment_abs_error_m": 0.00039205926291542743,
+        "self_abs_error_m": 1.203915859365745e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 38
+      }
+    }
+  },
+  {
+    "state_index": 307057,
+    "reference_environment_m": 0.1046031706832973,
+    "reference_self_m": 0.02703946286910948,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10223632124279923,
+        "actual_self_m": 0.02703947201371193,
+        "environment_abs_error_m": 0.0023668494404980728,
+        "self_abs_error_m": 9.14460245027282e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 259
+      }
+    }
+  },
+  {
+    "state_index": 312896,
+    "reference_environment_m": 0.00022922488454065336,
+    "reference_self_m": 0.029086453670543237,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.00024269971957384048,
+        "actual_self_m": 0.029086491093039513,
+        "environment_abs_error_m": 1.3474835033187128e-05,
+        "self_abs_error_m": 3.7422496275418826e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 245
+      }
+    }
+  },
+  {
+    "state_index": 329084,
+    "reference_environment_m": 0.015011255526990588,
+    "reference_self_m": 0.004577316833625673,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.01503148336025965,
+        "actual_self_m": 0.004577333107590675,
+        "environment_abs_error_m": 2.0227833269062523e-05,
+        "self_abs_error_m": 1.6273965001978308e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 237
+      }
+    }
+  },
+  {
+    "state_index": 341344,
+    "reference_environment_m": -0.025590078887845202,
+    "reference_self_m": 0.015528971218615278,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.02452983587666232,
+        "actual_self_m": 0.015528969466686249,
+        "environment_abs_error_m": 0.0010602430111828834,
+        "self_abs_error_m": 1.7519290289313982e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 240
+      }
+    }
+  },
+  {
+    "state_index": 345054,
+    "reference_environment_m": -0.02558374282575865,
+    "reference_self_m": 0.015528971218615305,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.024517546250083688,
+        "actual_self_m": 0.015528954565525055,
+        "environment_abs_error_m": 0.001066196575674961,
+        "self_abs_error_m": 1.665309025053463e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 240
+      }
+    }
+  },
+  {
+    "state_index": 345099,
+    "reference_environment_m": -0.025596285500954084,
+    "reference_self_m": 0.015528971218615208,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.02454184048344241,
+        "actual_self_m": 0.015528984367847443,
+        "environment_abs_error_m": 0.0010544450175116737,
+        "self_abs_error_m": 1.3149232234305197e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 240
+      }
+    }
+  },
+  {
+    "state_index": 345272,
+    "reference_environment_m": -0.022786123837643883,
+    "reference_self_m": 0.013531216934463054,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.022524792233055077,
+        "actual_self_m": 0.013531215488910675,
+        "environment_abs_error_m": 0.00026133160458880617,
+        "self_abs_error_m": 1.4455523791867542e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 244
+      }
+    }
+  },
+  {
+    "state_index": 361190,
+    "reference_environment_m": 0.012205754297384358,
+    "reference_self_m": 0.028389603217475527,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.0122235533014656,
+        "actual_self_m": 0.028389522805809975,
+        "environment_abs_error_m": 1.7799004081242922e-05,
+        "self_abs_error_m": 8.041166555186607e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 250
+      }
+    }
+  },
+  {
+    "state_index": 361461,
+    "reference_environment_m": 0.047803770750777075,
+    "reference_self_m": 0.02794280889698967,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.04781454508157497,
+        "actual_self_m": 0.027942802757024765,
+        "environment_abs_error_m": 1.0774330797894138e-05,
+        "self_abs_error_m": 6.139964904561257e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 251
+      }
+    }
+  },
+  {
+    "state_index": 368015,
+    "reference_environment_m": -0.025504058049542363,
+    "reference_self_m": 0.01543443676547215,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.024462738751636563,
+        "actual_self_m": 0.015434447675943375,
+        "environment_abs_error_m": 0.0010413192979057996,
+        "self_abs_error_m": 1.0910471224395701e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 240
+      }
+    }
+  },
+  {
+    "state_index": 377649,
+    "reference_environment_m": 0.0923432335537484,
+    "reference_self_m": 0.028284884141258217,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.09235148930993985,
+        "actual_self_m": 0.02828487567603588,
+        "environment_abs_error_m": 8.255756191441477e-06,
+        "self_abs_error_m": 8.465222335607425e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 21
+      }
+    }
+  },
+  {
+    "state_index": 380585,
+    "reference_environment_m": -0.025613398583706187,
+    "reference_self_m": 0.015449837446002809,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.024551080232358205,
+        "actual_self_m": 0.015449848026037216,
+        "environment_abs_error_m": 0.0010623183513479816,
+        "self_abs_error_m": 1.0580034407597916e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 384035,
+    "reference_environment_m": -0.02565415360716313,
+    "reference_self_m": 0.015449837446002857,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.02460022420082015,
+        "actual_self_m": 0.015449855476617813,
+        "environment_abs_error_m": 0.0010539294063429822,
+        "self_abs_error_m": 1.8030614955949487e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 384115,
+    "reference_environment_m": -0.025612191538356286,
+    "reference_self_m": 0.01544983744600294,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.024550252664521627,
+        "actual_self_m": 0.015449833124876022,
+        "environment_abs_error_m": 0.0010619388738346593,
+        "self_abs_error_m": 4.321126918088725e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 384158,
+    "reference_environment_m": -0.025609474498623056,
+    "reference_self_m": 0.01546314758870435,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.024567132602035593,
+        "actual_self_m": 0.015463165938854218,
+        "environment_abs_error_m": 0.0010423418965874627,
+        "self_abs_error_m": 1.8350149868368026e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 384204,
+    "reference_environment_m": -0.025609484513269738,
+    "reference_self_m": 0.015463088566157818,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.024567061794040293,
+        "actual_self_m": 0.01546308770775795,
+        "environment_abs_error_m": 0.0010424227192294445,
+        "self_abs_error_m": 8.583998685474103e-10,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 384249,
+    "reference_environment_m": -0.02561502363123885,
+    "reference_self_m": 0.015449837446002836,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.02455219457250509,
+        "actual_self_m": 0.015449844300746918,
+        "environment_abs_error_m": 0.0010628290587337587,
+        "self_abs_error_m": 6.854744081380426e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 393837,
+    "reference_environment_m": 0.04814892272904798,
+    "reference_self_m": 0.028185278625375905,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.048159559042358475,
+        "actual_self_m": 0.02818530611693859,
+        "environment_abs_error_m": 1.063631331049697e-05,
+        "self_abs_error_m": 2.7491562686055016e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 259
+      }
+    }
+  },
+  {
+    "state_index": 410025,
+    "reference_environment_m": 0.048949717263812705,
+    "reference_self_m": 0.028073850407364036,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.04896021462788874,
+        "actual_self_m": 0.02807384543120861,
+        "environment_abs_error_m": 1.0497364076038351e-05,
+        "self_abs_error_m": 4.976155425218121e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 259
+      }
+    }
+  },
+  {
+    "state_index": 426214,
+    "reference_environment_m": -0.004426700628574451,
+    "reference_self_m": 0.027571856345709106,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.004402646945525619,
+        "actual_self_m": 0.02757186070084572,
+        "environment_abs_error_m": 2.405368304883148e-05,
+        "self_abs_error_m": 4.355136612455013e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 32
+      }
+    }
+  },
+  {
+    "state_index": 433130,
+    "reference_environment_m": 0.01200057819912014,
+    "reference_self_m": 0.02948234390839955,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.01199697069448253,
+        "actual_self_m": 0.029482347890734673,
+        "environment_abs_error_m": 3.607504637610434e-06,
+        "self_abs_error_m": 3.982335121388569e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 243
+      }
+    }
+  },
+  {
+    "state_index": 434270,
+    "reference_environment_m": -0.02541673416150605,
+    "reference_self_m": 0.01542615216725603,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.024364797217886106,
+        "actual_self_m": 0.01542612910270691,
+        "environment_abs_error_m": 0.001051936943619946,
+        "self_abs_error_m": 2.30645491212933e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 436297,
+    "reference_environment_m": 0.012000578200062527,
+    "reference_self_m": 0.02948234390839967,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.01199697069448253,
+        "actual_self_m": 0.029482347890734673,
+        "environment_abs_error_m": 3.6075055799972278e-06,
+        "self_abs_error_m": 3.982335003427373e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 243
+      }
+    }
+  },
+  {
+    "state_index": 437013,
+    "reference_environment_m": -0.025441037545396727,
+    "reference_self_m": 0.015426152167255843,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.02438546087789786,
+        "actual_self_m": 0.0154261514544487,
+        "environment_abs_error_m": 0.0010555766674988677,
+        "self_abs_error_m": 7.128071431716787e-10,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 437048,
+    "reference_environment_m": -0.0254165896349608,
+    "reference_self_m": 0.015426152167255871,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.024364673057000096,
+        "actual_self_m": 0.015426158905029297,
+        "environment_abs_error_m": 0.0010519165779607036,
+        "self_abs_error_m": 6.737773425996574e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 437090,
+    "reference_environment_m": -0.025417152051407294,
+    "reference_self_m": 0.015426152167255975,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.024365159301913714,
+        "actual_self_m": 0.015426147729158401,
+        "environment_abs_error_m": 0.00105199274949358,
+        "self_abs_error_m": 4.438097573472577e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 437130,
+    "reference_environment_m": -0.02541720835631008,
+    "reference_self_m": 0.015426152167255933,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.024365209160191054,
+        "actual_self_m": 0.015426144003868103,
+        "environment_abs_error_m": 0.0010519991961190252,
+        "self_abs_error_m": 8.163387830301128e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 437167,
+    "reference_environment_m": -0.025416717203692235,
+    "reference_self_m": 0.015426152167255968,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.02436478336093944,
+        "actual_self_m": 0.015426158905029297,
+        "environment_abs_error_m": 0.001051933842752796,
+        "self_abs_error_m": 6.737773328852059e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 440117,
+    "reference_environment_m": 0.012000827744001087,
+    "reference_self_m": 0.02948234390839949,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.011997238953045958,
+        "actual_self_m": 0.029482340440154076,
+        "environment_abs_error_m": 3.588790955128332e-06,
+        "self_abs_error_m": 3.4682454130852136e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 243
+      }
+    }
+  },
+  {
+    "state_index": 442402,
+    "reference_environment_m": 0.08885711708004072,
+    "reference_self_m": 0.021951753270430058,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.08886358704768545,
+        "actual_self_m": 0.021951738744974136,
+        "environment_abs_error_m": 6.469967644723296e-06,
+        "self_abs_error_m": 1.45254559213992e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 255
+      }
+    }
+  },
+  {
+    "state_index": 443624,
+    "reference_environment_m": 0.012000827747013077,
+    "reference_self_m": 0.029482343908399683,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.011997238953045958,
+        "actual_self_m": 0.029482370242476463,
+        "environment_abs_error_m": 3.588793967118295e-06,
+        "self_abs_error_m": 2.633407678032107e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 243
+      }
+    }
+  },
+  {
+    "state_index": 458590,
+    "reference_environment_m": -0.02148986116750717,
+    "reference_self_m": 0.015909465954992815,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.021489975457895744,
+        "actual_self_m": 0.015909485518932343,
+        "environment_abs_error_m": 1.1429038857327378e-07,
+        "self_abs_error_m": 1.9563939527428298e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 241
+      }
+    }
+  },
+  {
+    "state_index": 467770,
+    "reference_environment_m": 0.04061432674533737,
+    "reference_self_m": 0.027402077241531625,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.03945432091798398,
+        "actual_self_m": 0.02740209363400936,
+        "environment_abs_error_m": 0.0011600058273533859,
+        "self_abs_error_m": 1.6392477736326683e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 665
+      }
+    }
+  },
+  {
+    "state_index": 470604,
+    "reference_environment_m": 0.04050708089216153,
+    "reference_self_m": 0.027402126143982228,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.039330386458147765,
+        "actual_self_m": 0.027402108535170555,
+        "environment_abs_error_m": 0.0011766944340137683,
+        "self_abs_error_m": 1.7608811672675806e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 665
+      }
+    }
+  },
+  {
+    "state_index": 474778,
+    "reference_environment_m": 0.019888347643780405,
+    "reference_self_m": 0.029412408038245498,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.0198883627477058,
+        "actual_self_m": 0.029412424191832542,
+        "environment_abs_error_m": 1.5103925395110185e-08,
+        "self_abs_error_m": 1.6153587044376305e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 303
+      }
+    }
+  },
+  {
+    "state_index": 490967,
+    "reference_environment_m": -0.0038082776257302746,
+    "reference_self_m": 0.01654859724081621,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.003808525491086944,
+        "actual_self_m": 0.016548573970794678,
+        "environment_abs_error_m": 2.4786535666922876e-07,
+        "self_abs_error_m": 2.327002153121316e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 191
+      }
+    }
+  },
+  {
+    "state_index": 507155,
+    "reference_environment_m": 0.10903676049048341,
+    "reference_self_m": 0.028060692069461858,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10904150851930391,
+        "actual_self_m": 0.02806071750819683,
+        "environment_abs_error_m": 4.748028820500405e-06,
+        "self_abs_error_m": 2.5438734972682564e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  },
+  {
+    "state_index": 507156,
+    "reference_environment_m": 0.10816441627687695,
+    "reference_self_m": 0.028131581161735718,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10816924642343953,
+        "actual_self_m": 0.028131604194641113,
+        "environment_abs_error_m": 4.830146562578852e-06,
+        "self_abs_error_m": 2.3032905395459213e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 524
+      }
+    }
+  },
+  {
+    "state_index": 511375,
+    "reference_environment_m": 0.07364358587733488,
+    "reference_self_m": 0.027989697108297504,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.07237235418513602,
+        "actual_self_m": 0.027989689260721207,
+        "environment_abs_error_m": 0.0012712316921988653,
+        "self_abs_error_m": 7.847576297126402e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 8
+      }
+    }
+  },
+  {
+    "state_index": 516465,
+    "reference_environment_m": 0.046049087018747166,
+    "reference_self_m": 0.027935179449376478,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.04484196113522233,
+        "actual_self_m": 0.027935167774558067,
+        "environment_abs_error_m": 0.001207125883524833,
+        "self_abs_error_m": 1.1674818410634114e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 259
+      }
+    }
+  },
+  {
+    "state_index": 519479,
+    "reference_environment_m": 0.10959931615447595,
+    "reference_self_m": 0.02823274393581081,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10960362848379684,
+        "actual_self_m": 0.028232788667082787,
+        "environment_abs_error_m": 4.312329320896313e-06,
+        "self_abs_error_m": 4.473127197812676e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 503
+      }
+    }
+  },
+  {
+    "state_index": 531802,
+    "reference_environment_m": 0.029642278788685607,
+    "reference_self_m": 0.027508850903885974,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.029655895213850203,
+        "actual_self_m": 0.027508877217769623,
+        "environment_abs_error_m": 1.361642516459552e-05,
+        "self_abs_error_m": 2.6313883648432235e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 149
+      }
+    }
+  },
+  {
+    "state_index": 544125,
+    "reference_environment_m": 0.04122458571804362,
+    "reference_self_m": 0.027539515982671313,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.041236628876994454,
+        "actual_self_m": 0.02753954753279686,
+        "environment_abs_error_m": 1.2043158950834909e-05,
+        "self_abs_error_m": 3.1550125546842e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 259
+      }
+    }
+  },
+  {
+    "state_index": 556447,
+    "reference_environment_m": 0.04812591797039579,
+    "reference_self_m": 0.024220020197271805,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.04813651209125341,
+        "actual_self_m": 0.024220004677772522,
+        "environment_abs_error_m": 1.0594120857618239e-05,
+        "self_abs_error_m": 1.5519499282912186e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 254
+      }
+    }
+  },
+  {
+    "state_index": 568770,
+    "reference_environment_m": 0.10961386451747224,
+    "reference_self_m": 0.028034458909707138,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10961821052303905,
+        "actual_self_m": 0.028034476563334465,
+        "environment_abs_error_m": 4.346005566813194e-06,
+        "self_abs_error_m": 1.765362732733533e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 503
+      }
+    }
+  },
+  {
+    "state_index": 581093,
+    "reference_environment_m": 0.026327037388956562,
+    "reference_self_m": 0.027624112686610972,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.026326655911996164,
+        "actual_self_m": 0.027624106034636497,
+        "environment_abs_error_m": 3.814769603989465e-07,
+        "self_abs_error_m": 6.651974474719546e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 259
+      }
+    }
+  },
+  {
+    "state_index": 586639,
+    "reference_environment_m": 0.08608524096311335,
+    "reference_self_m": 0.028020739749624796,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.08457104862488876,
+        "actual_self_m": 0.028020722791552544,
+        "environment_abs_error_m": 0.0015141923382245848,
+        "self_abs_error_m": 1.6958072251993528e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 259
+      }
+    }
+  },
+  {
+    "state_index": 588706,
+    "reference_environment_m": 0.09575757318841173,
+    "reference_self_m": 0.027348537774775757,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.09454393043281542,
+        "actual_self_m": 0.02734852209687233,
+        "environment_abs_error_m": 0.0012136427555963086,
+        "self_abs_error_m": 1.567790342688058e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 593416,
+    "reference_environment_m": 0.05703680379672145,
+    "reference_self_m": 0.027240933485848676,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.05705537356092401,
+        "actual_self_m": 0.027240928262472153,
+        "environment_abs_error_m": 1.8569764202558403e-05,
+        "self_abs_error_m": 5.223376522978107e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 243
+      }
+    }
+  },
+  {
+    "state_index": 605739,
+    "reference_environment_m": 0.06529309236396026,
+    "reference_self_m": 0.024007117692200194,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.06529309567949008,
+        "actual_self_m": 0.024007108062505722,
+        "environment_abs_error_m": 3.3155298229115004e-09,
+        "self_abs_error_m": 9.629694472379491e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 243
+      }
+    }
+  },
+  {
+    "state_index": 618062,
+    "reference_environment_m": 0.10906390390897817,
+    "reference_self_m": 0.02850721395544554,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10906382575490747,
+        "actual_self_m": 0.028507238253951073,
+        "environment_abs_error_m": 7.81540707012196e-08,
+        "self_abs_error_m": 2.429850553403723e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 497
+      }
+    }
+  },
+  {
+    "state_index": 621290,
+    "reference_environment_m": 0.06200409235648137,
+    "reference_self_m": 0.028154602396247938,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.06061834917700555,
+        "actual_self_m": 0.028154604136943817,
+        "environment_abs_error_m": 0.001385743179475818,
+        "self_abs_error_m": 1.7406958791044147e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 630385,
+    "reference_environment_m": 0.05477101829923273,
+    "reference_self_m": 0.024458970228737113,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.054779649656730045,
+        "actual_self_m": 0.024458980187773705,
+        "environment_abs_error_m": 8.63135749731847e-06,
+        "self_abs_error_m": 9.959036591927761e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 254
+      }
+    }
+  },
+  {
+    "state_index": 642708,
+    "reference_environment_m": 0.10811676220864291,
+    "reference_self_m": 0.02812084533067266,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10812160088513664,
+        "actual_self_m": 0.028120853006839752,
+        "environment_abs_error_m": 4.838676493729155e-06,
+        "self_abs_error_m": 7.67616709085317e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 524
+      }
+    }
+  },
+  {
+    "state_index": 648496,
+    "reference_environment_m": 0.05392472122013413,
+    "reference_self_m": 0.021796697756340733,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.05142822404551403,
+        "actual_self_m": 0.021796679124236107,
+        "environment_abs_error_m": 0.0024964971746200965,
+        "self_abs_error_m": 1.8632104626520318e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 655030,
+    "reference_environment_m": 0.10906337540458369,
+    "reference_self_m": 0.028438164456837244,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10906329687459204,
+        "actual_self_m": 0.02843817137181759,
+        "environment_abs_error_m": 7.852999164836838e-08,
+        "self_abs_error_m": 6.9149803452739356e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 497
+      }
+    }
+  },
+  {
+    "state_index": 667353,
+    "reference_environment_m": 0.049367670598612585,
+    "reference_self_m": 0.027906910903983406,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.0493775475693075,
+        "actual_self_m": 0.02790690027177334,
+        "environment_abs_error_m": 9.87697069491228e-06,
+        "self_abs_error_m": 1.0632210067224035e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 259
+      }
+    }
+  },
+  {
+    "state_index": 679676,
+    "reference_environment_m": 0.023906438498069407,
+    "reference_self_m": 0.01375170613611153,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.02392381801569317,
+        "actual_self_m": 0.013751734048128128,
+        "environment_abs_error_m": 1.737951762376122e-05,
+        "self_abs_error_m": 2.7912016597325673e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 250
+      }
+    }
+  },
+  {
+    "state_index": 691999,
+    "reference_environment_m": 0.109038137504588,
+    "reference_self_m": 0.02805959895647664,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10904288440193521,
+        "actual_self_m": 0.02805960737168789,
+        "environment_abs_error_m": 4.746897347210344e-06,
+        "self_abs_error_m": 8.415211250056842e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  },
+  {
+    "state_index": 692000,
+    "reference_environment_m": 0.029097074854255167,
+    "reference_self_m": 0.028646201529127755,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.029097079420282564,
+        "actual_self_m": 0.028646184131503105,
+        "environment_abs_error_m": 4.566027396457617e-09,
+        "self_abs_error_m": 1.739762464994521e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 175
+      }
+    }
+  },
+  {
+    "state_index": 710132,
+    "reference_environment_m": -0.038169014625016186,
+    "reference_self_m": 0.027755213193016215,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.038146040232463825,
+        "actual_self_m": 0.027755221351981163,
+        "environment_abs_error_m": 2.2974392552360667e-05,
+        "self_abs_error_m": 8.158964948101755e-09,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 187
+      }
+    }
+  },
+  {
+    "state_index": 728264,
+    "reference_environment_m": 0.10843259898936793,
+    "reference_self_m": 0.02828158299690738,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10843735773107296,
+        "actual_self_m": 0.02828158810734749,
+        "environment_abs_error_m": 4.758741705038205e-06,
+        "self_abs_error_m": 5.110440109284964e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  },
+  {
+    "state_index": 740278,
+    "reference_environment_m": -0.011173867797162928,
+    "reference_self_m": 0.027931356540177435,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.011132490483182253,
+        "actual_self_m": 0.02793143317103386,
+        "environment_abs_error_m": 4.137731398067522e-05,
+        "self_abs_error_m": 7.66308564242868e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 27
+      }
+    }
+  },
+  {
+    "state_index": 746396,
+    "reference_environment_m": 0.10876413428548343,
+    "reference_self_m": 0.028237225783767993,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10876889130582962,
+        "actual_self_m": 0.028237221762537956,
+        "environment_abs_error_m": 4.7570203461910765e-06,
+        "self_abs_error_m": 4.021230036455048e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  },
+  {
+    "state_index": 763209,
+    "reference_environment_m": -0.019861000310311162,
+    "reference_self_m": 0.027647742477472106,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.019846368544307935,
+        "actual_self_m": 0.027647659182548523,
+        "environment_abs_error_m": 1.4631766003227187e-05,
+        "self_abs_error_m": 8.329492358349899e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 22
+      }
+    }
+  },
+  {
+    "state_index": 764527,
+    "reference_environment_m": 0.1078722800347825,
+    "reference_self_m": 0.027616723144470265,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10787707411777009,
+        "actual_self_m": 0.027616720646619797,
+        "environment_abs_error_m": 4.79408298759143e-06,
+        "self_abs_error_m": 2.497850468130558e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  },
+  {
+    "state_index": 782659,
+    "reference_environment_m": 0.08000842631406464,
+    "reference_self_m": 0.02835460261406645,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.08001447534171062,
+        "actual_self_m": 0.028354614973068237,
+        "environment_abs_error_m": 6.049027645976812e-06,
+        "self_abs_error_m": 1.2359001787254353e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 48
+      }
+    }
+  },
+  {
+    "state_index": 787636,
+    "reference_environment_m": 0.012001332913656805,
+    "reference_self_m": 0.024145292980694615,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.01198019319718311,
+        "actual_self_m": 0.02414531446993351,
+        "environment_abs_error_m": 2.113971647369449e-05,
+        "self_abs_error_m": 2.1489238895278095e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 255
+      }
+    }
+  },
+  {
+    "state_index": 800791,
+    "reference_environment_m": 0.010665952193266482,
+    "reference_self_m": 0.028193615424863226,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.010665847530096001,
+        "actual_self_m": 0.028193604201078415,
+        "environment_abs_error_m": 1.046631704811063e-07,
+        "self_abs_error_m": 1.1223784811276172e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 261
+      }
+    }
+  },
+  {
+    "state_index": 818923,
+    "reference_environment_m": 0.02388774606826096,
+    "reference_self_m": 0.027977022514910264,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.02390200721910298,
+        "actual_self_m": 0.027977023273706436,
+        "environment_abs_error_m": 1.4261150842020953e-05,
+        "self_abs_error_m": 7.58796171729248e-10,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 142
+      }
+    }
+  },
+  {
+    "state_index": 837055,
+    "reference_environment_m": 0.10768241583465472,
+    "reference_self_m": 0.02800366635253163,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10768724246473332,
+        "actual_self_m": 0.028003694489598274,
+        "environment_abs_error_m": 4.826630078599847e-06,
+        "self_abs_error_m": 2.8137066645367304e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  },
+  {
+    "state_index": 849283,
+    "reference_environment_m": -0.03525581325906475,
+    "reference_self_m": 0.027458301283704054,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.03511910996997099,
+        "actual_self_m": 0.02745821699500084,
+        "environment_abs_error_m": 0.00013670328909376472,
+        "self_abs_error_m": 8.428870321500193e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 42
+      }
+    }
+  },
+  {
+    "state_index": 855187,
+    "reference_environment_m": 0.10903660064297424,
+    "reference_self_m": 0.028060387771518903,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.1090413485962125,
+        "actual_self_m": 0.028060397133231163,
+        "environment_abs_error_m": 4.74795323826549e-06,
+        "self_abs_error_m": 9.361712259570165e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  },
+  {
+    "state_index": 873319,
+    "reference_environment_m": 0.014820582614652515,
+    "reference_self_m": 0.028382061305452122,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.014841349793642426,
+        "actual_self_m": 0.0283820703625679,
+        "environment_abs_error_m": 2.0767178989911095e-05,
+        "self_abs_error_m": 9.057115779587122e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 303
+      }
+    }
+  },
+  {
+    "state_index": 891451,
+    "reference_environment_m": 0.06651235855819874,
+    "reference_self_m": 0.028095722929775697,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.06652038496762487,
+        "actual_self_m": 0.02809574455022812,
+        "environment_abs_error_m": 8.026409426126202e-06,
+        "self_abs_error_m": 2.1620452421433622e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 192
+      }
+    }
+  },
+  {
+    "state_index": 909582,
+    "reference_environment_m": 0.03223701811838007,
+    "reference_self_m": 0.027901927757083562,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.03225213345539111,
+        "actual_self_m": 0.027901943773031235,
+        "environment_abs_error_m": 1.5115337011040175e-05,
+        "self_abs_error_m": 1.6015947672254338e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 90
+      }
+    }
+  },
+  {
+    "state_index": 914775,
+    "reference_environment_m": -0.003321992454311392,
+    "reference_self_m": 0.02803947204311674,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.003313324129255158,
+        "actual_self_m": 0.028039392083883286,
+        "environment_abs_error_m": 8.66832505623397e-06,
+        "self_abs_error_m": 7.995923345313627e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 250
+      }
+    }
+  },
+  {
+    "state_index": 914807,
+    "reference_environment_m": -0.003321963751691921,
+    "reference_self_m": 0.028039472073164876,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.003313262820241667,
+        "actual_self_m": 0.028039392083883286,
+        "environment_abs_error_m": 8.700931450254107e-06,
+        "self_abs_error_m": 7.998928159072549e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 250
+      }
+    }
+  },
+  {
+    "state_index": 914850,
+    "reference_environment_m": -0.008913072453484548,
+    "reference_self_m": 0.02809325089402346,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.008878668129618524,
+        "actual_self_m": 0.02809317409992218,
+        "environment_abs_error_m": 3.440432386602431e-05,
+        "self_abs_error_m": 7.679410127942043e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 43
+      }
+    }
+  },
+  {
+    "state_index": 922749,
+    "reference_environment_m": 0.012018398272821508,
+    "reference_self_m": 0.027743448598047005,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.011981669749956726,
+        "actual_self_m": 0.027743425220251083,
+        "environment_abs_error_m": 3.672852286478248e-05,
+        "self_abs_error_m": 2.3377795921319944e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 247
+      }
+    }
+  },
+  {
+    "state_index": 927714,
+    "reference_environment_m": 0.023660542707839936,
+    "reference_self_m": 0.028823459141656772,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.02366828922009917,
+        "actual_self_m": 0.028823455795645714,
+        "environment_abs_error_m": 7.746512259234478e-06,
+        "self_abs_error_m": 3.3460110585026293e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 31
+      }
+    }
+  },
+  {
+    "state_index": 942434,
+    "reference_environment_m": -0.015342776907732818,
+    "reference_self_m": 0.02775788764871076,
+    "reference_safe": 0,
+    "methods": {
+      "5": {
+        "proxy_environment_m": -0.015306197078542201,
+        "actual_self_m": 0.027757812291383743,
+        "environment_abs_error_m": 3.6579829190617336e-05,
+        "self_abs_error_m": 7.535732701735576e-08,
+        "safe_original_margin": 0,
+        "safe_common_12mm_margin": 0,
+        "winning_sphere_id": 26
+      }
+    }
+  },
+  {
+    "state_index": 945846,
+    "reference_environment_m": 0.014401624592990759,
+    "reference_self_m": 0.027768863835489987,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.014401873734443956,
+        "actual_self_m": 0.027768854051828384,
+        "environment_abs_error_m": 2.4914145319715475e-07,
+        "self_abs_error_m": 9.783661603091076e-09,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 304
+      }
+    }
+  },
+  {
+    "state_index": 963978,
+    "reference_environment_m": 0.10894884940558003,
+    "reference_self_m": 0.02801671033843938,
+    "reference_safe": 1,
+    "methods": {
+      "5": {
+        "proxy_environment_m": 0.10895358673976563,
+        "actual_self_m": 0.028016729280352592,
+        "environment_abs_error_m": 4.737334185600517e-06,
+        "self_abs_error_m": 1.894191321155647e-08,
+        "safe_original_margin": 1,
+        "safe_common_12mm_margin": 1,
+        "winning_sphere_id": 510
+      }
+    }
+  }
+]

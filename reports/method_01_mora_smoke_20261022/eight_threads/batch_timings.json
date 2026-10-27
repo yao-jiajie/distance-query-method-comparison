@@ -1,0 +1,161 @@
+[
+  {
+    "batches": [
+      {
+        "count": 4,
+        "first": 4,
+        "wall_seconds": 0.021306062,
+        "worker": 0
+      },
+      {
+        "count": 4,
+        "first": 16,
+        "wall_seconds": 0.015604887,
+        "worker": 1
+      },
+      {
+        "count": 4,
+        "first": 20,
+        "wall_seconds": 0.015398292,
+        "worker": 2
+      },
+      {
+        "count": 4,
+        "first": 0,
+        "wall_seconds": 0.014765058,
+        "worker": 3
+      },
+      {
+        "count": 4,
+        "first": 8,
+        "wall_seconds": 0.015447302,
+        "worker": 4
+      },
+      {
+        "count": 4,
+        "first": 12,
+        "wall_seconds": 0.012914585,
+        "worker": 5
+      },
+      {
+        "count": 4,
+        "first": 24,
+        "wall_seconds": 0.017821355,
+        "worker": 6
+      },
+      {
+        "count": 4,
+        "first": 28,
+        "wall_seconds": 0.020554703,
+        "worker": 7
+      }
+    ],
+    "round": 1
+  },
+  {
+    "batches": [
+      {
+        "count": 4,
+        "first": 20,
+        "wall_seconds": 0.017260107,
+        "worker": 0
+      },
+      {
+        "count": 4,
+        "first": 0,
+        "wall_seconds": 0.016684272,
+        "worker": 1
+      },
+      {
+        "count": 4,
+        "first": 12,
+        "wall_seconds": 0.014932202,
+        "worker": 2
+      },
+      {
+        "count": 4,
+        "first": 16,
+        "wall_seconds": 0.017666378,
+        "worker": 3
+      },
+      {
+        "count": 4,
+        "first": 24,
+        "wall_seconds": 0.015621726,
+        "worker": 4
+      },
+      {
+        "count": 4,
+        "first": 8,
+        "wall_seconds": 0.017974241,
+        "worker": 5
+      },
+      {
+        "count": 4,
+        "first": 4,
+        "wall_seconds": 0.023820347,
+        "worker": 6
+      },
+      {
+        "count": 4,
+        "first": 28,
+        "wall_seconds": 0.026841183,
+        "worker": 7
+      }
+    ],
+    "round": 2
+  },
+  {
+    "batches": [
+      {
+        "count": 4,
+        "first": 24,
+        "wall_seconds": 0.021565983,
+        "worker": 0
+      },
+      {
+        "count": 4,
+        "first": 20,
+        "wall_seconds": 0.02011575,
+        "worker": 1
+      },
+      {
+        "count": 4,
+        "first": 12,
+        "wall_seconds": 0.020542428,
+        "worker": 2
+      },
+      {
+        "count": 4,
+        "first": 4,
+        "wall_seconds": 0.018527576,
+        "worker": 3
+      },
+      {
+        "count": 4,
+        "first": 8,
+        "wall_seconds": 0.025927959,
+        "worker": 4
+      },
+      {
+        "count": 4,
+        "first": 28,
+        "wall_seconds": 0.021899989,
+        "worker": 5
+      },
+      {
+        "count": 4,
+        "first": 0,
+        "wall_seconds": 0.018021461,
+        "worker": 6
+      },
+      {
+        "count": 4,
+        "first": 16,
+        "wall_seconds": 0.024242075,
+        "worker": 7
+      }
+    ],
+    "round": 3
+  }
+]

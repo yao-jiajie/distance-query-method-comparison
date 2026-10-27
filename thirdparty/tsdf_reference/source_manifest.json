@@ -1,0 +1,9 @@
+{
+  "source": "User-supplied tsdf_reconros2.zip from geometry-simplification-comparison",
+  "archive_sha256": "03f92e30838de9387ab76eee064151b0423c1939fa3a5f0a19430be925b2d807",
+  "archive_head_commit": "f666fe148a9533d59b28f8eb4fc020a4ff832a28",
+  "files_sha256": {
+    "fusion.py": "bee1afd7555a5e8b346e5cf18f8d044ca48fddbb102fe1aaf2795cac2ec4e5bd"
+  },
+  "scope": "Unmodified reference for normalized TSDF sign, truncation and grid-node convention. RGB-D fusion and TSDFVolume are not executed by the offline mesh adapter."
+}

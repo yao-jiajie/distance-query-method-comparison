@@ -1,0 +1,31 @@
+{
+  "upstream_directory": "thirdparty/lse",
+  "upstream_files_sha256": {
+    "include/rokae_demo/region_pruned_smooth_tree.hpp": "7fe70120347d5f4ea42fa0f480f1305bf6cab65247ca279c67e395bc7301a4a8",
+    "src/region_pruned_smooth_tree.cpp": "cbf68e0edfb320010677c2c64c1b4fc1ca94662a0cafc9ba8fd8041e730254f0"
+  },
+  "local_profile": "compact_simd_streaming_tail_shortcuts_v5",
+  "changes": [
+    "Adapter-wide immutable-plan cache shared by caller-owned workspaces",
+    "Byte/entry/individual-plan bounds, bounded batch waves and cold-cache reset",
+    "Serialized same-region builds with a second cache check after waiting",
+    "Original LSE child order, multiplicity, MIN arity and >750 underflow criterion retained",
+    "Coarse-to-fine plans refine retained parent subgraphs with original-arity scalar bounds",
+    "Delay cold-plan construction until spatial-region demand reaches a configured threshold",
+    "Capacity-bounded deferred demand records share the same LRU",
+    "Adjacent binary64 outward steps retain nextafter numerical results; fixture tests include bit patterns and signed zero",
+    "Compact region-local execution tape with last-use scalar/gradient storage reuse; only finest query regions are compiled",
+    "Four-point isolated AVX2 FP64 math using optional system libmvec; scalar fallback",
+    "Bounded hot scalar runtime code generation; original operation order and FP64 constants; compile cost stays in triggering query",
+    "Pinned offline plans propagate tail error only through retained references; bounded retries require the inherited total root check",
+    "Adaptive grid-index subdivision refines immutable parent plans, bounds speculative plan memory and compiles only selected leaves",
+    "Tail diagnostics, adaptive planning work and rejected probes remain in sampling statistics and wall time",
+    "Region-specialized tapes eliminate structurally identical expressions with original arity, ordered inputs, multiplicity and exact constant bits",
+    "Fixed-capacity CSE scratch, bounded collision probes and transactional tape replacement; original tape fallback",
+    "Batch-local four-point reuse uses dependency coordinate bits and ignored-axis sign bits; finite batches only",
+    "Offline tail-bound arithmetic skips rounded-zero exponentials, rounded-identity log1p and rounded-zero tiny quotients under guarded binary64 modes; original outward steps retained",
+    "Topologically ordered tail selection propagates retained-child errors in the same scan, including retries and original total-root budget checks",
+    "Construction-only scalar libm and shortcut counters remain separate from bulk vector evaluation counters"
+  ],
+  "vendor_files_modified": false
+}

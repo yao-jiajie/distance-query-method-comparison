@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "method_id": "method_02_esdf",
+  "status": "formal_full_query_finished_numerical_validation_failed",
+  "scene_manifest": "../assets/scenes/fanuc_01_local/scene.json",
+  "scene_manifest_sha256": "7fd31f99b3350bce0aa2d90a34f39b598b8a63f3bd2c1df8146de5a0239f1594",
+  "source_audit": "../reports/method_02_esdf_source_audit_20261023/audit.json",
+  "source_audit_sha256": "37b3a53a6fec38a30d7510cb0d6e197aeae66f6fac1f256832eaefb6ed639751",
+  "fixed_geometry": {
+    "collection": "static_collision_pieces",
+    "count": 288,
+    "definition": "Union of exactly the baseline convex pieces; preserve per-piece scale and world_from_geometry",
+    "reference_visual_meshes_used": false,
+    "old_geometry_simplification_results_reused": false,
+    "runtime_fcl_convex_vertices_faces_exported": true
+  },
+  "moving_convex_reference": {
+    "robot_pieces": 22,
+    "tool_pieces": 256,
+    "source": "Original dynamic URDF convex elements used by method_01_mora",
+    "kinematics_config": "method_01_mora.json"
+  },
+  "optional_sphere_proxy": {
+    "urdf": "../assets/robots/Fanuc_200id_7L_optical_sphere/robot_spheres.urdf",
+    "sha256": "cbb84f913eb8972be5d4762aa071fad5f46182c1fd547e58238c321c2c3a1cb3",
+    "spheres": 1064,
+    "environment_eligible_spheres": 1037,
+    "base_spheres_excluded_from_environment": 27,
+    "same_sphere_fcl_control_implemented": true,
+    "approximation_to_convex_reference_measured": false,
+    "fcl_control_implementation_id": "method_01b_spheres_fcl",
+    "fcl_control_config": "method_01_mora_spheres.json",
+    "fcl_control_validation": "../reports/method_01_variants_20261023/checks.json",
+    "fcl_control_full_dataset_evaluated": true,
+    "fcl_control_formal_result": "../reports/method_01b_spheres_fcl_formal_8t_1r_20261023_204607/summary.json",
+    "selected_for_method02": true
+  },
+  "filter_reference": {
+    "path": "../reports/method_01_mora_formal_8t_3r_20261022_135603/model_inventory.json",
+    "sha256": "428d0907e110e2c8903c997a4752540080fa5cc667e73f18706f876dc34cacd5",
+    "environment_piece_pairs": 79776,
+    "self_piece_pairs": 4958,
+    "self_group_pairs": 17
+  },
+  "formal_policy": {
+    "states": 963979,
+    "threads": 8,
+    "query_rounds": 1,
+    "batch_size": 4096,
+    "environment_margin_m": 0.012,
+    "self_margin_m": 0.001,
+    "fixed_stage_angle_rad": 0.0,
+    "same_dataset_order_duplicates_and_joint_convention": true,
+    "field_construction_time_separate": true
+  },
+  "field_parameters": {
+    "requested_resolution_m": 0.002,
+    "actual_fp32_resolution_m": 0.0020000000949949026,
+    "dtype": "float32",
+    "interpolation": "trilinear",
+    "distance_definition": "minimum of per-convex signed Euclidean distance; not union SDF in overlaps",
+    "truncated": false,
+    "outside_policy": "Unknown; never silently safe",
+    "query_spheres": 1037,
+    "dims_xyz": [
+      573,
+      737,
+      472
+    ],
+    "origin_m": [
+      -0.17600000835955143,
+      -1.026000048732385,
+      0.024000000208616257
+    ],
+    "field_bytes": 797304288,
+    "metadata": "../artifacts/method_02/esdf_2mm_d11acb8609fc/field.json",
+    "metadata_sha256": "c343620d345a5f604075d015a6a63253ff6c24690c85d5b993153b19c938bff3",
+    "domain": "AABB of all 963979 input-state environment-query sphere centers plus four grid cells padding",
+    "field_construction_seconds_separate": 952.8576648900016
+  },
+  "fair_comparison_requirements": [
+    "Use the runtime-equivalent convex geometry and frozen transforms for every field",
+    "A sphere proxy needs a matched sphere/FCL control for a strict engine-speed comparison",
+    "Do not compare environment-only queries against the old environment-plus-self total",
+    "Define separation and penetration distance semantics separately before interpreting signed-error differences",
+    "Freeze field spacing, domain, interpolation, outside-domain policy, filters and output workload before benchmarking"
+  ],
+  "comparison_to_old_639_385_seconds": "Method1A is a different moving representation. Same-sphere Method1B query:1121.744s; Method02 query:14.389s, but final numerical validation failed (7 environment differences above2mm); no same-accuracy speed claim.",
+  "implementation_config": "method_02_esdf.json",
+  "small_sample_validation": "../reports/method_02_esdf_validation_20261023/summary.json",
+  "formal_full_query": {
+    "summary": "../reports/method_02_esdf_formal_8t_1r_20261023_230550/summary.json",
+    "report": "../reports/method_02_esdf_formal_8t_1r_20261023_230550/README.md",
+    "all_states_queried": true,
+    "all_output_rows_compared": true,
+    "final_numerical_validation_passed": false,
+    "environment_rows_over_error_budget": 7,
+    "environment_max_abs_difference_m": 0.004324374316290614,
+    "label_mismatches": 36,
+    "fcl_unsafe_esdf_safe": 23,
+    "fcl_safe_esdf_unsafe": 13
+  }
+}

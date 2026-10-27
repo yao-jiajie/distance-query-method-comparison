@@ -1,0 +1,19 @@
+{
+  "format": "method05_actual_control_bounds_v1",
+  "data_sha256": "73c3403714945d8bc73ae4effd71d79fd75b61b4f22eaea085f91c7c000e39b3",
+  "controls_scanned": 202464000,
+  "threads": 8,
+  "adjacent_difference_m": [
+    0.0020000000000000577,
+    0.002000000000000002,
+    0.002000000000000016
+  ],
+  "coefficient_min_m": -0.08508825380451146,
+  "coefficient_max_m": 0.2,
+  "support_deviation_m": 0.0032500000000000415,
+  "arithmetic_guard_m": 1.0000000000000002e-08,
+  "preparation_seconds": 1.465187103,
+  "field_metadata_sha256": "3e91136dc40bb97c3cb787644687fe58394a42ab3a5c98389484ca1fd3489e02",
+  "producer_report": "reports/method_05_bspline_signed_smoke_20261027",
+  "native_executable_sha256": "45c9a7ee216f77cde3a3459ffefa7ee64f3cfa12439e0a5f767ff278a3c6c078"
+}

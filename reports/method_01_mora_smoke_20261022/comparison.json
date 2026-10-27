@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "sampled_states": 32,
+  "single_vs_eight_thread_labels_match": true,
+  "full_vs_native_boolean_all_labels_match": true,
+  "maximum_parallel_distance_difference_m": 0.0,
+  "eight_workers_used": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "eight_thread_repeats_consistent": true,
+  "analytic_cases": 13,
+  "validation_run_root": "/tmp/method01_test_project",
+  "whole_dataset_evaluation": false
+}

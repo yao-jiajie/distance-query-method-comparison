@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "dataset_id": "dongfeng2_collision_all_points",
+  "archive": "assets/archives/dongfeng2_collision_all_points.zip",
+  "archive_sha256": "8494fda8723f72390ab304ba2d72de34be36e6cad8aa55a8eb56afb8e1b902b4",
+  "matches_pdf_sha256": true,
+  "extracted_directory": "assets/joint_states/dongfeng2_collision_all_points",
+  "columns": [
+    "index",
+    "j1",
+    "j2",
+    "j3",
+    "j4",
+    "j5",
+    "j6"
+  ],
+  "joint_angle_unit": "rad",
+  "joint_convention": "MORA_internal",
+  "joint_convention_evidence": "User-supplied SHUA benchmark PDF, section 6.1; CSV data do not themselves declare a convention.",
+  "has_timestamps": false,
+  "has_trajectory_boundaries": false,
+  "interpretation": "Discrete collision-query input states, not a timed continuous trajectory.",
+  "total_rows": 1927958,
+  "active_rows": 963979,
+  "active_robot_id": "2100853058689830912",
+  "fixed_other_robot_id": "2100854484769968128",
+  "selected_active_csv_files": [
+    "-3.14_2100853058689830912.csv",
+    "-1.5692036732051036_2100853058689830912.csv",
+    "0.0015926535897929917_2100853058689830912.csv",
+    "1.5723889803846895_2100853058689830912.csv"
+  ],
+  "files": {
+    "0.0015926535897929917_2100854484769968128.csv": {
+      "bytes": 9685647,
+      "sha256": "5b13daa0d6d8a04f0ffd7bc2b8ca85b95708c65a15d54d87ad925755676f64c5"
+    },
+    "0.0015926535897929917_2100853058689830912.csv": {
+      "bytes": 23012553,
+      "sha256": "ecabb12294d0859289c2607560abab7ae20ad9fe56ffb0caee1f0f0c3b8c9375"
+    },
+    "-1.5692036732051036_2100854484769968128.csv": {
+      "bytes": 12758640,
+      "sha256": "0640c8424ce7adc822def59b2c31999f966220fb425289147a59263be2b04102"
+    },
+    "-1.5692036732051036_2100853058689830912.csv": {
+      "bytes": 30220146,
+      "sha256": "e014a5decbac05cf9a6b3aaf29f2298786be858adfd0545e581d8031bb6fad77"
+    },
+    "-3.14_2100854484769968128.csv": {
+      "bytes": 13898458,
+      "sha256": "488f2934d009587a38d4f0135806edb80810dbfde1fc5cf1e3af8ee3b1f0344c"
+    },
+    "-3.14_2100853058689830912.csv": {
+      "bytes": 32973288,
+      "sha256": "5750bd6a3f2cc975a58cb5042467158bbf6635050f1ac238bd602d7c7b04643e"
+    },
+    "1.5723889803846895_2100854484769968128.csv": {
+      "bytes": 14303802,
+      "sha256": "c257b9aaeac18995fee0e836256c7eeb96db2c73e014bdc0504d4fb4d673ce40"
+    },
+    "1.5723889803846895_2100853058689830912.csv": {
+      "bytes": 33853331,
+      "sha256": "0cc2d1a3c27e7ae8b785bc41fb605ef747978510d98108937ff7703d0e3cc81d"
+    },
+    "capture_stats.json": {
+      "bytes": 349,
+      "sha256": "47616db5af0cc0d9b1b0694aef515c7372376adf36c499b8ef0e543fcf4a6a9d"
+    },
+    "manifest.json": {
+      "bytes": 1351,
+      "sha256": "ab7c3e07d5e6d31470b1021efec5f538684fb063d677654ed428191119b9bf14"
+    }
+  },
+  "csv_inventory": [
+    {
+      "stage_angle_rad": -3.14,
+      "robot_id": "2100853058689830912",
+      "rows": 264331,
+      "csv": "-3.14_2100853058689830912.csv",
+      "role": "active",
+      "bytes": 32973288,
+      "sha256": "5750bd6a3f2cc975a58cb5042467158bbf6635050f1ac238bd602d7c7b04643e",
+      "index_first": 0,
+      "index_last": 264330,
+      "all_joint_values_finite": true,
+      "constant_joint_state": false,
+      "first_joint_state_rad": [
+        -1.146334622391826,
+        -0.20834725550775346,
+        -0.6994613515127743,
+        -0.7629481584107101,
+        0.6351522815507886,
+        -0.24549512856235323
+      ],
+      "joint_min_rad": [
+        -1.5105507,
+        -0.37370732023470715,
+        -1.1138688485365305,
+        -2.1913972092341507,
+        -1.5395218427817339,
+        -1.9673569166024456
+      ],
+      "joint_max_rad": [
+        0.48889500030352007,
+        1.24013421619813,
+        1.1393556799580873,
+        1.7458929,
+        1.7871411794584207,
+        1.636839
+      ]
+    },
+    {
+      "stage_angle_rad": -3.14,
+      "robot_id": "2100854484769968128",
+      "rows": 264331,
+      "csv": "-3.14_2100854484769968128.csv",
+      "role": "fixed_other_robot",
+      "bytes": 13898458,
+      "sha256": "488f2934d009587a38d4f0135806edb80810dbfde1fc5cf1e3af8ee3b1f0344c",
+      "index_first": 0,
+      "index_last": 264330,
+      "all_joint_values_finite": true,
+      "constant_joint_state": true,
+      "first_joint_state_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ],
+      "joint_min_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ],
+      "joint_max_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ]
+    },
+    {
+      "stage_angle_rad": -1.5692036732051036,
+      "robot_id": "2100853058689830912",
+      "rows": 242825,
+      "csv": "-1.5692036732051036_2100853058689830912.csv",
+      "role": "active",
+      "bytes": 30220146,
+      "sha256": "e014a5decbac05cf9a6b3aaf29f2298786be858adfd0545e581d8031bb6fad77",
+      "index_first": 0,
+      "index_last": 242824,
+      "all_joint_values_finite": true,
+      "constant_joint_state": false,
+      "first_joint_state_rad": [
+        -0.6207341666934569,
+        0.15666720797297362,
+        0.05730719160936015,
+        1.210029571333454,
+        -0.5579920579908704,
+        -1.3476630694578111
+      ],
+      "joint_min_rad": [
+        -1.5148338,
+        -0.17100000000000032,
+        -1.0886671578199003,
+        -2.2787699140933726,
+        -1.5127493760193094,
+        -2.0179509
+      ],
+      "joint_max_rad": [
+        0.3757568891850836,
+        1.519873107995599,
+        1.0760581063454444,
+        2.202709697124773,
+        1.7370875,
+        2.28969450569136
+      ]
+    },
+    {
+      "stage_angle_rad": -1.5692036732051036,
+      "robot_id": "2100854484769968128",
+      "rows": 242825,
+      "csv": "-1.5692036732051036_2100854484769968128.csv",
+      "role": "fixed_other_robot",
+      "bytes": 12758640,
+      "sha256": "0640c8424ce7adc822def59b2c31999f966220fb425289147a59263be2b04102",
+      "index_first": 0,
+      "index_last": 242824,
+      "all_joint_values_finite": true,
+      "constant_joint_state": true,
+      "first_joint_state_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ],
+      "joint_min_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ],
+      "joint_max_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ]
+    },
+    {
+      "stage_angle_rad": 0.0015926535897929917,
+      "robot_id": "2100853058689830912",
+      "rows": 184844,
+      "csv": "0.0015926535897929917_2100853058689830912.csv",
+      "role": "active",
+      "bytes": 23012553,
+      "sha256": "ecabb12294d0859289c2607560abab7ae20ad9fe56ffb0caee1f0f0c3b8c9375",
+      "index_first": 0,
+      "index_last": 184843,
+      "all_joint_values_finite": true,
+      "constant_joint_state": false,
+      "first_joint_state_rad": [
+        -0.9541694401570461,
+        0.30659092903288004,
+        0.08398769847498777,
+        0.16964659475910196,
+        0.5962909341932416,
+        -1.5859780939556376
+      ],
+      "joint_min_rad": [
+        -1.4563864016143981,
+        -0.17100000000000024,
+        -0.9748014671197414,
+        -0.9413685835127467,
+        -1.8023445054076326,
+        -1.858939
+      ],
+      "joint_max_rad": [
+        0.6741609903428848,
+        0.9414824449089157,
+        0.5168519105408352,
+        0.7867665217171389,
+        1.4910338804716305,
+        2.459839653008933
+      ]
+    },
+    {
+      "stage_angle_rad": 0.0015926535897929917,
+      "robot_id": "2100854484769968128",
+      "rows": 184844,
+      "csv": "0.0015926535897929917_2100854484769968128.csv",
+      "role": "fixed_other_robot",
+      "bytes": 9685647,
+      "sha256": "5b13daa0d6d8a04f0ffd7bc2b8ca85b95708c65a15d54d87ad925755676f64c5",
+      "index_first": 0,
+      "index_last": 184843,
+      "all_joint_values_finite": true,
+      "constant_joint_state": true,
+      "first_joint_state_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ],
+      "joint_min_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ],
+      "joint_max_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ]
+    },
+    {
+      "stage_angle_rad": 1.5723889803846895,
+      "robot_id": "2100853058689830912",
+      "rows": 271979,
+      "csv": "1.5723889803846895_2100853058689830912.csv",
+      "role": "active",
+      "bytes": 33853331,
+      "sha256": "0cc2d1a3c27e7ae8b785bc41fb605ef747978510d98108937ff7703d0e3cc81d",
+      "index_first": 0,
+      "index_last": 271978,
+      "all_joint_values_finite": true,
+      "constant_joint_state": false,
+      "first_joint_state_rad": [
+        0.08423817472855877,
+        0.9689215521256491,
+        0.5683346611770181,
+        -0.134435538759913,
+        -1.1480552293950022,
+        1.0437225846651632
+      ],
+      "joint_min_rad": [
+        -1.617131345266875,
+        -0.17100000000000026,
+        -0.9953427272188644,
+        -1.8156080260953595,
+        -1.5816155,
+        -1.8286958347204383
+      ],
+      "joint_max_rad": [
+        0.6956797209060791,
+        1.4453382900250247,
+        0.973618134,
+        1.7005902609197827,
+        1.6584004912715116,
+        1.891079617332426
+      ]
+    },
+    {
+      "stage_angle_rad": 1.5723889803846895,
+      "robot_id": "2100854484769968128",
+      "rows": 271979,
+      "csv": "1.5723889803846895_2100854484769968128.csv",
+      "role": "fixed_other_robot",
+      "bytes": 14303802,
+      "sha256": "c257b9aaeac18995fee0e836256c7eeb96db2c73e014bdc0504d4fb4d673ce40",
+      "index_first": 0,
+      "index_last": 271978,
+      "all_joint_values_finite": true,
+      "constant_joint_state": true,
+      "first_joint_state_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ],
+      "joint_min_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ],
+      "joint_max_rad": [
+        0.0,
+        -0.17,
+        0.04999999999999999,
+        0.0,
+        -0.278,
+        0.0
+      ]
+    }
+  ],
+  "fixed_environment": {
+    "config": "config/scene.json",
+    "config_sha256_at_import": "ffc25ec811c6ce129d20b5623bc1cb582a14c4ca2f7a59dd5b354ade34e68788",
+    "frozen_joint_positions_rad": {
+      "2100856782225149952": {
+        "joint08": 0.0
+      }
+    },
+    "contains_exact_zero_stage_angle": false,
+    "note": "Source stage angles are preserved as metadata. Import does not change the confirmed fixed environment or reproduce source-scene collision labels."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "reference": "SHUA scripts/mora_scene.py at 19a85e6a377f04efaf030c0f1d1c469ace170db3",
+  "states": 5,
+  "moving_piece_transforms_per_state": 278,
+  "fixed_piece_transforms_per_state": 288,
+  "maximum_link_pose_matrix_difference": 0.0,
+  "maximum_collision_transform_matrix_difference": 0.0,
+  "fixed_transforms_match_frozen_manifest": true,
+  "tolerance": 1e-12
+}

@@ -1,0 +1,6 @@
+{
+  "field_directory": "/home/yjj/distance-query-method-comparison/artifacts/method_04/lse_2mm_50b0bea6367f",
+  "include_hard_values": true,
+  "query_points_binary": "/home/yjj/distance-query-method-comparison/reports/method_04_error_analysis_20261027/points.float64.bin",
+  "output_directory": "/home/yjj/distance-query-method-comparison/reports/method_04_error_analysis_20261027/analytic"
+}

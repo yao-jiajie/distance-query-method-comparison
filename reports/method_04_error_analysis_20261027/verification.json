@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checked_at": "2026-10-27T11:35:50.098372+08:00",
+  "scope": "Finite-point metric decomposition; not a new field or state acceptance",
+  "native_points_reproduced": 143,
+  "uniform_states": 64,
+  "occupied_exterior_points": 119,
+  "max_abs_hard_minus_occupied_infinity_m": 2.7755575615628914e-17,
+  "global_hard_equals_signed_infinity_proved": false,
+  "original_source_hashes_matched": true,
+  "smoothing_and_sampling_bounds_satisfied_at_probes": true,
+  "report_numeric_tables_unchanged": 9,
+  "original_field_or_formal_results_modified": false,
+  "new_variant_built": false,
+  "alternative_distance_softmin_only_evaluated_at_points": true,
+  "report_sha256": "95a521af70b2bfea0ff1c3d752330c34f343ac4432900fdfa3e5590add7195ab",
+  "source_receipt_files": 27
+}

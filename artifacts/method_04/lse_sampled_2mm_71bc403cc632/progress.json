@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "completed_nodes": 199326072,
+  "completed_parent_regions": 270,
+  "completed_tiles": 14400,
+  "phase": "lse_sampling_complete",
+  "sample_adaptive_levels": 2,
+  "sample_hierarchy_levels": 1,
+  "sampling_schedule": "regions",
+  "sampling_wall_seconds_so_far": 3922.914510381,
+  "tail_budget_m": 5e-05,
+  "threads": 8,
+  "total_nodes": 199326072,
+  "total_tiles": 14400
+}

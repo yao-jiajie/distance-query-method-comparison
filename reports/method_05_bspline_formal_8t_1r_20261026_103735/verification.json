@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "whole_dataset_evaluation": true,
+  "states": 963979,
+  "threads": 8,
+  "repeats": 1,
+  "batch_size": 4096,
+  "input_identity_matches_original": true,
+  "output_rows_validated": 963979,
+  "source_and_binary_hashes_match_current": true,
+  "adapter_checks_passed": true,
+  "distance_error_acceptance_performed": false,
+  "results_csv_sha256": "63d6760e042efff4d6aef59497f26f927e5ced2e8af6d1d4b94767080656de4e",
+  "field_metadata_sha256": "362cf2b61bbd6e977e07bc0b9c761810c09fb2623e9e9f9d0d77b52c47e9f004",
+  "query_wall_seconds": 12.213625465
+}

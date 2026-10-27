@@ -1,0 +1,13 @@
+[
+  {
+    "batches": [
+      {
+        "count": 32,
+        "first": 0,
+        "wall_seconds": 0.086420033,
+        "worker": 0
+      }
+    ],
+    "round": 1
+  }
+]

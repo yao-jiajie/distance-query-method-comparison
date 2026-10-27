@@ -1,0 +1,182 @@
+{
+  "cases": [
+    {
+      "center": 0.2,
+      "distance_m": 0.1400000147761331,
+      "name": "sphere_convex_separation_contact_penetration_and_inside"
+    },
+    {
+      "center": 0.07201,
+      "distance_m": 0.012010119848845667,
+      "name": "sphere_convex_separation_contact_penetration_and_inside"
+    },
+    {
+      "center": 0.07199,
+      "distance_m": 0.011990119776008971,
+      "name": "sphere_convex_separation_contact_penetration_and_inside"
+    },
+    {
+      "center": 0.06,
+      "distance_m": 7.618247331341813e-08,
+      "name": "sphere_convex_separation_contact_penetration_and_inside"
+    },
+    {
+      "center": 0.04,
+      "distance_m": -0.019999999988203176,
+      "name": "sphere_convex_separation_contact_penetration_and_inside"
+    },
+    {
+      "center": 0.0,
+      "distance_m": -0.05999999989865511,
+      "name": "sphere_convex_separation_contact_penetration_and_inside"
+    },
+    {
+      "center": 0.2,
+      "distance_m": 0.12000000000000001,
+      "name": "sphere_sphere_separation_contact_penetration"
+    },
+    {
+      "center": 0.08101,
+      "distance_m": 0.001009999999999997,
+      "name": "sphere_sphere_separation_contact_penetration"
+    },
+    {
+      "center": 0.08099,
+      "distance_m": 0.0009900000000000048,
+      "name": "sphere_sphere_separation_contact_penetration"
+    },
+    {
+      "center": 0.08,
+      "distance_m": -0.0,
+      "name": "sphere_sphere_separation_contact_penetration"
+    },
+    {
+      "center": 0.04,
+      "distance_m": -0.04,
+      "name": "sphere_sphere_separation_contact_penetration"
+    },
+    {
+      "center": 0.001,
+      "distance_m": -0.079,
+      "name": "sphere_sphere_separation_contact_penetration"
+    },
+    {
+      "center": 0.0,
+      "distance_m": -0.08,
+      "name": "sphere_sphere_separation_contact_penetration"
+    },
+    {
+      "center": 1.0,
+      "checks": 1,
+      "distance": 0.8999999999999999,
+      "name": "box_separation_contact_penetration"
+    },
+    {
+      "center": 0.12,
+      "checks": 1,
+      "distance": 0.01999999999999999,
+      "name": "box_separation_contact_penetration"
+    },
+    {
+      "center": 0.11201,
+      "checks": 1,
+      "distance": 0.012009999999999993,
+      "name": "box_separation_contact_penetration"
+    },
+    {
+      "center": 0.11199,
+      "checks": 1,
+      "distance": 0.01199,
+      "name": "box_separation_contact_penetration"
+    },
+    {
+      "center": 0.1,
+      "checks": 1,
+      "distance": 0.0,
+      "name": "box_separation_contact_penetration"
+    },
+    {
+      "center": 0.08,
+      "checks": 1,
+      "distance": -0.020000000000000004,
+      "name": "box_separation_contact_penetration"
+    },
+    {
+      "distance": 0.005,
+      "name": "base_pair_uses_same_active_robot_category",
+      "native_safe_at_self_1mm": true
+    },
+    {
+      "distance": 0.2,
+      "name": "moving_pose_and_aabb_update"
+    },
+    {
+      "distance": -0.30000000000000004,
+      "name": "overlap_pruning"
+    },
+    {
+      "distance": 0.9,
+      "name": "nearest_outside_threshold"
+    },
+    {
+      "inventory": {
+        "distance_tolerance_m": 1e-06,
+        "enabled_environment_piece_pairs": 1,
+        "enabled_group_pairs": {
+          "ignored_base | moving_forearm": {
+            "channel": "self",
+            "piece_pairs": 1
+          },
+          "moving_forearm | fixed": {
+            "channel": "environment",
+            "piece_pairs": 1
+          }
+        },
+        "enabled_self_piece_pairs": 1,
+        "fixed_pieces": 1,
+        "moving_pieces": 2,
+        "objects": [
+          {
+            "fcl_node_type": 9,
+            "group": "ignored_base",
+            "id": "ignored_base",
+            "index": 0,
+            "mora_type_mask": 32770,
+            "moving": true
+          },
+          {
+            "fcl_node_type": 9,
+            "group": "moving_forearm",
+            "id": "moving_forearm",
+            "index": 1,
+            "mora_type_mask": 32776,
+            "moving": true
+          },
+          {
+            "fcl_node_type": 9,
+            "group": "fixed",
+            "id": "fixed",
+            "index": 2,
+            "mora_type_mask": 1,
+            "moving": false
+          }
+        ],
+        "solver": "FCL GST_LIBCCD, signed distance, nearest points"
+      },
+      "name": "environment_and_self_filters"
+    },
+    {
+      "name": "rigid_body_self_exclusion",
+      "passed": true
+    },
+    {
+      "expected_geometric_distance_m": 0.9,
+      "name": "mora_threshold_probe",
+      "native_contacts": 0,
+      "native_is_threshold_censored": true,
+      "native_minimum_distance": 1.7976931348623157e+308
+    }
+  ],
+  "distance_tolerance_m": 1e-06,
+  "passed": true
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "batches": [
+      {
+        "count": 4,
+        "first": 0,
+        "wall_seconds": 0.027151476,
+        "worker": 0
+      },
+      {
+        "count": 4,
+        "first": 16,
+        "wall_seconds": 0.023567018,
+        "worker": 1
+      },
+      {
+        "count": 4,
+        "first": 4,
+        "wall_seconds": 0.017911928,
+        "worker": 2
+      },
+      {
+        "count": 4,
+        "first": 12,
+        "wall_seconds": 0.024497832,
+        "worker": 3
+      },
+      {
+        "count": 4,
+        "first": 20,
+        "wall_seconds": 0.023053586,
+        "worker": 4
+      },
+      {
+        "count": 4,
+        "first": 24,
+        "wall_seconds": 0.033146126,
+        "worker": 5
+      },
+      {
+        "count": 4,
+        "first": 8,
+        "wall_seconds": 0.019422753,
+        "worker": 6
+      },
+      {
+        "count": 4,
+        "first": 28,
+        "wall_seconds": 0.018290065,
+        "worker": 7
+      }
+    ],
+    "round": 1
+  }
+]

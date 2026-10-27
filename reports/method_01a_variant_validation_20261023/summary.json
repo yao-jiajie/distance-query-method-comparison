@@ -1,0 +1,275 @@
+{
+  "backend": "MORA convex geometry/kinematics/filter + FCL uncensored signed distances",
+  "batch_size": 4,
+  "complete": true,
+  "environment_margin_m": 0.012,
+  "fixed_environment_pieces": 288,
+  "fixed_stage_angle_rad": 0.0,
+  "implementation_id": "method_01a_convex_fcl",
+  "input_binary_read_seconds": 4.2613e-05,
+  "method_id": "method_01_mora",
+  "mode": "full",
+  "moving_pieces": 278,
+  "moving_representation": "convex",
+  "native_measured_process_seconds": 5.165114612,
+  "output_write_seconds": 0.053797483,
+  "peak_process_rss_bytes": 100532224,
+  "query_rounds": [
+    {
+      "amortized_seconds_per_state": 0.0010391015625,
+      "environment_narrowphase_checks": 8131,
+      "invalid_witness_channels": 0,
+      "profile_worker_seconds_sum": {
+        "environment_distance": 0.043495511,
+        "joint_fk_aabb_update": 0.023367188000000007,
+        "self_distance": 0.12012884300000001
+      },
+      "round": 1,
+      "safe": 28,
+      "self_narrowphase_checks": 16339,
+      "states_per_second": 962.3698357204615,
+      "unsafe": 4,
+      "wall_seconds": 0.03325125
+    }
+  ],
+  "query_wall_seconds": 0.03325125,
+  "scene_initialization_seconds": 4.107074178,
+  "self_margin_m": 0.001,
+  "stage_profiling": true,
+  "states": 32,
+  "threads": 8,
+  "timing_note": "Query wall time includes dispatch, FK/AABB, FCL and result-buffer writes. Initialization, warmup, validation and disk output are separate. Profile sums are worker elapsed sums, not wall time or per-state latency.",
+  "validation": {
+    "analytic_sphere_self_checked": false,
+    "distance_comparison_tolerance_m": 1e-06,
+    "exhaustive_fcl_distances": [
+      {
+        "environment_distance_m": 0.10388562785241949,
+        "environment_pairs_checked": 79776,
+        "index": 0,
+        "self_distance_m": 0.02848657223266241,
+        "self_pairs_checked": 4958
+      },
+      {
+        "environment_distance_m": 0.0681493750131603,
+        "environment_pairs_checked": 79776,
+        "index": 8,
+        "self_distance_m": 0.031419540413141905,
+        "self_pairs_checked": 4958
+      },
+      {
+        "environment_distance_m": 0.1117183564608484,
+        "environment_pairs_checked": 79776,
+        "index": 16,
+        "self_distance_m": 0.03190986167525573,
+        "self_pairs_checked": 4958
+      },
+      {
+        "environment_distance_m": 0.029139880868703085,
+        "environment_pairs_checked": 79776,
+        "index": 24,
+        "self_distance_m": 0.03132483227188925,
+        "self_pairs_checked": 4958
+      }
+    ],
+    "maximum_frozen_pose_matrix_difference": 0.0,
+    "maximum_link_pose_matrix_difference": 0.0,
+    "maximum_sphere_center_coordinate_difference_m": 0.0,
+    "mora_native_label_scope": "same original convex geometry",
+    "mora_native_labels": [
+      {
+        "adapter_safe": true,
+        "index": 0,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": true,
+        "index": 2,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": true,
+        "index": 4,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": true,
+        "index": 6,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": true,
+        "index": 8,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": false,
+        "index": 10,
+        "mora_safe": false
+      },
+      {
+        "adapter_safe": true,
+        "index": 12,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": false,
+        "index": 14,
+        "mora_safe": false
+      },
+      {
+        "adapter_safe": true,
+        "index": 17,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": true,
+        "index": 19,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": true,
+        "index": 21,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": true,
+        "index": 23,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": true,
+        "index": 25,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": true,
+        "index": 27,
+        "mora_safe": true
+      },
+      {
+        "adapter_safe": false,
+        "index": 29,
+        "mora_safe": false
+      },
+      {
+        "adapter_safe": true,
+        "index": 31,
+        "mora_safe": true
+      }
+    ],
+    "passed": true,
+    "shua_fk_reference_states": 5,
+    "sphere_center_reference_cases": 0
+  },
+  "validation_seconds": 0.933012705,
+  "warmup_seconds": 0.032675069,
+  "native_process_seconds": 5.208314237002924,
+  "input_validation_seconds": 0.2833782429988787,
+  "input_preparation_seconds": 2.0491762540004856,
+  "provenance": {
+    "method_config_sha256": "125f689e6a866562a7854d99b6b837e52818e7a8fcf67dd94baca55194b614cc",
+    "scene_config_sha256": "ffc25ec811c6ce129d20b5623bc1cb582a14c4ca2f7a59dd5b354ade34e68788",
+    "scene_manifest_sha256": "7fd31f99b3350bce0aa2d90a34f39b598b8a63f3bd2c1df8146de5a0239f1594",
+    "dataset_manifest_sha256": "435701c96af4af1c8a257dfb3ab0a7f7f4698adc7c0d88ab0c9ff7611affd60b",
+    "states_binary_sha256": "bf4563b80232b61b292e97549d968908921c841fd1b032817c9e0278345ff7b8",
+    "sdk_binary_sha256": "f0ce39a49d5667dc758d3f52a4434d8062ddcaaed4362693046f73e3992f3d63",
+    "sdk_mir_binary_sha256": "ddca48e09ea294c0809753bbd98ad5924a75cb55180b001c5a2fffc979ad623a",
+    "fcl_binary_sha256": "691db1aa15eb269219531ff07b1926dd79379e7572b34fbb4b9219bcfa5eb042",
+    "source": {
+      "shua_repository": "ssh://git@gitlab.svfactory.com:22222/chendaoming/shua.git",
+      "shua_commit": "19a85e6a377f04efaf030c0f1d1c469ace170db3",
+      "source_config_sha256": "bd08b562f2022d9beb1bc3137e0404437214e7642eb888d039300dc6f5bc2470",
+      "note": "Only active robot calibrated DH is reused. Fixed environment world transforms stay frozen."
+    },
+    "joint_convention": "MORA_internal_rad",
+    "fk_reference_fixture_sha256": "007e2672324543fa87ab166fdd2311693badee10695195155a80e3a962d05b1b"
+  },
+  "native_executable_sha256": "819d44ed0bd92a7d0d084659ed038dc73e3dc31a090546ba08bb9004f1293fb1",
+  "implementation_source_sha256": {
+    "methods/method_01_mora/CMakeLists.txt": "f3d4c992e8ffcfb6a055d3341303cf9b8f6e2c8002e9af90c7086b18488a7e49",
+    "methods/method_01_mora/runner.py": "0f7aed9f450e4fe397e5d23c30b903e04be74b285f7746b62621e30dd82bd534",
+    "methods/method_01_mora/reference_fk.json": "007e2672324543fa87ab166fdd2311693badee10695195155a80e3a962d05b1b",
+    "methods/method_01_mora/native/distance_query.cpp": "667fce36601f9e2f1117cdb11aa923c930aa3ebee62d9de8d7f523956ea7e391",
+    "methods/method_01_mora/native/main.cpp": "3086b370d13592781cef30d52e2fef3139c4a5dfe07292553015e34d5e8a0155",
+    "methods/method_01_mora/native/scene.cpp": "37d55d34a3db29ce998d88acf28afed66ae0e834d020b82bd8f303bcc1313d27",
+    "methods/method_01_mora/native/tests.cpp": "10fe8beba0388470b6bb3cc541a155bdd1abf036e82b3f7257161ebd20b33bc9",
+    "methods/method_01_mora/native/query.h": "2d947b5bcd8132c1b79c503f5e6e4a12de8f9e0be9bbb514a919bc367d8bbf9d"
+  },
+  "results_csv_sha256": "4dcf66a2256a4436bacbf34c06a6edd5f66b224cfc0eab42f611e71310ef24fd",
+  "source_groups": [
+    {
+      "csv": "-3.14_2100853058689830912.csv",
+      "sha256": "5750bd6a3f2cc975a58cb5042467158bbf6635050f1ac238bd602d7c7b04643e",
+      "source_stage_angle_rad": -3.14,
+      "offset": 0,
+      "count": 8,
+      "source_csv_rows": 264331,
+      "source_indices": [
+        0,
+        37761,
+        75523,
+        113284,
+        151046,
+        188807,
+        226569,
+        264330
+      ]
+    },
+    {
+      "csv": "-1.5692036732051036_2100853058689830912.csv",
+      "sha256": "e014a5decbac05cf9a6b3aaf29f2298786be858adfd0545e581d8031bb6fad77",
+      "source_stage_angle_rad": -1.5692036732051036,
+      "offset": 8,
+      "count": 8,
+      "source_csv_rows": 242825,
+      "source_indices": [
+        0,
+        34689,
+        69378,
+        104067,
+        138757,
+        173446,
+        208135,
+        242824
+      ]
+    },
+    {
+      "csv": "0.0015926535897929917_2100853058689830912.csv",
+      "sha256": "ecabb12294d0859289c2607560abab7ae20ad9fe56ffb0caee1f0f0c3b8c9375",
+      "source_stage_angle_rad": 0.0015926535897929917,
+      "offset": 16,
+      "count": 8,
+      "source_csv_rows": 184844,
+      "source_indices": [
+        0,
+        26406,
+        52812,
+        79218,
+        105625,
+        132031,
+        158437,
+        184843
+      ]
+    },
+    {
+      "csv": "1.5723889803846895_2100853058689830912.csv",
+      "sha256": "0cc2d1a3c27e7ae8b785bc41fb605ef747978510d98108937ff7703d0e3cc81d",
+      "source_stage_angle_rad": 1.5723889803846895,
+      "offset": 24,
+      "count": 8,
+      "source_csv_rows": 271979,
+      "source_indices": [
+        0,
+        38854,
+        77708,
+        116562,
+        155416,
+        194270,
+        233124,
+        271978
+      ]
+    }
+  ],
+  "whole_dataset_evaluation": false
+}

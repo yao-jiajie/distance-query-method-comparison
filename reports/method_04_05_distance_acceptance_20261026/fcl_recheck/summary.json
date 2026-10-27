@@ -1,0 +1,110 @@
+{
+  "backend": "Supplied 1064 spheres + MORA calibrated FK/filter + FCL uncensored signed distances",
+  "batch_size": 4,
+  "complete": true,
+  "environment_margin_m": 0.012,
+  "fixed_environment_pieces": 288,
+  "fixed_stage_angle_rad": 0.0,
+  "implementation_id": "method_01b_spheres_fcl",
+  "input_binary_read_seconds": 2.8872e-05,
+  "method_id": "method_01_mora",
+  "mode": "full",
+  "moving_pieces": 1064,
+  "moving_representation": "spheres",
+  "native_measured_process_seconds": 9.835093371,
+  "output_write_seconds": 0.262912133,
+  "peak_process_rss_bytes": 150249472,
+  "query_rounds": [
+    {
+      "amortized_seconds_per_state": 0.001223141006993007,
+      "environment_narrowphase_checks": 19284,
+      "invalid_witness_channels": 0,
+      "profile_worker_seconds_sum": null,
+      "round": 1,
+      "safe": 96,
+      "self_narrowphase_checks": 49560,
+      "states_per_second": 817.5672259230511,
+      "unsafe": 47,
+      "wall_seconds": 0.174909164
+    }
+  ],
+  "query_wall_seconds": 0.174909164,
+  "scene_initialization_seconds": 5.136924391,
+  "self_margin_m": 0.001,
+  "stage_profiling": false,
+  "states": 143,
+  "threads": 8,
+  "timing_note": "Query wall time includes dispatch, FK/AABB, FCL and result-buffer writes. Initialization, warmup, validation and disk output are separate. Profile sums are worker elapsed sums, not wall time or per-state latency.",
+  "validation": {
+    "analytic_sphere_self_checked": true,
+    "distance_comparison_tolerance_m": 1e-06,
+    "exhaustive_fcl_distances": [
+      {
+        "environment_distance_m": 0.09983990900804357,
+        "environment_pairs_checked": 298656,
+        "index": 0,
+        "self_distance_m": 0.028673445794844665,
+        "self_pairs_checked": 356073
+      },
+      {
+        "environment_distance_m": 0.10602882194917836,
+        "environment_pairs_checked": 298656,
+        "index": 20,
+        "self_distance_m": 0.028012785669603156,
+        "self_pairs_checked": 356073
+      },
+      {
+        "environment_distance_m": 0.08475702942710338,
+        "environment_pairs_checked": 298656,
+        "index": 41,
+        "self_distance_m": 0.029059314164710685,
+        "self_pairs_checked": 356073
+      },
+      {
+        "environment_distance_m": -0.00014854715976442292,
+        "environment_pairs_checked": 298656,
+        "index": 61,
+        "self_distance_m": 0.02781878054270484,
+        "self_pairs_checked": 356073
+      },
+      {
+        "environment_distance_m": 0.10961386451747224,
+        "environment_pairs_checked": 298656,
+        "index": 81,
+        "self_distance_m": 0.028034458909707138,
+        "self_pairs_checked": 356073
+      },
+      {
+        "environment_distance_m": -0.0743347157379856,
+        "environment_pairs_checked": 298656,
+        "index": 101,
+        "self_distance_m": 0.02851868003814175,
+        "self_pairs_checked": 356073
+      },
+      {
+        "environment_distance_m": -0.07506650580556835,
+        "environment_pairs_checked": 298656,
+        "index": 122,
+        "self_distance_m": 0.028506388658881644,
+        "self_pairs_checked": 356073
+      },
+      {
+        "environment_distance_m": 0.10894884940558003,
+        "environment_pairs_checked": 298656,
+        "index": 142,
+        "self_distance_m": 0.02801671033843938,
+        "self_pairs_checked": 356073
+      }
+    ],
+    "maximum_frozen_pose_matrix_difference": 0.0,
+    "maximum_link_pose_matrix_difference": 0.0,
+    "maximum_sphere_center_coordinate_difference_m": 2.220446049250313e-16,
+    "mora_native_label_scope": "not applicable: native predicate retains original convex geometry",
+    "mora_native_labels": [],
+    "passed": true,
+    "shua_fk_reference_states": 5,
+    "sphere_center_reference_cases": 5
+  },
+  "validation_seconds": 4.191197247,
+  "warmup_seconds": 0.046517109
+}

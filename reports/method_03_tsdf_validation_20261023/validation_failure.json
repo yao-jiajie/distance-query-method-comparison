@@ -1,0 +1,7 @@
+{
+  "execution_complete": true,
+  "query_complete": true,
+  "numerical_acceptance_passed": false,
+  "thresholds_relaxed": false,
+  "reason": "Saved or independently requeried FCL mismatch, invalid witness, or TSDF band incomplete; inspect separate reports"
+}

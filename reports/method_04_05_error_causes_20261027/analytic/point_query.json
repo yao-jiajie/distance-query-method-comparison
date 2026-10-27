@@ -1,0 +1,17 @@
+{
+  "columns": [
+    "f",
+    "df_dx",
+    "df_dy",
+    "df_dz"
+  ],
+  "complete": true,
+  "dtype": "float64",
+  "gradient_frame": "world",
+  "gradient_normalized": false,
+  "layout": "point-major; contiguous4 doubles per input point",
+  "points": 8,
+  "query_and_stream_output_seconds": 1.08517661,
+  "sphere_radius_or_margin_subtracted": false,
+  "zero_gradient_points": 0
+}

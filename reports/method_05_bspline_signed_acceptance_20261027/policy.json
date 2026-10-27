@@ -1,0 +1,11 @@
+{
+  "environment_abs_error_budget_m": 0.002,
+  "self_abs_error_budget_m": 5e-06,
+  "reference": "Unchanged saved same-sphere Method 01B FCL",
+  "method": "Signed-distance B-spline",
+  "states": 963979,
+  "environment_margin_m": 0.012,
+  "self_margin_m": 0.001,
+  "thresholds_relaxed": false,
+  "original_formal_results_modified": false
+}

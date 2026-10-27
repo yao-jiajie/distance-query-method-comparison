@@ -1,0 +1,37 @@
+{
+  "all": {
+    "points": 143,
+    "mean_direct_minus_hard_m": 0.021915091804204152,
+    "max_direct_minus_hard_m": 0.06244908067009408,
+    "hard_minus_lse_min_m": 0.00024755542215884607,
+    "hard_minus_lse_max_m": 0.0011366425933588137,
+    "max_abs_lse_minus_sampled_m": 0.0006064081476144442,
+    "max_abs_softmin_triangle_difference_m": 2.9944010347671135e-07
+  },
+  "uniform": {
+    "points": 64,
+    "mean_direct_minus_hard_m": 0.026875947315336556,
+    "max_direct_minus_hard_m": 0.04693596757400839,
+    "hard_minus_lse_min_m": 0.0006583796551428225,
+    "hard_minus_lse_max_m": 0.0011366425933588137,
+    "max_abs_lse_minus_sampled_m": 0.0005247243200326573,
+    "max_abs_softmin_triangle_difference_m": 2.9944010347671135e-07
+  },
+  "exterior": {
+    "points": 119,
+    "mean_direct_minus_hard_m": 0.028265117925082742,
+    "max_direct_minus_hard_m": 0.06244908067009408,
+    "hard_minus_lse_min_m": 0.00024755542215884607,
+    "hard_minus_lse_max_m": 0.0011366425933588137,
+    "max_abs_lse_minus_sampled_m": 0.0005560802451650415,
+    "max_abs_softmin_triangle_difference_m": 2.9944010347671135e-07,
+    "max_abs_hard_minus_occupancy_infinity_m": 2.7755575615628914e-17,
+    "mean_occupancy_euclidean_minus_infinity_m": 0.025531516012859364
+  },
+  "softmin_budget_m": 0.00025,
+  "softmin_beta_per_m": 22651.841920543782,
+  "sampled_reproductions": 143,
+  "analysis_seconds": 11.703398467012448,
+  "geometry_parts": 288,
+  "scope": "64 uniform states plus saved worst/error/label selections; winning centers only, not global minima or population estimates"
+}

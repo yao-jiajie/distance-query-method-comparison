@@ -1,0 +1,164 @@
+{
+  "complete": true,
+  "scope": "Three distinct construction slabs, serial, 8 threads, one build each; no point/FK/trajectory/error checks.",
+  "resolution_m": 0.002,
+  "cap_m": 0.2,
+  "threads": 8,
+  "passes_per_slab": 1,
+  "mesh_to_occupancy_seconds_this_run": 0,
+  "historical_mesh_to_occupancy_seconds": 63.027818105,
+  "source_occupancy_reused": true,
+  "runs": [
+    {
+      "location": "lower",
+      "control_lower": [
+        -90,
+        -515,
+        10
+      ],
+      "control_upper_exclusive": [
+        486,
+        225,
+        74
+      ],
+      "control_count": 27279360,
+      "edt_cells": 194945016,
+      "source_loading_seconds": 0.473333006,
+      "control_build_seconds": 2.371587987,
+      "native_preparation_seconds": 2.844990257,
+      "source_validation_seconds": 0.5577987080032472,
+      "runner_elapsed_seconds": 4.648222136995173,
+      "peak_sampled_rss_bytes": 457687040,
+      "peak_workspace_payload_bytes": 390113752,
+      "source_occupied_count": 512588262,
+      "field_metadata": "reports/method_05_bspline_build_trial_20261025/lower/field.json",
+      "stages": {
+        "occupancy_paint_seconds": 0.0950204,
+        "distance_transform_seconds": 1.493465896,
+        "coefficient_write_seconds": 0.598420575
+      }
+    },
+    {
+      "location": "middle",
+      "control_lower": [
+        -90,
+        -515,
+        215
+      ],
+      "control_upper_exclusive": [
+        486,
+        225,
+        279
+      ],
+      "control_count": 27279360,
+      "edt_cells": 194945016,
+      "source_loading_seconds": 0.431190386,
+      "control_build_seconds": 2.013089921,
+      "native_preparation_seconds": 2.444353524,
+      "source_validation_seconds": 0.5469117129978258,
+      "runner_elapsed_seconds": 4.281977791993995,
+      "peak_sampled_rss_bytes": 457564160,
+      "peak_workspace_payload_bytes": 390113752,
+      "source_occupied_count": 512588262,
+      "field_metadata": "reports/method_05_bspline_build_trial_20261025/middle/field.json",
+      "stages": {
+        "occupancy_paint_seconds": 0.039777094,
+        "distance_transform_seconds": 1.154971861,
+        "coefficient_write_seconds": 0.629267437
+      }
+    },
+    {
+      "location": "upper",
+      "control_lower": [
+        -90,
+        -515,
+        421
+      ],
+      "control_upper_exclusive": [
+        486,
+        225,
+        485
+      ],
+      "control_count": 27279360,
+      "edt_cells": 194945016,
+      "source_loading_seconds": 0.468296095,
+      "control_build_seconds": 2.008681735,
+      "native_preparation_seconds": 2.47706839,
+      "source_validation_seconds": 0.566017870005453,
+      "runner_elapsed_seconds": 4.278699818998575,
+      "peak_sampled_rss_bytes": 457691136,
+      "peak_workspace_payload_bytes": 390113752,
+      "source_occupied_count": 512588262,
+      "field_metadata": "reports/method_05_bspline_build_trial_20261025/upper/field.json",
+      "stages": {
+        "occupancy_paint_seconds": 0.046908398,
+        "distance_transform_seconds": 1.146749955,
+        "coefficient_write_seconds": 0.626086942
+      }
+    }
+  ],
+  "full_target": {
+    "coverage": "Same world-coordinate node range as Method03, with native half-cell B-spline phase and 4-control support.",
+    "reference_domain_metadata": "artifacts/method_03/tsdf_2mm_mu200mm_05785d1e0e19/field.json",
+    "control_lower": [
+      -90,
+      -515,
+      10
+    ],
+    "control_upper_exclusive": [
+      486,
+      225,
+      485
+    ],
+    "controls_xyz": [
+      576,
+      740,
+      475
+    ],
+    "control_count": 202464000,
+    "field_bytes": 1619712000,
+    "edt_cells": 496157052,
+    "workspace_payload_bytes": 992537824
+  },
+  "projections": [
+    {
+      "location": "lower",
+      "edt_cells_ratio": 2.545112781954887,
+      "control_count_ratio": 7.421875,
+      "projected_native_seconds": 9.427646755905192,
+      "projected_runner_seconds": 18.94984870445723,
+      "projected_rss_bytes": 1060111112
+    },
+    {
+      "location": "middle",
+      "edt_cells_ratio": 2.545112781954887,
+      "control_count_ratio": 7.421875,
+      "projected_native_seconds": 8.623518936969338,
+      "projected_runner_seconds": 18.231520593334217,
+      "projected_rss_bytes": 1059988232
+    },
+    {
+      "location": "upper",
+      "edt_cells_ratio": 2.545112781954887,
+      "control_count_ratio": 7.421875,
+      "projected_native_seconds": 8.633894797584821,
+      "projected_runner_seconds": 18.17607046593978,
+      "projected_rss_bytes": 1060115208
+    }
+  ],
+  "estimated_native_preparation_seconds": [
+    9,
+    12
+  ],
+  "estimated_runner_including_seal_seconds": [
+    15,
+    25
+  ],
+  "estimated_peak_rss_gib": [
+    1.0,
+    1.2
+  ],
+  "full_target_actually_built": false,
+  "projection_limitations": "EDT, paint and array initialization scaled by halo-expanded cells; output scaled by controls. Wrapper overhead after input validation scaled by controls conservatively, combining SHA passes and fixed setup. Range is an engineering estimate, not a measured full-build time or worst-case bound. Allocation, cache, source density, z-line length and storage latency can change.",
+  "whole_dataset_evaluation": false
+}

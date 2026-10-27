@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "states": 4096,
+  "threads": 8,
+  "repeats_per_configuration": 1,
+  "measurements": {
+    "exhaustive": {
+      "report": "reports/method_05_bspline_state_smoke_8t_1r_20261025_211006",
+      "query_wall_seconds": 1.441849027,
+      "amortized_microseconds_per_state": 352.0139226074219,
+      "initialization_seconds": 0.008078861,
+      "initialization_plus_query_seconds": 1.449927888,
+      "input_and_field_validation_seconds": 4.900713856011862,
+      "adapter_checks_seconds": 2.918371784,
+      "peak_process_rss_bytes": 989069312,
+      "query_statistics": {
+        "coefficient_reads": 241201024,
+        "gradient_queries": 4096,
+        "refreshed_stencils": 3768766,
+        "reused_stencils": 478786,
+        "simd_points": 4243456
+      },
+      "worker_seconds_sum": {
+        "environment_values_and_active_gradient": 10.849660282,
+        "fk_and_centers": 0.089804021,
+        "self_query_and_validity": 0.3083320120000004
+      }
+    },
+    "previous_pruning": {
+      "report": "reports/method_05_bspline_pruned_state_smoke_8t_1r_20261025",
+      "query_wall_seconds": 0.153923803,
+      "amortized_microseconds_per_state": 37.57905346679687,
+      "initialization_seconds": 1.338019317,
+      "initialization_plus_query_seconds": 1.4919431200000002,
+      "input_and_field_validation_seconds": 4.8107474159915,
+      "adapter_checks_seconds": 2.923998264,
+      "peak_process_rss_bytes": 1632370688,
+      "query_statistics": {
+        "bound_seconds_sum": 0.93372263,
+        "coarse_coefficient_reads": 4247552,
+        "coefficient_reads": 1489088,
+        "evaluated_spheres": 23267,
+        "gradient_queries": 4096,
+        "gradient_seconds_sum": 0.001986365999999999,
+        "pruned_spheres": 4224285,
+        "refreshed_stencils": 23267,
+        "reused_stencils": 0,
+        "simd_points": 14044,
+        "support_seconds_sum": 0.017523351999999996,
+        "value_seconds_sum": 0.005515436000000002
+      },
+      "worker_seconds_sum": {
+        "environment_values_and_active_gradient": 0.9889609200000016,
+        "fk_and_centers": 0.050093051,
+        "self_query_and_validity": 0.15839447999999984
+      }
+    },
+    "precomputed_scalar": {
+      "report": "reports/method_05_bspline_coarse_scalar_8t_1r_20261025",
+      "query_wall_seconds": 0.098780517,
+      "amortized_microseconds_per_state": 24.116337158203123,
+      "initialization_seconds": 1.381520563,
+      "initialization_plus_query_seconds": 1.48030108,
+      "input_and_field_validation_seconds": 4.488547077999101,
+      "adapter_checks_seconds": 2.864382885,
+      "peak_process_rss_bytes": 1632501760,
+      "query_statistics": {
+        "bound_seconds_sum": 0.535832016,
+        "coarse_coefficient_reads": 4247552,
+        "coarse_reference_fallbacks": 0,
+        "coarse_rounding_fallbacks": 0,
+        "coarse_scalar_points": 4247552,
+        "coarse_simd_points": 0,
+        "coefficient_reads": 1489088,
+        "evaluated_spheres": 23267,
+        "gradient_queries": 4096,
+        "gradient_seconds_sum": 0.0018602619999999997,
+        "offset_preparation_seconds": 0.0006950719999999999,
+        "offset_preparations": 8,
+        "pruned_spheres": 4224285,
+        "refreshed_stencils": 23267,
+        "reused_stencils": 0,
+        "simd_points": 14044,
+        "support_seconds_sum": 0.013866647999999999,
+        "value_seconds_sum": 0.005015757000000006
+      },
+      "worker_seconds_sum": {
+        "environment_values_and_active_gradient": 0.5774112199999999,
+        "fk_and_centers": 0.03608463200000005,
+        "self_query_and_validity": 0.1384461909999998
+      }
+    },
+    "precomputed_simd": {
+      "report": "reports/method_05_bspline_coarse_simd_8t_1r_20261025",
+      "query_wall_seconds": 0.064759419,
+      "amortized_microseconds_per_state": 15.810405029296875,
+      "initialization_seconds": 1.246305983,
+      "initialization_plus_query_seconds": 1.311065402,
+      "input_and_field_validation_seconds": 4.5317994769866345,
+      "adapter_checks_seconds": 2.967856995,
+      "peak_process_rss_bytes": 1632632832,
+      "query_statistics": {
+        "bound_seconds_sum": 0.24131538000000005,
+        "coarse_coefficient_reads": 4247552,
+        "coarse_reference_fallbacks": 0,
+        "coarse_rounding_fallbacks": 0,
+        "coarse_scalar_points": 4096,
+        "coarse_simd_points": 4243456,
+        "coefficient_reads": 1489088,
+        "evaluated_spheres": 23267,
+        "gradient_queries": 4096,
+        "gradient_seconds_sum": 0.0019444039999999994,
+        "offset_preparation_seconds": 0.000777641,
+        "offset_preparations": 8,
+        "pruned_spheres": 4224285,
+        "refreshed_stencils": 23267,
+        "reused_stencils": 0,
+        "simd_points": 14044,
+        "support_seconds_sum": 0.013943261999999994,
+        "value_seconds_sum": 0.0062229550000000005
+      },
+      "worker_seconds_sum": {
+        "environment_values_and_active_gradient": 0.28655803699999993,
+        "fk_and_centers": 0.045816826000000116,
+        "self_query_and_validity": 0.15428232699999994
+      }
+    }
+  },
+  "query_speedup_vs_previous_pruning": 2.376855836214343,
+  "query_speedup_vs_precomputed_scalar": 1.5253459423408353,
+  "query_speedup_vs_original_exhaustive": 22.264699857792113,
+  "coarse_worker_stage_speedup": 3.869304268961223,
+  "complete_csv_bytes_identical": true,
+  "rows_compared": 4096,
+  "columns_compared": 22,
+  "states_binary_sha256": "e41539c89c5d2421a8a32b5e5b50103d03eb407a6759d08b9d2b75db2eecd103",
+  "field_metadata_sha256": "362cf2b61bbd6e977e07bc0b9c761810c09fb2623e9e9f9d0d77b52c47e9f004",
+  "results_csv_sha256": "f4a44febfe56e129ff645a37f31bf6cbf0f9348cae5a68e5f4d198d92fc79803",
+  "native_software_checks": 68,
+  "python_boundary_checks": 8,
+  "validation_scope": "Software formulas, cached lower bounds, SIMD/scalar and saved CSV identity; no mesh/FCL distance acceptance.",
+  "timing_scope": "Two new configurations each measured once with 8 threads, sequentially, on the same 4096-state input. Earlier exhaustive and pruning baselines are saved runs, not repeated. Initialization/scan, warmup, file hashes, output and post-round adapter checks are excluded from query timing and separately recorded. Machine load and cache state can affect comparisons.",
+  "implementation_scope": "P1 fixed offsets/inline neighboring floating-point values and P2 FP64 four-sphere coarse bounds. No persisted control certificate or sphere BVH implementation; existing field unchanged. No whole-dataset query."
+}

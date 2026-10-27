@@ -1,0 +1,2004 @@
+[
+  {
+    "state_index": 0,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.09983990900804357,
+    "sphere_id": 20,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.271578848361969,
+      -0.4708596467971802,
+      0.5624133944511414
+    ],
+    "formal_function_m": 0.09148101508617401,
+    "formal_proxy_m": 0.05954363942146301
+  },
+  {
+    "state_index": 456,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.01879906878617999,
+    "sphere_id": 190,
+    "radius_m": 0.01587400771677494,
+    "center_m": [
+      0.5394657254219055,
+      -0.5827097296714783,
+      0.49608051776885986
+    ],
+    "formal_function_m": 0.025859614834189415,
+    "formal_proxy_m": 0.009985607117414474
+  },
+  {
+    "state_index": 466,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.01333590821714332,
+    "sphere_id": 47,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.5357421636581421,
+      -0.5932267308235168,
+      0.5042661428451538
+    ],
+    "formal_function_m": 0.03629013150930405,
+    "formal_proxy_m": 0.006323501467704773
+  },
+  {
+    "state_index": 472,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.012054951885868546,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.25673720240592957,
+      -0.6575262546539307,
+      0.07996757328510284
+    ],
+    "formal_function_m": 0.015061005018651485,
+    "formal_proxy_m": 0.0031449254602193832
+  },
+  {
+    "state_index": 503,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.012183452787008912,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.2564830482006073,
+      -0.6574578881263733,
+      0.08025123924016953
+    ],
+    "formal_function_m": 0.015240006148815155,
+    "formal_proxy_m": 0.003323926590383053
+  },
+  {
+    "state_index": 527,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.012334044398510186,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.25619253516197205,
+      -0.6573792695999146,
+      0.08057514578104019
+    ],
+    "formal_function_m": 0.015440062619745731,
+    "formal_proxy_m": 0.003523983061313629
+  },
+  {
+    "state_index": 549,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.012508676737260856,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.2558631896972656,
+      -0.6572895646095276,
+      0.08094190806150436
+    ],
+    "formal_function_m": 0.015637388452887535,
+    "formal_proxy_m": 0.003721308894455433
+  },
+  {
+    "state_index": 571,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.012710277536539258,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.25549250841140747,
+      -0.6571878790855408,
+      0.08135410398244858
+    ],
+    "formal_function_m": 0.01582162454724312,
+    "formal_proxy_m": 0.003905544988811016
+  },
+  {
+    "state_index": 594,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.012941374391210188,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.2550780475139618,
+      -0.6570733189582825,
+      0.08181430399417877
+    ],
+    "formal_function_m": 0.015979276970028877,
+    "formal_proxy_m": 0.004063197411596775
+  },
+  {
+    "state_index": 622,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.013239868695065138,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.25461721420288086,
+      -0.6569448113441467,
+      0.0823250412940979
+    ],
+    "formal_function_m": 0.01594998501241207,
+    "formal_proxy_m": 0.004033905453979969
+  },
+  {
+    "state_index": 12240,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10509043835516538,
+    "sphere_id": 31,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.3164021372795105,
+      -0.5801486968994141,
+      0.5454545617103577
+    ],
+    "formal_function_m": 0.07918896526098251,
+    "formal_proxy_m": 0.047251589596271515
+  },
+  {
+    "state_index": 12244,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10629999357366986,
+    "sphere_id": 31,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.31924062967300415,
+      -0.5869889259338379,
+      0.5423870086669922
+    ],
+    "formal_function_m": 0.08079174906015396,
+    "formal_proxy_m": 0.04885437339544296
+  },
+  {
+    "state_index": 12245,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10726240125616975,
+    "sphere_id": 26,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.34554505348205566,
+      -0.6131981015205383,
+      0.5517897009849548
+    ],
+    "formal_function_m": 0.08133049309253693,
+    "formal_proxy_m": 0.04939311742782593
+  },
+  {
+    "state_index": 12249,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10779145501941508,
+    "sphere_id": 26,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.34684133529663086,
+      -0.6165497899055481,
+      0.549595057964325
+    ],
+    "formal_function_m": 0.0814286395907402,
+    "formal_proxy_m": 0.049491263926029205
+  },
+  {
+    "state_index": 12267,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.1068679893131367,
+    "sphere_id": 26,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.3441726863384247,
+      -0.6098131537437439,
+      0.5539178252220154
+    ],
+    "formal_function_m": 0.08119148015975952,
+    "formal_proxy_m": 0.04925410449504852
+  },
+  {
+    "state_index": 12407,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10780383832273861,
+    "sphere_id": 26,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.3494465947151184,
+      -0.6203067302703857,
+      0.5500638484954834
+    ],
+    "formal_function_m": 0.08190418779850006,
+    "formal_proxy_m": 0.04996681213378906
+  },
+  {
+    "state_index": 16916,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.1073298166827835,
+    "sphere_id": 27,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.34239256381988525,
+      -0.6110872030258179,
+      0.5516345500946045
+    ],
+    "formal_function_m": 0.08174055069684982,
+    "formal_proxy_m": 0.049803175032138824
+  },
+  {
+    "state_index": 16941,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.1079992663387462,
+    "sphere_id": 27,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.3433573246002197,
+      -0.6150026917457581,
+      0.5494877099990845
+    ],
+    "formal_function_m": 0.08243551105260849,
+    "formal_proxy_m": 0.05049813538789749
+  },
+  {
+    "state_index": 17622,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10848758128110933,
+    "sphere_id": 505,
+    "radius_m": 0.037973664700984955,
+    "center_m": [
+      -0.044790975749492645,
+      0.03941782936453819,
+      0.19599999487400055
+    ],
+    "formal_function_m": 0.10449337214231491,
+    "formal_proxy_m": 0.06651970744132996
+  },
+  {
+    "state_index": 21020,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10541294404347991,
+    "sphere_id": 26,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.3513209819793701,
+      -0.6184791326522827,
+      0.5473015308380127
+    ],
+    "formal_function_m": 0.08007524907588959,
+    "formal_proxy_m": 0.04813787341117859
+  },
+  {
+    "state_index": 33887,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10602882194917836,
+    "sphere_id": 31,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.31675657629966736,
+      -0.5847539305686951,
+      0.5415781736373901
+    ],
+    "formal_function_m": 0.08059275150299072,
+    "formal_proxy_m": 0.048655375838279724
+  },
+  {
+    "state_index": 33902,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10742137002353698,
+    "sphere_id": 26,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.34427037835121155,
+      -0.6142807602882385,
+      0.549556314945221
+    ],
+    "formal_function_m": 0.08138763159513474,
+    "formal_proxy_m": 0.04945025593042374
+  },
+  {
+    "state_index": 33914,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10696807554415465,
+    "sphere_id": 26,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.3429528474807739,
+      -0.6110250353813171,
+      0.5515202879905701
+    ],
+    "formal_function_m": 0.08144684135913849,
+    "formal_proxy_m": 0.04950946569442749
+  },
+  {
+    "state_index": 33921,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10466669702260602,
+    "sphere_id": 31,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.3138776421546936,
+      -0.5780864953994751,
+      0.5442416071891785
+    ],
+    "formal_function_m": 0.07935728132724762,
+    "formal_proxy_m": 0.04741990566253662
+  },
+  {
+    "state_index": 35244,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10858819378083091,
+    "sphere_id": 505,
+    "radius_m": 0.037973664700984955,
+    "center_m": [
+      -0.043274205178022385,
+      0.04107724130153656,
+      0.19599999487400055
+    ],
+    "formal_function_m": 0.10496777296066284,
+    "formal_proxy_m": 0.06699410825967789
+  },
+  {
+    "state_index": 46492,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10748033378173184,
+    "sphere_id": 31,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.31010913848876953,
+      -0.5784600973129272,
+      0.5489067435264587
+    ],
+    "formal_function_m": 0.08208135515451431,
+    "formal_proxy_m": 0.050143979489803314
+  },
+  {
+    "state_index": 46654,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10760444319647684,
+    "sphere_id": 31,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.3104976713657379,
+      -0.5794798135757446,
+      0.5484855771064758
+    ],
+    "formal_function_m": 0.08228625357151031,
+    "formal_proxy_m": 0.050348877906799316
+  },
+  {
+    "state_index": 52866,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": -0.006458645495148649,
+    "sphere_id": 252,
+    "radius_m": 0.013928202912211418,
+    "center_m": [
+      0.6625533699989319,
+      -0.3433140814304352,
+      0.47507569193840027
+    ],
+    "formal_function_m": 0.004146579187363386,
+    "formal_proxy_m": -0.009781623259186745
+  },
+  {
+    "state_index": 55966,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.10809155597928378,
+    "sphere_id": 43,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.29044419527053833,
+      -0.5546644330024719,
+      0.541862428188324
+    ],
+    "formal_function_m": 0.08071784675121307,
+    "formal_proxy_m": 0.0507512167096138
+  },
+  {
+    "state_index": 64283,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.03867259415228316,
+    "sphere_id": 67,
+    "radius_m": 0.027820833027362823,
+    "center_m": [
+      0.5693355202674866,
+      -0.044835165143013,
+      0.5073161125183105
+    ],
+    "formal_function_m": 0.04677320271730423,
+    "formal_proxy_m": 0.018952369689941406
+  },
+  {
+    "state_index": 70488,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.05638170646845161,
+    "sphere_id": 259,
+    "radius_m": 0.013928202912211418,
+    "center_m": [
+      0.5866739749908447,
+      -0.6212781071662903,
+      0.3027389347553253
+    ],
+    "formal_function_m": 0.05861973017454147,
+    "formal_proxy_m": 0.044691525399684906
+  },
+  {
+    "state_index": 88110,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.03818521469297228,
+    "sphere_id": 8,
+    "radius_m": 0.03770940750837326,
+    "center_m": [
+      0.3138121962547302,
+      -0.474033921957016,
+      0.516205906867981
+    ],
+    "formal_function_m": 0.04756384342908859,
+    "formal_proxy_m": 0.009854435920715332
+  },
+  {
+    "state_index": 105732,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10843448186508568,
+    "sphere_id": 505,
+    "radius_m": 0.037973664700984955,
+    "center_m": [
+      -0.04577484726905823,
+      0.03827087581157684,
+      0.19599999487400055
+    ],
+    "formal_function_m": 0.1047017052769661,
+    "formal_proxy_m": 0.06672804057598114
+  },
+  {
+    "state_index": 115180,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.0071316938153571825,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.5396662354469299,
+      -0.5677553415298462,
+      0.4740671217441559
+    ],
+    "formal_function_m": 0.01088494248688221,
+    "formal_proxy_m": -0.0010311370715498924
+  },
+  {
+    "state_index": 123354,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.047957824277355,
+    "sphere_id": 254,
+    "radius_m": 0.013928202912211418,
+    "center_m": [
+      0.7062830924987793,
+      -0.26769599318504333,
+      0.5158650279045105
+    ],
+    "formal_function_m": 0.0470539927482605,
+    "formal_proxy_m": 0.03312578797340393
+  },
+  {
+    "state_index": 123682,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.023227581140940062,
+    "sphere_id": 186,
+    "radius_m": 0.01587400771677494,
+    "center_m": [
+      0.6788172125816345,
+      -0.048168666660785675,
+      0.303712397813797
+    ],
+    "formal_function_m": 0.027867747470736504,
+    "formal_proxy_m": 0.011993739753961563
+  },
+  {
+    "state_index": 140976,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.039421859219890325,
+    "sphere_id": 115,
+    "radius_m": 0.021447407081723213,
+    "center_m": [
+      0.563212513923645,
+      -0.048890307545661926,
+      0.47913429141044617
+    ],
+    "formal_function_m": 0.03743388131260872,
+    "formal_proxy_m": 0.015986474230885506
+  },
+  {
+    "state_index": 142441,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.023188724518105358,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.22370128333568573,
+      -0.650269091129303,
+      0.0944456085562706
+    ],
+    "formal_function_m": 0.023538149893283844,
+    "formal_proxy_m": 0.011622070334851742
+  },
+  {
+    "state_index": 146000,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.07633818724318882,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.40981268882751465,
+      -0.24345895648002625,
+      0.5521158576011658
+    ],
+    "formal_function_m": 0.07707441598176956,
+    "formal_proxy_m": 0.06515833735466003
+  },
+  {
+    "state_index": 158598,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10838696088253062,
+    "sphere_id": 505,
+    "radius_m": 0.037973664700984955,
+    "center_m": [
+      -0.048683490604162216,
+      0.03449513763189316,
+      0.19599999487400055
+    ],
+    "formal_function_m": 0.10423626005649567,
+    "formal_proxy_m": 0.06626259535551071
+  },
+  {
+    "state_index": 169322,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.05756926754513169,
+    "sphere_id": 58,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.7159667611122131,
+      -0.00739196315407753,
+      0.2003711611032486
+    ],
+    "formal_function_m": 0.06704206764698029,
+    "formal_proxy_m": 0.03907782584428787
+  },
+  {
+    "state_index": 170118,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.08475702942710338,
+    "sphere_id": 1,
+    "radius_m": 0.04795829579234123,
+    "center_m": [
+      0.5791410207748413,
+      0.01103705633431673,
+      0.5544415712356567
+    ],
+    "formal_function_m": 0.09828226268291473,
+    "formal_proxy_m": 0.0503239668905735
+  },
+  {
+    "state_index": 176220,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.09231488012334255,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.2554665207862854,
+      -0.3415471315383911,
+      0.18035539984703064
+    ],
+    "formal_function_m": 0.07176853716373444,
+    "formal_proxy_m": 0.05985245853662491
+  },
+  {
+    "state_index": 179516,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.07630122717168315,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.4098326563835144,
+      -0.24346673488616943,
+      0.552081286907196
+    ],
+    "formal_function_m": 0.07703991234302521,
+    "formal_proxy_m": 0.06512383371591568
+  },
+  {
+    "state_index": 193842,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.1072771600794712,
+    "sphere_id": 510,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      -0.05130643770098686,
+      0.03928932920098305,
+      0.18800002336502075
+    ],
+    "formal_function_m": 0.09702673554420471,
+    "formal_proxy_m": 0.06706010550260544
+  },
+  {
+    "state_index": 211464,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10741402083768353,
+    "sphere_id": 510,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      -0.04793376848101616,
+      0.04334000498056412,
+      0.18800002336502075
+    ],
+    "formal_function_m": 0.0970849022269249,
+    "formal_proxy_m": 0.06711827218532562
+  },
+  {
+    "state_index": 229086,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10847859043143804,
+    "sphere_id": 505,
+    "radius_m": 0.037973664700984955,
+    "center_m": [
+      -0.04494505748152733,
+      0.03924205154180527,
+      0.19599999487400055
+    ],
+    "formal_function_m": 0.10446656495332718,
+    "formal_proxy_m": 0.06649290025234222
+  },
+  {
+    "state_index": 238757,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.02206391241963267,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.22169819474220276,
+      -0.6504868865013123,
+      0.09259328991174698
+    ],
+    "formal_function_m": 0.021697334945201874,
+    "formal_proxy_m": 0.009781255386769772
+  },
+  {
+    "state_index": 246708,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.07627413944567515,
+    "sphere_id": 1112,
+    "radius_m": 0.010977225378155708,
+    "center_m": [
+      0.33695271611213684,
+      -0.5411531329154968,
+      0.5169047713279724
+    ],
+    "formal_function_m": 0.05096983537077904,
+    "formal_proxy_m": 0.03999260812997818
+  },
+  {
+    "state_index": 264330,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.1090439845909848,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.03602075204253197,
+      0.04398304969072342,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.10903117060661316,
+    "formal_proxy_m": 0.06569527834653854
+  },
+  {
+    "state_index": 264331,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.06448206220314943,
+    "sphere_id": 191,
+    "radius_m": 0.01587400771677494,
+    "center_m": [
+      0.45813116431236267,
+      -0.5464029908180237,
+      0.5518473386764526
+    ],
+    "formal_function_m": 0.07677479088306427,
+    "formal_proxy_m": 0.06090078502893448
+  },
+  {
+    "state_index": 280519,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.06677838896532803,
+    "sphere_id": 102,
+    "radius_m": 0.023706501349806786,
+    "center_m": [
+      0.14422157406806946,
+      -0.7046217322349548,
+      0.13327491283416748
+    ],
+    "formal_function_m": 0.0653177946805954,
+    "formal_proxy_m": 0.04161129146814346
+  },
+  {
+    "state_index": 296708,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": -0.015107937527479917,
+    "sphere_id": 241,
+    "radius_m": 0.013928202912211418,
+    "center_m": [
+      0.6236700415611267,
+      -0.0767504870891571,
+      0.2089257836341858
+    ],
+    "formal_function_m": -0.0035081866662949324,
+    "formal_proxy_m": -0.01743638888001442
+  },
+  {
+    "state_index": 307057,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.1046031706832973,
+    "sphere_id": 510,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      -0.041613101959228516,
+      0.04944038391113281,
+      0.18800002336502075
+    ],
+    "formal_function_m": 0.09791608899831772,
+    "formal_proxy_m": 0.06794945895671844
+  },
+  {
+    "state_index": 312896,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.00022922488454065336,
+    "sphere_id": 189,
+    "radius_m": 0.01587400771677494,
+    "center_m": [
+      0.6600725054740906,
+      -0.06422129273414612,
+      0.21782198548316956
+    ],
+    "formal_function_m": 0.011126626282930374,
+    "formal_proxy_m": -0.004747381433844566
+  },
+  {
+    "state_index": 329084,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.015011255526990588,
+    "sphere_id": 186,
+    "radius_m": 0.01587400771677494,
+    "center_m": [
+      0.6586887240409851,
+      -0.04876226559281349,
+      0.14889851212501526
+    ],
+    "formal_function_m": 0.024337662383913994,
+    "formal_proxy_m": 0.008463654667139053
+  },
+  {
+    "state_index": 345272,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": -0.022786123837643883,
+    "sphere_id": 42,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.4850671887397766,
+      -0.08685029298067093,
+      0.13230308890342712
+    ],
+    "formal_function_m": 0.003667654935270548,
+    "formal_proxy_m": -0.026298975571990013
+  },
+  {
+    "state_index": 361190,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.012205754297384358,
+    "sphere_id": 250,
+    "radius_m": 0.013928202912211418,
+    "center_m": [
+      0.5407103300094604,
+      -0.5683833360671997,
+      0.4902275800704956
+    ],
+    "formal_function_m": 0.0174243226647377,
+    "formal_proxy_m": 0.0034961197525262833
+  },
+  {
+    "state_index": 361461,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.047803770750777075,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.1983279585838318,
+      -0.46595779061317444,
+      0.12776292860507965
+    ],
+    "formal_function_m": 0.05691571161150932,
+    "formal_proxy_m": 0.044999632984399796
+  },
+  {
+    "state_index": 377649,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.0923432335537484,
+    "sphere_id": 42,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.37271225452423096,
+      -0.649687647819519,
+      0.46774137020111084
+    ],
+    "formal_function_m": 0.09273363649845123,
+    "formal_proxy_m": 0.06276700645685196
+  },
+  {
+    "state_index": 387845,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.00022739297335781192,
+    "sphere_id": 38,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.6658774614334106,
+      -0.0596148706972599,
+      0.15786686539649963
+    ],
+    "formal_function_m": 0.016986241564154625,
+    "formal_proxy_m": -0.012980388477444649
+  },
+  {
+    "state_index": 390753,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.00014854715976442292,
+    "sphere_id": 38,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.6662318706512451,
+      -0.059850405901670456,
+      0.1582845151424408
+    ],
+    "formal_function_m": 0.01729179173707962,
+    "formal_proxy_m": -0.012674838304519653
+  },
+  {
+    "state_index": 393837,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.04814892272904798,
+    "sphere_id": 191,
+    "radius_m": 0.01587400771677494,
+    "center_m": [
+      0.5145202875137329,
+      -0.6852203607559204,
+      0.1429564207792282
+    ],
+    "formal_function_m": 0.04887741804122925,
+    "formal_proxy_m": 0.03300341218709946
+  },
+  {
+    "state_index": 395171,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -5.63861235398618e-06,
+    "sphere_id": 38,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.6662631034851074,
+      -0.05970213934779167,
+      0.15815822780132294
+    ],
+    "formal_function_m": 0.017324894666671753,
+    "formal_proxy_m": -0.01264173537492752
+  },
+  {
+    "state_index": 399034,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -6.6186067982568635e-06,
+    "sphere_id": 38,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.6662622690200806,
+      -0.059702735394239426,
+      0.1581600457429886
+    ],
+    "formal_function_m": 0.01732407510280609,
+    "formal_proxy_m": -0.012642554938793182
+  },
+  {
+    "state_index": 404087,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -6.926229870209698e-06,
+    "sphere_id": 22,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.6688232421875,
+      -0.05608765780925751,
+      0.17368032038211823
+    ],
+    "formal_function_m": 0.01989273726940155,
+    "formal_proxy_m": -0.012044638395309448
+  },
+  {
+    "state_index": 406814,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -2.5281903201732837e-06,
+    "sphere_id": 22,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.6688271760940552,
+      -0.056085579097270966,
+      0.1736738383769989
+    ],
+    "formal_function_m": 0.019896715879440308,
+    "formal_proxy_m": -0.012040659785270691
+  },
+  {
+    "state_index": 410025,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.048949717263812705,
+    "sphere_id": 60,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.5147203207015991,
+      -0.7009788751602173,
+      0.15486642718315125
+    ],
+    "formal_function_m": 0.06426942348480225,
+    "formal_proxy_m": 0.03630518168210983
+  },
+  {
+    "state_index": 426214,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": -0.004426700628574451,
+    "sphere_id": 44,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.5497547388076782,
+      -0.5744907855987549,
+      0.4926113188266754
+    ],
+    "formal_function_m": 0.020180145278573036,
+    "formal_proxy_m": -0.009786484763026237
+  },
+  {
+    "state_index": 442402,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.08885711708004072,
+    "sphere_id": 505,
+    "radius_m": 0.037973664700984955,
+    "center_m": [
+      -0.042453937232494354,
+      0.041924454271793365,
+      0.19599999487400055
+    ],
+    "formal_function_m": 0.1049717366695404,
+    "formal_proxy_m": 0.06699807196855545
+  },
+  {
+    "state_index": 458590,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": -0.02148986116750717,
+    "sphere_id": 41,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.5372512340545654,
+      -0.05405225232243538,
+      0.11797565221786499
+    ],
+    "formal_function_m": 0.00702578155323863,
+    "formal_proxy_m": -0.022940848022699356
+  },
+  {
+    "state_index": 474778,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.019888347643780405,
+    "sphere_id": 303,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.5625314116477966,
+      -0.3449386656284332,
+      0.5033484697341919
+    ],
+    "formal_function_m": 0.028410177677869797,
+    "formal_proxy_m": 0.01649409905076027
+  },
+  {
+    "state_index": 490967,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": -0.0038082776257302746,
+    "sphere_id": 46,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.5901142358779907,
+      -0.0490775965154171,
+      0.2588496804237366
+    ],
+    "formal_function_m": 0.022150585427880287,
+    "formal_proxy_m": -0.007816044613718987
+  },
+  {
+    "state_index": 507155,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10903676049048341,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.03599518910050392,
+      0.04400397464632988,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.10903127491474152,
+    "formal_proxy_m": 0.0656953826546669
+  },
+  {
+    "state_index": 507156,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10816441627687695,
+    "sphere_id": 524,
+    "radius_m": 0.02908605895936489,
+    "center_m": [
+      -0.05754050239920616,
+      0.03275802358984947,
+      0.18800000846385956
+    ],
+    "formal_function_m": 0.09726908802986145,
+    "formal_proxy_m": 0.06818302720785141
+  },
+  {
+    "state_index": 511375,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.07364358587733488,
+    "sphere_id": 16,
+    "radius_m": 0.03388209640979767,
+    "center_m": [
+      0.3665902614593506,
+      -0.603525698184967,
+      0.5386096835136414
+    ],
+    "formal_function_m": 0.06703776121139526,
+    "formal_proxy_m": 0.033155664801597595
+  },
+  {
+    "state_index": 516465,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.046049087018747166,
+    "sphere_id": 60,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.49846288561820984,
+      -0.02334822341799736,
+      0.23231665790081024
+    ],
+    "formal_function_m": 0.055445872247219086,
+    "formal_proxy_m": 0.02748163230717182
+  },
+  {
+    "state_index": 519479,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10959931615447595,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.04501768574118614,
+      0.034719038754701614,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.10893584042787552,
+    "formal_proxy_m": 0.0655999481678009
+  },
+  {
+    "state_index": 531802,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.029642278788685607,
+    "sphere_id": 261,
+    "radius_m": 0.013782329857349396,
+    "center_m": [
+      0.27700504660606384,
+      -0.6599125862121582,
+      0.10434088855981827
+    ],
+    "formal_function_m": 0.03341713547706604,
+    "formal_proxy_m": 0.019634805619716644
+  },
+  {
+    "state_index": 544125,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.04122458571804362,
+    "sphere_id": 259,
+    "radius_m": 0.013928202912211418,
+    "center_m": [
+      0.26902714371681213,
+      -0.6722401976585388,
+      0.10898518562316895
+    ],
+    "formal_function_m": 0.038068339228630066,
+    "formal_proxy_m": 0.024140136316418648
+  },
+  {
+    "state_index": 556447,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.04812591797039579,
+    "sphere_id": 62,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.5474832653999329,
+      -0.0556146539747715,
+      0.5033791661262512
+    ],
+    "formal_function_m": 0.04554487764835358,
+    "formal_proxy_m": 0.017580637708306313
+  },
+  {
+    "state_index": 568770,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10961386451747224,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.04623715952038765,
+      0.03307761251926422,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.10892839729785919,
+    "formal_proxy_m": 0.06559250503778458
+  },
+  {
+    "state_index": 581093,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.026327037388956562,
+    "sphere_id": 192,
+    "radius_m": 0.01587400771677494,
+    "center_m": [
+      0.57173752784729,
+      -0.03647483512759209,
+      0.350134938955307
+    ],
+    "formal_function_m": 0.03658079355955124,
+    "formal_proxy_m": 0.0207067858427763
+  },
+  {
+    "state_index": 586639,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.08608524096311335,
+    "sphere_id": 8,
+    "radius_m": 0.03770940750837326,
+    "center_m": [
+      0.47777289152145386,
+      0.019687768071889877,
+      0.34731292724609375
+    ],
+    "formal_function_m": 0.09472362697124481,
+    "formal_proxy_m": 0.05701421946287155
+  },
+  {
+    "state_index": 588706,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.09575757318841173,
+    "sphere_id": 64,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.30805981159210205,
+      -0.5870826840400696,
+      0.41968047618865967
+    ],
+    "formal_function_m": 0.08706241846084595,
+    "formal_proxy_m": 0.059098176658153534
+  },
+  {
+    "state_index": 593416,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.05703680379672145,
+    "sphere_id": 243,
+    "radius_m": 0.013928202912211418,
+    "center_m": [
+      0.40513336658477783,
+      0.03411183878779411,
+      0.14076478779315948
+    ],
+    "formal_function_m": 0.04120011627674103,
+    "formal_proxy_m": 0.02727191336452961
+  },
+  {
+    "state_index": 605739,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.06529309236396026,
+    "sphere_id": 243,
+    "radius_m": 0.013928202912211418,
+    "center_m": [
+      0.28422611951828003,
+      0.07200126349925995,
+      0.09607306122779846
+    ],
+    "formal_function_m": 0.06111304834485054,
+    "formal_proxy_m": 0.04718484729528427
+  },
+  {
+    "state_index": 618062,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10906390390897817,
+    "sphere_id": 497,
+    "radius_m": 0.04734975844621658,
+    "center_m": [
+      -0.044231731444597244,
+      0.048944443464279175,
+      0.2080000340938568
+    ],
+    "formal_function_m": 0.11101815849542618,
+    "formal_proxy_m": 0.0636684000492096
+  },
+  {
+    "state_index": 621290,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.06200409235648137,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.46461379528045654,
+      -0.5609241724014282,
+      0.5426498651504517
+    ],
+    "formal_function_m": 0.06759140640497208,
+    "formal_proxy_m": 0.05567532777786255
+  },
+  {
+    "state_index": 630385,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.05477101829923273,
+    "sphere_id": 62,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.5406343340873718,
+      -0.05344304069876671,
+      0.5067512392997742
+    ],
+    "formal_function_m": 0.04987334832549095,
+    "formal_proxy_m": 0.021909108385443687
+  },
+  {
+    "state_index": 642708,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10811676220864291,
+    "sphere_id": 524,
+    "radius_m": 0.02908605895936489,
+    "center_m": [
+      -0.05730760470032692,
+      0.03316377103328705,
+      0.18800000846385956
+    ],
+    "formal_function_m": 0.0972464457154274,
+    "formal_proxy_m": 0.06816038489341736
+  },
+  {
+    "state_index": 648496,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": 0.05392472122013413,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.5550842881202698,
+      -0.07873185724020004,
+      0.500816285610199
+    ],
+    "formal_function_m": 0.035688724368810654,
+    "formal_proxy_m": 0.023772645741701126
+  },
+  {
+    "state_index": 655030,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10906337540458369,
+    "sphere_id": 497,
+    "radius_m": 0.04734975844621658,
+    "center_m": [
+      -0.044237084686756134,
+      0.04893960803747177,
+      0.2080000340938568
+    ],
+    "formal_function_m": 0.11101803928613663,
+    "formal_proxy_m": 0.06366828083992004
+  },
+  {
+    "state_index": 667353,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.049367670598612585,
+    "sphere_id": 60,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.5015931129455566,
+      -0.025916265323758125,
+      0.2963670790195465
+    ],
+    "formal_function_m": 0.05527991056442261,
+    "formal_proxy_m": 0.027315670624375343
+  },
+  {
+    "state_index": 679676,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.023906438498069407,
+    "sphere_id": 190,
+    "radius_m": 0.01587400771677494,
+    "center_m": [
+      0.5601271986961365,
+      -0.05652007833123207,
+      0.3987283706665039
+    ],
+    "formal_function_m": 0.026674723252654076,
+    "formal_proxy_m": 0.010800715535879135
+  },
+  {
+    "state_index": 691999,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.109038137504588,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.03600006550550461,
+      0.04399998486042023,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.10903123766183853,
+    "formal_proxy_m": 0.06569534540176392
+  },
+  {
+    "state_index": 692000,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.029097074854255167,
+    "sphere_id": 172,
+    "radius_m": 0.016552835702896118,
+    "center_m": [
+      0.9300588369369507,
+      0.0983772799372673,
+      0.299924373626709
+    ],
+    "formal_function_m": 0.03692520409822464,
+    "formal_proxy_m": 0.02037236839532852
+  },
+  {
+    "state_index": 710132,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": -0.038169014625016186,
+    "sphere_id": 42,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.6256208419799805,
+      -0.08974432945251465,
+      0.43456292152404785
+    ],
+    "formal_function_m": -0.004582527559250593,
+    "formal_proxy_m": -0.034549158066511154
+  },
+  {
+    "state_index": 728264,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10843259898936793,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.03360040485858917,
+      0.045858655124902725,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.10942717641592026,
+    "formal_proxy_m": 0.06609128415584564
+  },
+  {
+    "state_index": 738593,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.074128094443447,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.605179488658905,
+      -0.11916334927082062,
+      0.3039349317550659
+    ],
+    "formal_function_m": -0.032380327582359314,
+    "formal_proxy_m": -0.06397144496440887
+  },
+  {
+    "state_index": 738599,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07382400315849992,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6046190857887268,
+      -0.11883710324764252,
+      0.3023032248020172
+    ],
+    "formal_function_m": -0.03196846321225166,
+    "formal_proxy_m": -0.06355958431959152
+  },
+  {
+    "state_index": 738603,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.0743347157379856,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6060991287231445,
+      -0.11945992708206177,
+      0.3073354959487915
+    ],
+    "formal_function_m": -0.032703086733818054,
+    "formal_proxy_m": -0.06429420411586761
+  },
+  {
+    "state_index": 738607,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07350596183116284,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6068960428237915,
+      -0.1188875287771225,
+      0.3127000033855438
+    ],
+    "formal_function_m": -0.03209381178021431,
+    "formal_proxy_m": -0.06368493288755417
+  },
+  {
+    "state_index": 738610,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07421631493799365,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6064441204071045,
+      -0.11941110342741013,
+      0.3090945780277252
+    ],
+    "formal_function_m": -0.03244759514927864,
+    "formal_proxy_m": -0.0640387162566185
+  },
+  {
+    "state_index": 738612,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07393997968257918,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6067097187042236,
+      -0.11922033876180649,
+      0.3108840882778168
+    ],
+    "formal_function_m": -0.03222277760505676,
+    "formal_proxy_m": -0.06381389498710632
+  },
+  {
+    "state_index": 738615,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07430227368915596,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6056762933731079,
+      -0.11937432736158371,
+      0.30561351776123047
+    ],
+    "formal_function_m": -0.03261212632060051,
+    "formal_proxy_m": -0.06420324742794037
+  },
+  {
+    "state_index": 740278,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.011173867797162928,
+    "sphere_id": 22,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.5908666849136353,
+      -0.5537041425704956,
+      0.48697856068611145
+    ],
+    "formal_function_m": 0.013016066513955593,
+    "formal_proxy_m": -0.01892130821943283
+  },
+  {
+    "state_index": 746396,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10876413428548343,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.03498299792408943,
+      0.044812869280576706,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.10903968662023544,
+    "formal_proxy_m": 0.06570379436016083
+  },
+  {
+    "state_index": 748487,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07425411654461907,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6055207848548889,
+      -0.11930467933416367,
+      0.3049696087837219
+    ],
+    "formal_function_m": -0.03254905343055725,
+    "formal_proxy_m": -0.06414017081260681
+  },
+  {
+    "state_index": 748489,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07370602928110122,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.606916606426239,
+      -0.119034543633461,
+      0.31206855177879333
+    ],
+    "formal_function_m": -0.03220836818218231,
+    "formal_proxy_m": -0.06379948556423187
+  },
+  {
+    "state_index": 748492,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07319945943382265,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.607063353061676,
+      -0.11863912642002106,
+      0.31392067670822144
+    ],
+    "formal_function_m": -0.032017823308706284,
+    "formal_proxy_m": -0.06360894441604614
+  },
+  {
+    "state_index": 748493,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07402501301548184,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6049836277961731,
+      -0.11904691904783249,
+      0.3032982647418976
+    ],
+    "formal_function_m": -0.0322529599070549,
+    "formal_proxy_m": -0.06384408473968506
+  },
+  {
+    "state_index": 748497,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07428702262754587,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6063774228096008,
+      -0.11944342404603958,
+      0.30844783782958984
+    ],
+    "formal_function_m": -0.032584600150585175,
+    "formal_proxy_m": -0.06417572498321533
+  },
+  {
+    "state_index": 748501,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07434489967760256,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6059877276420593,
+      -0.119439996778965,
+      0.30668771266937256
+    ],
+    "formal_function_m": -0.03268679603934288,
+    "formal_proxy_m": -0.06427791714668274
+  },
+  {
+    "state_index": 748504,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07407273562493535,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6066877245903015,
+      -0.11930688470602036,
+      0.31024298071861267
+    ],
+    "formal_function_m": -0.03226804733276367,
+    "formal_proxy_m": -0.06385916471481323
+  },
+  {
+    "state_index": 750404,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.000266979374913028,
+    "sphere_id": 16,
+    "radius_m": 0.03388209640979767,
+    "center_m": [
+      0.4256824254989624,
+      -0.5740215182304382,
+      0.40675249695777893
+    ],
+    "formal_function_m": 0.021445298567414284,
+    "formal_proxy_m": -0.012436797842383385
+  },
+  {
+    "state_index": 757840,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07425174234513926,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6037631034851074,
+      -0.12072380632162094,
+      0.31691500544548035
+    ],
+    "formal_function_m": -0.03051820956170559,
+    "formal_proxy_m": -0.0621093288064003
+  },
+  {
+    "state_index": 757858,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07523065240861751,
+    "sphere_id": 56,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.6155776381492615,
+      -0.12765446305274963,
+      0.2878170907497406
+    ],
+    "formal_function_m": -0.035036344081163406,
+    "formal_proxy_m": -0.06300058215856552
+  },
+  {
+    "state_index": 757860,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07471446738806077,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.60362708568573,
+      -0.12106098234653473,
+      0.31493809819221497
+    ],
+    "formal_function_m": -0.03067723661661148,
+    "formal_proxy_m": -0.06226835772395134
+  },
+  {
+    "state_index": 757862,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07540859752172285,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6029669046401978,
+      -0.12143319845199585,
+      0.3092142641544342
+    ],
+    "formal_function_m": -0.03149944543838501,
+    "formal_proxy_m": -0.06309056282043457
+  },
+  {
+    "state_index": 757868,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07538535489120536,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6026681661605835,
+      -0.12132100015878677,
+      0.3073985278606415
+    ],
+    "formal_function_m": -0.03132984787225723,
+    "formal_proxy_m": -0.06292097270488739
+  },
+  {
+    "state_index": 757874,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07530032011202456,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6032291650772095,
+      -0.12142262607812881,
+      0.3110802173614502
+    ],
+    "formal_function_m": -0.03165625035762787,
+    "formal_proxy_m": -0.06324736773967743
+  },
+  {
+    "state_index": 757875,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.07506650580556835,
+    "sphere_id": 34,
+    "radius_m": 0.03159112110733986,
+    "center_m": [
+      0.6034493446350098,
+      -0.1212962344288826,
+      0.31299060583114624
+    ],
+    "formal_function_m": -0.031271982938051224,
+    "formal_proxy_m": -0.06286310404539108
+  },
+  {
+    "state_index": 759151,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.0003513629518544481,
+    "sphere_id": 16,
+    "radius_m": 0.03388209640979767,
+    "center_m": [
+      0.42579230666160583,
+      -0.5739887952804565,
+      0.4067997932434082
+    ],
+    "formal_function_m": 0.02131931111216545,
+    "formal_proxy_m": -0.012562785297632217
+  },
+  {
+    "state_index": 759246,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.0003513629518544481,
+    "sphere_id": 16,
+    "radius_m": 0.03388209640979767,
+    "center_m": [
+      0.42579230666160583,
+      -0.5739887952804565,
+      0.4067997932434082
+    ],
+    "formal_function_m": 0.02131931111216545,
+    "formal_proxy_m": -0.012562785297632217
+  },
+  {
+    "state_index": 763209,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.019861000310311162,
+    "sphere_id": 22,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.5586406588554382,
+      -0.5618406534194946,
+      0.47696399688720703
+    ],
+    "formal_function_m": 0.0059882113710045815,
+    "formal_proxy_m": -0.02594916522502899
+  },
+  {
+    "state_index": 764527,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.1078722800347825,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.03063681721687317,
+      0.0478893406689167,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.11097287386655807,
+    "formal_proxy_m": 0.06763698160648346
+  },
+  {
+    "state_index": 782659,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.08000842631406464,
+    "sphere_id": 64,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.43571940064430237,
+      -0.6255518198013306,
+      0.5515578389167786
+    ],
+    "formal_function_m": 0.07698416709899902,
+    "formal_proxy_m": 0.04901992529630661
+  },
+  {
+    "state_index": 800791,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.010665952193266482,
+    "sphere_id": 261,
+    "radius_m": 0.013782329857349396,
+    "center_m": [
+      0.9398598074913025,
+      -0.1935725063085556,
+      0.6201260089874268
+    ],
+    "formal_function_m": 0.021385768428444862,
+    "formal_proxy_m": 0.007603438571095467
+  },
+  {
+    "state_index": 818923,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.02388774606826096,
+    "sphere_id": 139,
+    "radius_m": 0.019646815955638885,
+    "center_m": [
+      0.16554959118366241,
+      -0.5351319313049316,
+      0.11017477512359619
+    ],
+    "formal_function_m": 0.03971913456916809,
+    "formal_proxy_m": 0.020072318613529205
+  },
+  {
+    "state_index": 837055,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10768241583465472,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.02929527871310711,
+      0.0487215556204319,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.11099204421043396,
+    "formal_proxy_m": 0.06765615195035934
+  },
+  {
+    "state_index": 849283,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.03525581325906475,
+    "sphere_id": 42,
+    "radius_m": 0.029966630041599274,
+    "center_m": [
+      0.5395572781562805,
+      -0.5479843616485596,
+      0.4657232165336609
+    ],
+    "formal_function_m": -0.006684820633381605,
+    "formal_proxy_m": -0.036651451140642166
+  },
+  {
+    "state_index": 855187,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10903660064297424,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.035994622856378555,
+      0.04400444030761719,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.10903128236532211,
+    "formal_proxy_m": 0.0656953901052475
+  },
+  {
+    "state_index": 873319,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.014820582614652515,
+    "sphere_id": 244,
+    "radius_m": 0.013928202912211418,
+    "center_m": [
+      0.6711125373840332,
+      -0.054136041551828384,
+      0.360395222902298
+    ],
+    "formal_function_m": 0.02105780504643917,
+    "formal_proxy_m": 0.007129602134227753
+  },
+  {
+    "state_index": 891451,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.06651235855819874,
+    "sphere_id": 102,
+    "radius_m": 0.023706501349806786,
+    "center_m": [
+      0.1515374630689621,
+      -0.7074861526489258,
+      0.13074442744255066
+    ],
+    "formal_function_m": 0.06557577103376389,
+    "formal_proxy_m": 0.04186926782131195
+  },
+  {
+    "state_index": 909582,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.03223701811838007,
+    "sphere_id": 90,
+    "radius_m": 0.023916374891996384,
+    "center_m": [
+      0.44487491250038147,
+      0.035641010850667953,
+      0.13282261788845062
+    ],
+    "formal_function_m": 0.03893067315220833,
+    "formal_proxy_m": 0.015014298260211945
+  },
+  {
+    "state_index": 914775,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.003321992454311392,
+    "sphere_id": 66,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.5744098424911499,
+      -0.5731038451194763,
+      0.4890573024749756
+    ],
+    "formal_function_m": 0.017716504633426666,
+    "formal_proxy_m": -0.010247735306620598
+  },
+  {
+    "state_index": 914807,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.003321963751691921,
+    "sphere_id": 66,
+    "radius_m": 0.027964239940047264,
+    "center_m": [
+      0.5744098424911499,
+      -0.5731039047241211,
+      0.4890573024749756
+    ],
+    "formal_function_m": 0.017716534435749054,
+    "formal_proxy_m": -0.01024770550429821
+  },
+  {
+    "state_index": 914850,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.008913072453484548,
+    "sphere_id": 31,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.5755894184112549,
+      -0.5584713816642761,
+      0.4910569489002228
+    ],
+    "formal_function_m": 0.016119075939059258,
+    "formal_proxy_m": -0.01581829972565174
+  },
+  {
+    "state_index": 927714,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.023660542707839936,
+    "sphere_id": 6,
+    "radius_m": 0.037973664700984955,
+    "center_m": [
+      0.5452000498771667,
+      -0.594953715801239,
+      0.5149540901184082
+    ],
+    "formal_function_m": 0.042169444262981415,
+    "formal_proxy_m": 0.00419577956199646
+  },
+  {
+    "state_index": 942434,
+    "uniform_state": false,
+    "reference_fcl_global_gap_m": -0.015342776907732818,
+    "sphere_id": 26,
+    "radius_m": 0.031937375664711,
+    "center_m": [
+      0.5699220895767212,
+      -0.5654970407485962,
+      0.47692805528640747
+    ],
+    "formal_function_m": 0.008798674680292606,
+    "formal_proxy_m": -0.023138701915740967
+  },
+  {
+    "state_index": 945846,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.014401624592990759,
+    "sphere_id": 304,
+    "radius_m": 0.011916079558432102,
+    "center_m": [
+      0.5586572885513306,
+      -0.21808823943138123,
+      0.4978390336036682
+    ],
+    "formal_function_m": 0.022845696657896042,
+    "formal_proxy_m": 0.01092961709946394
+  },
+  {
+    "state_index": 963978,
+    "uniform_state": true,
+    "reference_fcl_global_gap_m": 0.10894884940558003,
+    "sphere_id": 503,
+    "radius_m": 0.043335892260074615,
+    "center_m": [
+      -0.035679008811712265,
+      0.04426072537899017,
+      0.20200002193450928
+    ],
+    "formal_function_m": 0.10903389751911163,
+    "formal_proxy_m": 0.06569800525903702
+  }
+]
